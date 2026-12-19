@@ -1,0 +1,7 @@
+presentation/deck.md
+presentation/*.pdf
+presentation/*.pptx
+presentation/*.html
+node_modules/
+__pycache__/
+.DS_Store

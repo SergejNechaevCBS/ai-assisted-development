@@ -1,0 +1,35 @@
+{
+  "global": {
+    "files": "/abap/src/**/*.*",
+    "exclude": [],
+    "noIssues": [],
+    "skipGeneratedGatewayClasses": true,
+    "skipGeneratedPersistentClasses": true,
+    "skipGeneratedFunctionGroups": true
+  },
+  "dependencies": [],
+  "syntax": {
+    "version": "v757",
+    "errorNamespace": "^(Z|LCL_|LTC_|LTD_|LIF_|TY_)",
+    "globalConstants": [],
+    "globalMacros": []
+  },
+  "rules": {
+    "parser_error": true,
+    "check_syntax": true,
+    "unknown_types": true,
+    "xml_consistency": true,
+    "begin_end_names": true,
+    "check_include": true,
+    "check_ddic": true,
+    "cds_parser_error": true,
+    "cds_legacy_view": true,
+    "allowed_object_naming": true,
+    "local_testclass_consistency": true,
+    "unit_test_class_properties": true,
+    "method_implemented_twice": true,
+    "superclass_final": true,
+    "implement_methods": true,
+    "identical_form_names": true
+  }
+}
