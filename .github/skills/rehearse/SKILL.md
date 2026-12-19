@@ -1,6 +1,7 @@
 ---
+name: rehearse
 description: "Репетиция: хронометраж, неудобные вопросы, риски демо"
-agent: rehearsal-coach
+disable-model-invocation: true
 argument-hint: "номер темы или «все»"
 ---
 Проведи репетицию для: ${input:scope:номер темы или «все»}.

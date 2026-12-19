@@ -1,6 +1,7 @@
 ---
+name: add-topic
 description: "Добавить новую тему в план, не перестраивая остальные"
-agent: storyteller
+disable-model-invocation: true
 argument-hint: "название и суть темы"
 ---
 Добавь в `presentation/outline.md` новую тему: ${input:topic:название и суть новой темы}.

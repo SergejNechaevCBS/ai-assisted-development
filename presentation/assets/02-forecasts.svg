@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Прогнозы: 2027, 2028–2030, 2045</title>
+  <desc id="desc">2027, экстраполяция тренда METR: модели с вероятностью 50 процентов решают задачи длиной около 200 часов работы человека; уверенность низкая. 2028, прогноз Gartner: 90 процентов корпоративных разработчиков используют AI-ассистентов. 2030, тренд Epoch AI: AI автономно исправляет ошибки и реализует функции по чётко поставленной задаче. 2045, футурология Курцвейла: сингулярность; опрос 2778 исследователей даёт 50 процентов вероятности полной автоматизации всех профессий только к 2116 году. Внизу: Дарио Амодеи в марте 2025 года — AI будет писать 90 процентов кода, но программист всё равно задаёт условия.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <path d="M10 40h1080" stroke="#cfcfca" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <g fill="#fff" stroke="#8a8a85" stroke-width="2.5"><circle cx="190" cy="40" r="11"/><circle cx="550" cy="40" r="11"/></g>
+    <circle cx="910" cy="40" r="11" fill="#fff" stroke="#cfcfca" stroke-width="2.5"/>
+    <g font-size="15" font-weight="700" letter-spacing="0.06em" text-anchor="middle">
+      <text x="190" y="82" fill="#a85400">ЭКСТРАПОЛЯЦИЯ ТРЕНДА</text>
+      <text x="550" y="82" fill="#5a5a54">ПРОГНОЗЫ АНАЛИТИКОВ</text>
+      <text x="910" y="82" fill="#8a8a85">ФУТУРОЛОГИЯ</text>
+    </g>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="96" width="360" height="226" rx="18"/><rect x="370" y="96" width="360" height="226" rx="18" fill="none" stroke="none"/>
+      <rect x="390" y="96" width="320" height="226" rx="18"/><rect x="730" y="96" width="360" height="226" rx="18" fill="#f1f1ee"/>
+    </g>
+    <g font-size="30" font-weight="800" fill="#242424">
+      <text x="34" y="140">2027</text><text x="414" y="140">2028–2030</text><text x="754" y="140" fill="#5a5a54">2045</text>
+    </g>
+    <text x="34" y="208" fill="#d96f00" font-size="56" font-weight="800">200 часов</text>
+    <g fill="#242424" font-size="19"><text x="34" y="242">задачи на пять недель работы;</text><text x="34" y="266">модель справляется в половине</text></g>
+    <text x="34" y="304" fill="#8a8a85" font-size="16">METR, ноябрь 2026</text>
+
+    <text x="414" y="186" fill="#242424" font-size="40" font-weight="800">90%</text>
+    <text x="510" y="180" fill="#242424" font-size="18">разработчиков</text>
+    <text x="510" y="200" fill="#242424" font-size="18">работают с AI</text>
+    <text x="414" y="222" fill="#8a8a85" font-size="16">Gartner, 2028</text>
+    <g fill="#242424" font-size="18"><text x="414" y="256" font-size="17">Если тренд сохранится, AI сам</text><text x="414" y="278" font-size="17">исправит ошибки и сделает функции</text></g>
+    <text x="414" y="304" fill="#8a8a85" font-size="16">Epoch AI, 2030</text>
+
+    <text x="754" y="190" fill="#5a5a54" font-size="40" font-weight="800">сингулярность</text>
+    <text x="754" y="222" fill="#8a8a85" font-size="16">Курцвейл, TED 2024</text>
+    <g fill="#242424" font-size="18"><text x="754" y="256">Опрос 2 778 исследователей: все</text><text x="754" y="278">профессии автоматизируют к 2116</text></g>
+    <text x="754" y="304" fill="#8a8a85" font-size="16">(с вероятностью 50%) · AI Impacts, 2024</text>
+
+    <rect x="10" y="342" width="1080" height="100" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="376" fill="#a85400" font-size="17" font-weight="700">Дарио Амодеи, Anthropic, март 2025:</text>
+    <text x="36" y="408" fill="#242424" font-size="22" font-weight="700" font-style="italic">“…AI is writing 90 percent of the code… But the programmer still needs</text>
+    <text x="36" y="434" fill="#242424" font-size="22" font-weight="700" font-style="italic">to specify… what are the conditions of what you’re doing.”</text>
+  </g>
+</svg>

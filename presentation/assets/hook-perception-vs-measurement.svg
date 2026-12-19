@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Ощущаем, измеряем, платим: эффект AI по данным 2026 года</title>
+  <desc id="desc">Ощущаем: опрос METR 2026 — медиана самооценки ценности работы с AI в 1,4–2 раза выше. Измеряем: рандомизированные исследования — METR 2026 минус 18 процентов времени с интервалом от минус 38 до плюс 9; MIT и Anthropic 2026 — плюс 14 процентов начатых проектов, но завершённых плюс 3,5 процента, не отличимо от нуля; Microsoft и Accenture — плюс 26 процентов задач на раннем Copilot. Нагрузка переезжает на проверку, телеметрия Faros по 22 тысячам разработчиков. Отчёт Q2 2026, переход на AI: PR на разработчика плюс 16 процентов, инцидентов на PR в 3,4 раза больше. Отчёт Q3 2026, AI уже внедрён: инцидентов на PR плюс 14,5 процента, но задачи в 4 раза дольше стоят на тестировании, потому что изменения крупнее на 72 процента и PR, слитых без ревью, стало на 76 процентов больше.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="10" width="320" height="400" rx="20"/>
+      <rect x="350" y="10" width="400" height="400" rx="20"/>
+    </g>
+    <rect x="770" y="10" width="320" height="400" rx="20" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+
+    <g font-size="17" font-weight="700" letter-spacing="0.06em">
+      <text x="36" y="50" fill="#5a5a54">ОЩУЩЕНИЯ</text>
+      <text x="376" y="50" fill="#5a5a54">ЭКСПЕРИМЕНТЫ</text>
+      <text x="796" y="50" fill="#a85400">НАГРУЗКА ПЕРЕЕЗЖАЕТ</text><text x="796" y="72" fill="#a85400">НА ПРОВЕРКУ</text>
+    </g>
+    <g fill="#5a5a54" font-size="17">
+      <text x="36" y="74">опрос</text><text x="376" y="74">со случайным разделением</text><text x="796" y="94">Faros, 22 000 разработчиков</text>
+    </g>
+
+    <text x="32" y="196" fill="#242424" font-size="76" font-weight="800">×1,4–2</text>
+    <text x="36" y="240" fill="#242424" font-size="22">так люди сами оценивают</text>
+    <text x="36" y="268" fill="#242424" font-size="22">пользу от AI</text>
+    <text x="36" y="312" fill="#5a5a54" font-size="19">а скорость — втрое</text>
+    <text x="36" y="372" fill="#8a8a85" font-size="17">METR, май 2026</text><text x="36" y="394" fill="#8a8a85" font-size="17">349 специалистов</text>
+
+    <g fill="#242424">
+      <text x="376" y="132" font-size="38" font-weight="800">−18% <tspan font-size="20" font-weight="400">времени на задачу</tspan></text>
+      <text x="376" y="160" fill="#5a5a54" font-size="17">METR, 2026 · разброс от −38% до +9%</text>
+      <text x="376" y="228" font-size="38" font-weight="800">+3,5% <tspan font-size="20" font-weight="400">завершённых работ</tspan></text>
+      <text x="376" y="256" fill="#5a5a54" font-size="17">MIT и Anthropic, 2026 · незначимо;</text>
+      <text x="376" y="278" fill="#5a5a54" font-size="17">начатых проектов +14%</text>
+      <text x="376" y="346" font-size="38" font-weight="800">+26% <tspan font-size="20" font-weight="400">выполненных задач</tspan></text>
+      <text x="376" y="374" fill="#5a5a54" font-size="17">Microsoft, Accenture и др. · ранний Copilot</text>
+    </g>
+    <path d="M376 186h350M376 304h350" stroke="#e2e2de" stroke-width="1.5"/>
+
+    <text x="796" y="124" fill="#a85400" font-size="14" font-weight="700" letter-spacing="0.06em">ВЕСНА 2026: ПЕРЕХОД НА AI</text>
+    <g fill="#242424" font-size="26" font-weight="800"><text x="796" y="158">+16%</text><text x="796" y="192">×3,4</text></g>
+    <g fill="#242424" font-size="16"><text x="886" y="153">изменений на человека</text><text x="886" y="187" font-size="15">инцидентов на изменение</text></g>
+    <path d="M796 210h268" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="796" y="234" fill="#a85400" font-size="14" font-weight="700" letter-spacing="0.06em">ОСЕНЬ 2026: AI УЖЕ ВНЕДРЁН</text>
+    <g fill="#242424" font-size="24" font-weight="800"><text x="796" y="268">+14,5%</text></g>
+    <text x="892" y="263" fill="#242424" font-size="15">инцидентов на изменение</text>
+    <text x="796" y="304" fill="#d96f00" font-size="30" font-weight="800">×4</text>
+    <text x="886" y="299" fill="#242424" font-size="16">дольше в тестировании</text>
+    <text x="796" y="326" fill="#a85400" font-size="14" font-weight="700">потому что выросли:</text>
+    <g fill="#242424" font-size="26" font-weight="800"><text x="796" y="358">+72%</text><text x="796" y="392">+76%</text></g>
+    <g fill="#242424" font-size="16"><text x="886" y="353">размер изменений</text><text x="886" y="387">слияния без ревью</text></g>
+  </g>
+</svg>

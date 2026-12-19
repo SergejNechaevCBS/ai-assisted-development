@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Исследования 2026 года: второй агент — не всегда плюс</title>
+  <desc id="desc">SWE-bench, доля решённых задач. Cambridge и Google Cloud, декабрь 2026, Sonnet 4.6, SWE-bench Lite: один агент 66,2 процента за 0,87 доллара, четыре агента 60,0 процента за 1,29 доллара. UIUC и Amazon, июнь 2026, GPT-5.4, SWE-bench Pro: один агент 59,1 процента, мультиагентный каркас 67,4 процента. MIT и Google, Nature Machine Intelligence 2026: если один агент решает больше 45 процентов задач, дополнительные агенты дают ноль или минус. Harvard и MIT, 2026: одновременные PR от разных агентов конфликтуют при слиянии в 41,7 процента случаев, от одного агента — в 19,8.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="26" fill="#242424" font-size="21" font-weight="700">Доля решённых задач SWE-bench</text>
+    <g fill="#5a5a54" font-size="17"><circle cx="18" cy="46" r="7" fill="#cfcfca"/><text x="32" y="52">один агент</text><circle cx="150" cy="46" r="7" fill="#f07d00"/><text x="164" y="52">несколько агентов</text></g>
+
+    <text x="10" y="80" fill="#5a5a54" font-size="17">Cambridge и Google · декабрь 2026 · Sonnet 4.6, SWE-bench Lite</text>
+    <rect x="10" y="88" width="400" height="38" rx="6" fill="#cfcfca"/>
+    <rect x="10" y="134" width="362" height="38" rx="6" fill="#f07d00"/>
+    <g font-size="22" font-weight="800"><text x="422" y="115" fill="#242424">66,2% · $0,87</text><text x="384" y="161" fill="#d96f00">60,0% · $1,29</text></g>
+
+    <text x="10" y="222" fill="#5a5a54" font-size="17">UIUC и Amazon · июнь 2026 · GPT-5.4, SWE-bench Pro</text>
+    <rect x="10" y="236" width="357" height="38" rx="6" fill="#cfcfca"/>
+    <rect x="10" y="282" width="407" height="38" rx="6" fill="#f07d00"/>
+    <g font-size="22" font-weight="800"><text x="379" y="263" fill="#242424">59,1%</text><text x="429" y="309" fill="#d96f00">67,4%</text></g>
+
+    <path d="M10 340h595" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="10" y="372" fill="#242424" font-size="20">Результат зависит от задачи, модели и устройства</text>
+    <text x="10" y="398" fill="#242424" font-size="20">системы, а не от числа агентов</text>
+    <text x="10" y="440" fill="#8a8a85" font-size="16">шкала от 0 до 100%</text>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5"><rect x="640" y="10" width="450" height="205" rx="18"/></g>
+    <rect x="640" y="235" width="450" height="205" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="664" y="44" fill="#5a5a54" font-size="17">MIT и Google · Nature Machine Intelligence, 2026</text>
+    <text x="664" y="104" fill="#242424" font-size="50" font-weight="800">&gt; 45%</text>
+    <g fill="#242424" font-size="19"><text x="664" y="140">Если один агент решает больше 45%</text><text x="664" y="166">задач, новые агенты не помогают</text><text x="664" y="192">или даже мешают</text></g>
+
+    <text x="664" y="269" fill="#a85400" font-size="17">Harvard и MIT · 2026 · изменения на GitHub</text>
+    <text x="664" y="330" fill="#d96f00" font-size="50" font-weight="800">41,7% <tspan fill="#5a5a54" font-size="26" font-weight="700">против 19,8%</tspan></text>
+    <g fill="#242424" font-size="19"><text x="664" y="366">конфликтов при слиянии: изменения</text><text x="664" y="392">разных агентов и одного агента</text></g>
+  </g>
+</svg>

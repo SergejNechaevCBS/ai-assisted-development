@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Модель не знает, какая версия у вас</title>
+  <desc id="desc">Исследование ICSE 2025: когда у библиотеки есть и устаревший API, и его замена, модели в 25–38 процентах случаев предлагают устаревший. Модель видела код многих версий и не знает, какая у вас. В ABAP версия — это релиз системы и версия языка объекта, поэтому у предложенного API три вопроса: есть ли он в нашем релизе, разрешён ли в версии языка объекта, допустим ли по clean core.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="400" height="400" rx="20" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="56" fill="#5a5a54" font-size="19">Если у библиотеки есть старый</text>
+    <text x="36" y="80" fill="#5a5a54" font-size="19">API и его замена, модель берёт</text>
+    <text x="36" y="104" fill="#5a5a54" font-size="19">устаревший в</text>
+    <text x="34" y="206" fill="#d96f00" font-size="80" font-weight="800">25–38%</text>
+    <text x="36" y="256" fill="#242424" font-size="22">случаев</text>
+    <text x="36" y="320" fill="#242424" font-size="20">Модель видела код всех версий</text>
+    <text x="36" y="346" fill="#242424" font-size="20">и не знает, какая у вас.</text>
+    <text x="36" y="392" fill="#8a8a85" font-size="17">Wang et al., ICSE 2025 · Python</text>
+
+    <text x="450" y="44" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">ДЛЯ ABAP ЭТО ТРИ ВОПРОСА</text>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="450" y="62" width="640" height="104" rx="16"/><rect x="450" y="184" width="640" height="104" rx="16"/><rect x="450" y="306" width="640" height="104" rx="16"/>
+    </g>
+    <g fill="#f07d00"><circle cx="492" cy="114" r="20"/><circle cx="492" cy="236" r="20"/><circle cx="492" cy="358" r="20"/></g>
+    <g fill="#fff" font-size="21" font-weight="800" text-anchor="middle"><text x="492" y="121">1</text><text x="492" y="243">2</text><text x="492" y="365">3</text></g>
+    <g fill="#242424" font-size="24" font-weight="700">
+      <text x="530" y="106">Есть ли API в нашем релизе?</text>
+      <text x="530" y="228">Разрешён ли в версии языка объекта?</text>
+      <text x="530" y="350">Допустим ли по clean core?</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="530" y="140">Cloudification Repository: released API и преемники</text>
+      <text x="530" y="262">ABAP for Cloud Development — только released API</text>
+      <text x="530" y="384">уровни A–D, проверки ATC</text>
+    </g>
+  </g>
+</svg>

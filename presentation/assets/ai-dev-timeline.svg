@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Пять лет AI-инструментов разработки</title>
+  <desc id="desc">2021 — автодополнение (GitHub Copilot, Tabnine): видит код у курсора, дописывает строку. 2023 — чат (ChatGPT, Copilot Chat): видит то, что вставили, отвечает на вопрос. 2025 — агент (Copilot agent mode, Claude Code, Codex, Copilot coding agent): видит то, что нашёл сам, выполняет задачу. 2025–2026 — несколько агентов (субагенты, GitHub Agent HQ): каждый видит свою часть, задача делится. В ABAP: Joule for Developers в ADT в 2025 году, ADT MCP Server в 2026 году, мультиагентных инструментов пока нет.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">
+    <path d="M60 90h980" stroke="#cfcfca" stroke-width="3"/>
+    <g fill="#fff" stroke="#8a8a85" stroke-width="2.5">
+      <circle cx="160" cy="90" r="12"/><circle cx="420" cy="90" r="12"/><circle cx="680" cy="90" r="12"/>
+    </g>
+    <circle cx="940" cy="90" r="15" fill="#f07d00"/>
+    <g fill="#5a5a54" font-size="22">
+      <text x="160" y="52">2021</text><text x="420" y="52">2023</text><text x="680" y="52">2025</text>
+      <text x="940" y="52" fill="#a85400" font-weight="700">2025–2026</text>
+    </g>
+    <g fill="#242424" font-size="28" font-weight="700">
+      <text x="160" y="148">Автодополнение</text><text x="420" y="148">Чат</text><text x="680" y="148">Агент</text>
+      <text x="940" y="148" fill="#d96f00">Несколько агентов</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="160" y="182">GitHub Copilot · Tabnine</text>
+      <text x="420" y="182">ChatGPT · Copilot Chat</text>
+      <text x="680" y="182">Copilot agent mode · Claude Code</text>
+      <text x="680" y="206">Codex · Copilot coding agent</text>
+      <text x="940" y="182">Субагенты</text>
+      <text x="940" y="206">GitHub Agent HQ</text>
+    </g>
+    <g fill="#242424" font-size="21">
+      <text x="160" y="252">видит код у курсора</text>
+      <text x="420" y="252">видит то, что ему дали</text>
+      <text x="680" y="252">сам ищет нужный код</text>
+      <text x="940" y="252">каждый видит свою часть</text>
+    </g>
+    <g fill="#a85400" font-size="21" font-style="italic">
+      <text x="160" y="282">дописывает строку</text>
+      <text x="420" y="282">отвечает на вопрос</text>
+      <text x="680" y="282">выполняет задачу</text>
+      <text x="940" y="282">делят задачу между собой</text>
+    </g>
+    <rect x="40" y="306" width="1020" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="64" y="338" fill="#a85400" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0.06em">В ABAP</text>
+    <path d="M70 352h440M70 346v12M510 346v12" stroke="#cfcfca" stroke-width="2"/>
+    <g fill="#242424" font-size="21">
+      <text x="290" y="382">Joule for Developers в ADT · 2025</text>
+      <text x="680" y="382">ADT MCP Server · 2026</text>
+      <text x="940" y="382" fill="#8a8a85">пока нет</text>
+    </g>
+    <path d="M60 420h966m-14-9 14 9-14 9" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="550" y="446" fill="#5a5a54" font-size="19">С каждым шагом AI видит больше и больше делает сам</text>
+  </g>
+</svg>

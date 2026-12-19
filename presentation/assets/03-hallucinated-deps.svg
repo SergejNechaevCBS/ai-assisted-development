@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" role="img" aria-labelledby="title desc">
+  <title id="title">Модели выдумывают правдоподобные зависимости</title>
+  <desc id="desc">USENIX Security 2025: в Python и JavaScript в среднем 21,7 процента рекомендованных пакетов у open-source моделей и 5,2 процента у коммерческих не существуют. SAP для ABAP обучила собственную модель на более чем 250 миллионах строк ABAP и 30 миллионах строк CDS.</desc>
+  <rect width="1100" height="400" rx="26" fill="#1e1e1e"/>
+  <g font-family="Aptos, system-ui, sans-serif">
+    <text x="60" y="66" fill="#d8d8d2" font-size="20">Доля выдуманных пакетов в сгенерированном коде · Python и JavaScript</text>
+    <text x="60" y="190" fill="#f07d00" font-size="110" font-weight="800">21,7%</text>
+    <text x="64" y="230" fill="#fff" font-size="20">open-source модели, в среднем</text>
+    <text x="400" y="190" fill="#ffe2c1" font-size="110" font-weight="800">5,2%</text>
+    <text x="404" y="230" fill="#fff" font-size="20">коммерческие модели, в среднем</text>
+    <text x="60" y="290" fill="#a3a39c" font-size="17">Spracklen et al., USENIX Security 2025</text>
+    <path d="M730 70v260" stroke="#46463f" stroke-width="2"/>
+    <text x="770" y="110" fill="#d8d8d2" font-size="20">А для ABAP SAP обучила</text>
+    <text x="770" y="138" fill="#d8d8d2" font-size="20">собственную модель:</text>
+    <text x="770" y="214" fill="#fff" font-size="64" font-weight="800">250 млн</text>
+    <text x="772" y="250" fill="#fff" font-size="20">строк ABAP + 30 млн строк CDS</text>
+    <text x="772" y="290" fill="#a3a39c" font-size="17">SAP, TechEd 2025</text>
+  </g>
+</svg>

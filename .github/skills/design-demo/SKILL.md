@@ -1,6 +1,7 @@
 ---
+name: design-demo
 description: "Спроектировать демо: сценарий в workbook и ABAP-объекты"
-agent: demo-engineer
+disable-model-invocation: true
 argument-hint: "номер темы с 🎬"
 ---
 Подготовь демо для темы №${input:topic:номер темы} из `presentation/outline.md`.

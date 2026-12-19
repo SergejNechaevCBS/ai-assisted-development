@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Отчёт больше, чем его исходник</title>
+  <desc id="desc">Над водой — исходник программы, его видит модель. Под водой — то, что тоже определяет поведение: DDIC с типом и единицей поля, enhancement и BAdI, customizing со статусами блокировки, версия языка и релиз, бизнес-процесс — что значит «к отгрузке».</desc>
+  <defs><clipPath id="r"><rect width="1100" height="440" rx="24"/></clipPath></defs>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">
+    <rect x="0" y="150" width="1100" height="290" fill="#e9eff2" clip-path="url(#r)"/>
+    <path d="M0 150h1100" stroke="#9fb3bf" stroke-width="2" stroke-dasharray="10 8"/>
+    <polygon points="390,150 450,40 650,40 710,150" fill="#fff" stroke="#cfcfca" stroke-width="1.5"/>
+    <text x="550" y="98" fill="#242424" font-size="26" font-weight="700">Исходник программы</text>
+    <text x="550" y="132" fill="#5a5a54" font-size="20">его видит модель</text>
+    <polygon points="390,150 710,150 900,396 200,396" fill="#d3dee4"/>
+    <g fill="#242424" font-size="23">
+      <text x="550" y="198">DDIC: тип и единица поля</text>
+      <text x="550" y="242">Enhancement, BAdI, вызывающие программы</text>
+      <text x="550" y="286">Customizing: какие статусы блокируют позицию</text>
+      <text x="550" y="330">Версия языка ABAP и релиз системы</text>
+      <text x="550" y="374">Бизнес-процесс и его термины</text>
+    </g>
+    <text x="1074" y="426" fill="#5a5a54" font-size="18" text-anchor="end">а поведение определяет и это</text>
+  </g>
+</svg>

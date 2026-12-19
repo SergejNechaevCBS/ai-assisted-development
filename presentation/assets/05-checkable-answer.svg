@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 426" role="img" aria-labelledby="title desc">
+  <title id="title">Ответ, который можно проверить</title>
+  <desc id="desc">Ответ AI из трёх частей. Нашёл в коде: условие пропускает любую позицию, где отгрузка больше нуля. Предполагаю: позиция 0010 доходит до условия с данными 10 заказано, 4 отгружено и отбрасывается здесь. Как проверить: остановиться перед IF и посмотреть ordered_qty и delivered_qty. Два исхода: видим 10 и 4 — причина в условии; другие значения или позиции нет — причина раньше, в выборке или расчёте. Ответ не чинит код, а говорит, что проверить дальше.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="330" height="196" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="52" fill="#242424" font-size="22" font-weight="700">Нашёл в коде</text>
+    <text x="34" y="96" fill="#242424" font-size="19">Условие пропускает</text>
+    <text x="34" y="124" fill="#242424" font-size="19">любую позицию, где</text>
+    <text x="34" y="152" fill="#242424" font-size="19">отгрузка больше нуля</text>
+
+    <path d="M346 108h30m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <rect x="385" y="10" width="330" height="196" rx="18" fill="#fff" stroke="#8a8a85" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <text x="409" y="52" fill="#242424" font-size="22" font-weight="700">Предполагаю</text>
+    <text x="409" y="96" fill="#242424" font-size="19">Позиция 0010 доходит</text>
+    <text x="409" y="124" fill="#242424" font-size="19">до условия с данными 10 / 4</text>
+    <text x="409" y="152" fill="#242424" font-size="19">и отбрасывается здесь</text>
+
+    <path d="M721 108h30m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <rect x="760" y="10" width="330" height="196" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="784" y="52" fill="#242424" font-size="22" font-weight="700">Как проверить</text>
+    <text x="784" y="96" fill="#242424" font-size="19">Остановиться перед IF</text>
+    <text x="784" y="124" fill="#242424" font-size="19">и посмотреть</text>
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="19" fill="#a85400">
+      <text x="784" y="156">ordered_qty</text>
+      <text x="784" y="184">delivered_qty</text>
+    </g>
+
+    <path d="M925 206v32M555 238h370M555 238v26M925 238v26" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+    <path d="M545 256l10 12 10-12M915 256l10 12 10-12" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <rect x="385" y="274" width="330" height="146" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="409" y="310" fill="#242424" font-size="21" font-weight="700">Другие значения</text>
+    <text x="409" y="338" fill="#242424" font-size="21" font-weight="700">или позиции нет</text>
+    <text x="409" y="372" fill="#5a5a54" font-size="19">Причина раньше: выборка</text>
+    <text x="409" y="398" fill="#5a5a54" font-size="19">или расчёт количества</text>
+
+    <rect x="760" y="274" width="330" height="146" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="784" y="318" fill="#d96f00" font-size="28" font-weight="800">Видим 10 и 4</text>
+    <text x="784" y="360" fill="#242424" font-size="19">Гипотеза подтвердилась:</text>
+    <text x="784" y="388" fill="#242424" font-size="19">причина в условии</text>
+
+    <text x="10" y="320" fill="#242424" font-size="24">Ответ ещё не чинит код.</text>
+    <text x="10" y="354" fill="#242424" font-size="24">Он говорит,</text>
+    <text x="10" y="388" fill="#242424" font-size="24"><tspan font-weight="700" fill="#a85400">что проверить дальше</tspan>.</text>
+  </g>
+</svg>

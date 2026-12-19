@@ -1,0 +1,284 @@
+/* Оформление по образцу корпоративного шаблона: светлый фон, оранжевый акцент #F07D00, шрифт Aptos. */
+
+section {
+  width: 1280px;
+  height: 720px;
+  box-sizing: border-box;
+  padding: 104px 64px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: linear-gradient(#f07d00, #f07d00) top left / 100% 12px no-repeat, #f7f7f5;
+  color: #242424;
+  font-family: Aptos, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+header {
+  top: 40px;
+  left: 64px;
+  right: 64px;
+  padding: 0;
+  color: #f07d00;
+  font-size: 17px;
+  letter-spacing: 0.02em;
+}
+
+footer {
+  left: 64px;
+  right: 120px;
+  bottom: 26px;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  font-size: 13px;
+}
+
+footer::after {
+  content: "cbs Corporate Business Solutions";
+}
+
+section::after {
+  right: 64px;
+  bottom: 26px;
+  padding: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+h1,
+h2 {
+  margin: 0 0 32px;
+  padding: 0;
+  border: none;
+  color: #242424;
+  font-family: "Aptos Display", Aptos, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+strong {
+  color: #b85f10;
+}
+
+a {
+  color: #f07d00;
+}
+
+/* Выноска: светло-оранжевая карточка, как «question callout» в образце. */
+blockquote {
+  margin: 4px 0 28px;
+  padding: 26px 34px;
+  border: 1.5px solid #f4c18b;
+  border-radius: 14px;
+  background: #fff1e3;
+  color: #242424;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+blockquote::before,
+blockquote::after {
+  content: none;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+/* Таблица: белая карточка с тонкой рамкой. */
+table {
+  display: table;
+  width: 100%;
+  margin: 4px 0 24px;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #e2e2de;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  font-size: 22px;
+}
+
+table th,
+table td {
+  padding: 13px 20px;
+  border: none;
+  background: #fff;
+  text-align: left;
+  vertical-align: top;
+}
+
+table th {
+  border-bottom: 3px solid #f07d00;
+  color: #666;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+table tr,
+table tr:nth-child(2n) {
+  border: none;
+  background: #fff;
+}
+
+table tbody tr + tr td {
+  border-top: 1px solid #e2e2de;
+}
+
+/* Маркированный список: оранжевые квадраты. */
+ul {
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+ul > li {
+  position: relative;
+  margin: 0 0 14px;
+  padding-left: 32px;
+}
+
+ul > li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.5em;
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  background: #f07d00;
+}
+
+/* Нумерованный список: номера в оранжевых кругах, как карточки образца. */
+ol {
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+ol > li {
+  position: relative;
+  min-height: 42px;
+  margin: 0 0 16px;
+  padding: 4px 0 0 60px;
+  counter-increment: step;
+}
+
+ol > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #f07d00;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 42px;
+  text-align: center;
+}
+
+code {
+  padding: 0.05em 0.35em;
+  border: 1px solid #e2e2de;
+  border-radius: 6px;
+  background: #fff;
+  color: #242424;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.86em;
+}
+
+pre {
+  margin: 4px 0 24px;
+  padding: 20px 26px;
+  border: 1px solid #e2e2de;
+  border-left: 6px solid #f07d00;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 21px;
+}
+
+pre code {
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 1em;
+}
+
+/* Обложка: тёмный фон с изображением и рамкой в оранжевом контуре. */
+section.cover {
+  padding: 150px 120px 60px;
+  background-color: #101010;
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+
+section.cover::before {
+  content: "";
+  position: absolute;
+  left: 64px;
+  top: 76px;
+  width: 760px;
+  height: 380px;
+  border: 2px solid #f07d00;
+  background: rgba(20, 20, 20, 0.86);
+}
+
+section.cover h1 {
+  position: relative;
+  margin: 0 0 40px;
+  max-width: 660px;
+  color: #fff;
+  font-size: 48px;
+}
+
+section.cover p {
+  position: relative;
+  max-width: 660px;
+  margin: 0 0 8px;
+  color: #ffe2c1;
+  font-size: 25px;
+}
+
+section.cover header,
+section.cover footer {
+  display: none;
+}
+
+/* Демо: акцент на действии докладчика. */
+section.demo {
+  background: linear-gradient(#f07d00, #f07d00) top left / 100% 12px no-repeat, #fff7ee;
+}
+
+section.demo h2 {
+  color: #b85f10;
+}
+
+/* Плашка «ДЕМО» на слайдах, которые описывают шаги живой демонстрации. */
+section.demo::before,
+section.demo-step::before {
+  content: "ДЕМО";
+  position: absolute;
+  top: 24px;
+  right: 64px;
+  padding: 4px 28px;
+  border-radius: 12px;
+  background: #d96f00;
+  color: #fff;
+  font-size: 46px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+}

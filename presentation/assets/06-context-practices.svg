@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Три приёма для долгих задач</title>
+  <desc id="desc">Первая сессия с исследованием сжимается в карточку задачи в файле: цель, контракт 10 из 4 даёт остаток 6, выдержки кода, открытые вопросы. Новая сессия начинает с карточки. Чтение большой трассы ST05 отдаётся субагенту в отдельном контексте, он возвращает десять строк со ссылками.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="290" height="230" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="155" y="52" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">Сессия 1</text>
+    <g fill="#e2e2de">
+      <rect x="36" y="76" width="238" height="16" rx="4"/><rect x="36" y="102" width="200" height="16" rx="4"/>
+      <rect x="36" y="154" width="220" height="16" rx="4"/><rect x="36" y="180" width="170" height="16" rx="4"/>
+    </g>
+    <rect x="36" y="128" width="238" height="16" rx="4" fill="#f07d00"/>
+    <text x="155" y="272" fill="#5a5a54" font-size="20" text-anchor="middle">тупики и старая</text>
+    <text x="155" y="298" fill="#5a5a54" font-size="20" text-anchor="middle">версия правила</text>
+
+    <path d="M308 125h64m-12-10 12 10-12 10" fill="none" stroke="#f07d00" stroke-width="3"/>
+    <text x="340" y="106" fill="#a85400" font-size="18" font-weight="700" text-anchor="middle">сжать</text>
+
+    <rect x="380" y="10" width="340" height="230" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="550" y="52" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">Карточка задачи</text>
+    <g fill="#242424" font-size="21">
+      <text x="406" y="96">Цель: где теряется 10/4</text>
+      <text x="406" y="130">Контракт: остаток 6</text>
+      <text x="406" y="164">Выдержки: расчёт, отбор</text>
+      <text x="406" y="198">Открыто: шаг в отладчике</text>
+    </g>
+    <text x="550" y="272" fill="#5a5a54" font-size="20" text-anchor="middle">файл в репозитории,</text>
+    <text x="550" y="298" fill="#5a5a54" font-size="20" text-anchor="middle">а не память чата</text>
+
+    <path d="M728 125h64m-12-10 12 10-12 10" fill="none" stroke="#f07d00" stroke-width="3"/>
+    <text x="760" y="106" fill="#a85400" font-size="18" font-weight="700" text-anchor="middle">начать</text>
+
+    <rect x="800" y="10" width="290" height="230" rx="18" fill="#fff" stroke="#f07d00" stroke-width="2"/>
+    <text x="945" y="52" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">Сессия 2</text>
+    <rect x="826" y="76" width="238" height="16" rx="4" fill="#f4c18b"/>
+    <rect x="826" y="102" width="170" height="16" rx="4" fill="#e2e2de"/>
+    <text x="945" y="272" fill="#5a5a54" font-size="20" text-anchor="middle">только состояние</text>
+    <text x="945" y="298" fill="#5a5a54" font-size="20" text-anchor="middle">задачи</text>
+
+    <rect x="10" y="330" width="1080" height="76" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="36" y="376" fill="#242424" font-size="23"><tspan font-weight="700" fill="#a85400">Субагент</tspan> читает трассу ST05 в своём контексте → возвращает 10 строк со ссылками</text>
+  </g>
+</svg>

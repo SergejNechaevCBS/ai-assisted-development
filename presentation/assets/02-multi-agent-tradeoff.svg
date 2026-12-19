@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Производители в 2026 году: думают параллельно, пишет один</title>
+  <desc id="desc">Anthropic, февраль 2026: 16 агентов за две недели написали компилятор C, около 20 тысяч долларов. Cursor, январь 2026: 20 агентов с блокировками работали как 2–3. GitHub, апрель 2026: субагенты делят файловую систему без блокировок, последняя запись молча побеждает. OpenAI, февраль 2026: каждый агент Codex работает в изолированной копии кода. Cognition, апрель 2026, через 10 месяцев после статьи Don't Build Multi-Agents: работает узкий класс систем, где агенты добавляют интеллект, а запись остаётся однопоточной.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="10" width="255" height="270" rx="18"/><rect x="285" y="10" width="255" height="270" rx="18"/>
+      <rect x="560" y="10" width="255" height="270" rx="18"/><rect x="835" y="10" width="255" height="270" rx="18"/>
+    </g>
+    <g fill="#5a5a54" font-size="18">
+      <text x="32" y="46">Anthropic · февраль 2026</text><text x="307" y="46">Cursor · январь 2026</text>
+      <text x="582" y="46">GitHub · апрель 2026</text><text x="857" y="46">OpenAI · февраль 2026</text>
+    </g>
+    <g fill="#242424" font-weight="800">
+      <text x="30" y="118" font-size="44">$20 000</text>
+      <text x="305" y="118" font-size="44">20 → 2–3</text>
+      <text x="580" y="118" font-size="44">конфликт</text>
+      <text x="855" y="118" font-size="44">изоляция</text>
+    </g>
+    <g fill="#242424" font-size="19">
+      <text x="32" y="162">16 агентов за две недели</text><text x="32" y="188">написали компилятор C</text><text x="32" y="214">на 100 000 строк</text>
+      <text x="307" y="162">20 агентов с блокиров-</text><text x="307" y="188">ками файлов работали</text><text x="307" y="214">как два-три</text>
+      <text x="582" y="162">агенты пишут в общие</text><text x="582" y="188">файлы, и последний</text><text x="582" y="214">незаметно затирает всех</text>
+      <text x="857" y="162">каждый агент работает</text><text x="857" y="188">в своей копии</text><text x="857" y="214">репозитория</text>
+    </g>
+    <g fill="#8a8a85" font-size="17">
+      <text x="32" y="260">дорого</text><text x="307" y="260">медленно</text>
+      <text x="582" y="260">можно потерять код</text><text x="857" y="260">так решает OpenAI</text>
+    </g>
+    <rect x="10" y="304" width="1080" height="136" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="342" fill="#a85400" font-size="18" font-weight="700">Cognition, апрель 2026, через 10 месяцев после статьи «Don’t Build Multi-Agents»:</text>
+    <text x="36" y="384" fill="#242424" font-size="25" font-weight="700" font-style="italic">“…a narrower class works, where agents contribute intelligence</text>
+    <text x="36" y="418" fill="#242424" font-size="25" font-weight="700" font-style="italic">while writes stay single-threaded.”</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Тот же промпт и три добавления</title>
+  <desc id="desc">Сверху то, что AI уже видел в теме 04: просьба «Исправь отчёт: он не показывает часть заказов» и условие, которое пропускает позицию с отгрузкой. Ниже три добавления: ожидаемый результат на примере (позиция 0010, заказано 10, отгружено 4, строка нужна с остатком 6), связанный код (расчёт отгруженного количества и весь цикл отбора) и instruction-файл с релизом системы и правилом отделять найденное в коде от предположений. Вывод: добавили не абзацы текста, а то, что AI не может угадать.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="28" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.06em">ЧТО AI УЖЕ ВИДЕЛ</text>
+    <rect x="10" y="42" width="1080" height="86" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="78" fill="#5a5a54" font-size="21">«Исправь отчёт: он не показывает часть заказов»</text>
+    <text x="34" y="111" fill="#5a5a54" font-size="19" font-family="'SF Mono', Menlo, Consolas, monospace">IF ls_demo_item-delivered_qty &gt; 0. CONTINUE. ENDIF.</text>
+
+    <text x="10" y="170" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.06em">ЧТО ДОБАВИЛИ</text>
+
+    <rect x="10" y="184" width="346" height="198" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="232" fill="#d96f00" font-size="40" font-weight="800">1</text>
+    <text x="68" y="228" fill="#242424" font-size="22" font-weight="700">Ожидаемый результат</text>
+    <text x="34" y="272" fill="#242424" font-size="19">Позиция 0010:</text>
+    <text x="34" y="300" fill="#242424" font-size="19">заказано 10, отгружено 4</text>
+    <text x="34" y="338" fill="#a85400" font-size="21" font-weight="700">строка нужна, остаток 6</text>
+
+    <rect x="377" y="184" width="346" height="198" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="401" y="232" fill="#d96f00" font-size="40" font-weight="800">2</text>
+    <text x="435" y="228" fill="#242424" font-size="22" font-weight="700">Связанный код</text>
+    <text x="401" y="272" fill="#242424" font-size="19">Расчёт отгруженного</text>
+    <text x="401" y="300" fill="#242424" font-size="19">количества и весь цикл</text>
+    <text x="401" y="328" fill="#242424" font-size="19">отбора строк</text>
+
+    <rect x="744" y="184" width="346" height="198" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="768" y="232" fill="#d96f00" font-size="40" font-weight="800">3</text>
+    <text x="802" y="228" fill="#242424" font-size="22" font-weight="700">Instruction-файл</text>
+    <text x="768" y="272" fill="#242424" font-size="19">Релиз системы и правило</text>
+    <text x="768" y="300" fill="#242424" font-size="19">«отделяй найденное в коде</text>
+    <text x="768" y="328" fill="#242424" font-size="19">от предположений»</text>
+    <text x="768" y="364" fill="#5a5a54" font-size="19">подключается сам</text>
+
+    <text x="10" y="428" fill="#242424" font-size="24">Добавили не абзацы текста, а то, что AI <tspan font-weight="700" fill="#a85400">не может угадать</tspan>.</text>
+  </g>
+</svg>
