@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Середина длинного контекста остаётся слепой зоной</title>
+  <desc id="desc">Слева схема Lost in the Middle (Liu et al., 2024): качество ответа высокое, когда нужное в начале или в конце входа, и проседает, когда оно в середине. Справа два подтверждения 2026 года. Теория (Chowdhury, 2026): U-образный провал есть ещё до обучения, и обычное обучение его не убирает. Агенты (Martin и Roger, Anthropic, 2026): Opus 4.6 замечает опасное действие кодового агента в 98,6% случаев в коротком журнале и в 88% случаев, если перед ним 800K токенов обычной работы. Вывод: важное кладём в начало или в конец, лишнее убираем из окна.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="515" height="380" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="50" fill="#242424" font-size="22" font-weight="700">Lost in the Middle</text>
+    <text x="34" y="78" fill="#5a5a54" font-size="19">Liu et al., 2024</text>
+    <rect x="196" y="104" width="150" height="214" fill="#fff1e3"/>
+    <text x="34" y="122" fill="#5a5a54" font-size="19">качество</text>
+    <path d="M34 318h470" stroke="#cfcfca" stroke-width="2"/>
+    <path d="M52 146C130 150 170 290 271 292S420 150 496 136" fill="none" stroke="#5a5a54" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="52" cy="146" r="7" fill="#5a5a54"/>
+    <circle cx="271" cy="292" r="8" fill="#f07d00"/>
+    <circle cx="496" cy="136" r="7" fill="#5a5a54"/>
+    <text x="34" y="350" fill="#5a5a54" font-size="19">начало</text>
+    <text x="271" y="350" fill="#a85400" font-size="19" font-weight="700" text-anchor="middle">середина</text>
+    <text x="504" y="350" fill="#5a5a54" font-size="19" text-anchor="end">конец</text>
+    <text x="34" y="378" fill="#5a5a54" font-size="19">где во входе лежит нужное</text>
+
+    <rect x="545" y="10" width="545" height="150" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="569" y="44" fill="#a85400" font-size="19" font-weight="700">2026 · теория</text>
+    <text x="569" y="80" fill="#242424" font-size="21">Провал в середине есть ещё до обучения,</text>
+    <text x="569" y="108" fill="#242424" font-size="21">и обычное обучение его не убирает</text>
+    <text x="569" y="142" fill="#5a5a54" font-size="19">Chowdhury, 2026</text>
+
+    <rect x="545" y="176" width="545" height="214" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="569" y="210" fill="#a85400" font-size="19" font-weight="700">2026 · агенты в коде</text>
+    <text x="569" y="276" fill="#d96f00" font-size="56" font-weight="800">98,6% → 88%</text>
+    <text x="569" y="314" fill="#242424" font-size="19">Opus 4.6 замечает опасное действие агента:</text>
+    <text x="569" y="340" fill="#242424" font-size="19">в коротком журнале → после 800K токенов работы</text>
+    <text x="569" y="374" fill="#5a5a54" font-size="19">Martin, Roger · Anthropic, 2026</text>
+
+    <text x="10" y="436" fill="#242424" font-size="23">Важное кладём <tspan font-weight="700" fill="#a85400">в начало или в конец</tspan>, лишнее убираем из окна.</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Vendors in 2026: think in parallel, one writes</title>
+  <desc id="desc">Anthropic, February 2026: 16 agents wrote a C compiler in two weeks for about 20 thousand dollars. Cursor, January 2026: 20 agents with locking worked like 2–3. GitHub, April 2026: subagents share a filesystem with no file locking, the last write silently wins. OpenAI, February 2026: each Codex agent works on an isolated copy of the code. Cognition, April 2026, 10 months after the article Don't Build Multi-Agents: a narrower class of systems works, where agents contribute intelligence while writes stay single-threaded.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="10" width="255" height="270" rx="18"/><rect x="285" y="10" width="255" height="270" rx="18"/>
+      <rect x="560" y="10" width="255" height="270" rx="18"/><rect x="835" y="10" width="255" height="270" rx="18"/>
+    </g>
+    <g fill="#5a5a54" font-size="18">
+      <text x="32" y="46">Anthropic · February 2026</text><text x="307" y="46">Cursor · January 2026</text>
+      <text x="582" y="46">GitHub · April 2026</text><text x="857" y="46">OpenAI · February 2026</text>
+    </g>
+    <g fill="#242424" font-weight="800">
+      <text x="30" y="118" font-size="44">$20,000</text>
+      <text x="305" y="118" font-size="44">20 → 2–3</text>
+      <text x="580" y="118" font-size="44">conflict</text>
+      <text x="855" y="118" font-size="44">isolation</text>
+    </g>
+    <g fill="#242424" font-size="19">
+      <text x="32" y="162">16 agents in two weeks</text><text x="32" y="188">wrote a C compiler</text><text x="32" y="214">of 100,000 lines</text>
+      <text x="307" y="162">20 agents with file</text><text x="307" y="188">locking worked</text><text x="307" y="214">like two or three</text>
+      <text x="582" y="162">agents write to shared</text><text x="582" y="188">files, and the last one</text><text x="582" y="214">silently overwrites all</text>
+      <text x="857" y="162">every agent works</text><text x="857" y="188">in its own copy</text><text x="857" y="214">of the repository</text>
+    </g>
+    <g fill="#8a8a85" font-size="17">
+      <text x="32" y="260">expensive</text><text x="307" y="260">slow</text>
+      <text x="582" y="260">code can get lost</text><text x="857" y="260">OpenAI’s answer</text>
+    </g>
+    <rect x="10" y="304" width="1080" height="136" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="342" fill="#a85400" font-size="18" font-weight="700">Cognition, April 2026, 10 months after the article “Don’t Build Multi-Agents”:</text>
+    <text x="36" y="384" fill="#242424" font-size="25" font-weight="700" font-style="italic">“…a narrower class works, where agents contribute intelligence</text>
+    <text x="36" y="418" fill="#242424" font-size="25" font-weight="700" font-style="italic">while writes stay single-threaded.”</text>
+  </g>
+</svg>

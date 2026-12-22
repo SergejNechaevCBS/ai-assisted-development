@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">AI-friendly codebase: on clean code the agent is no more accurate, but it wanders less and spends fewer tokens</title>
+  <desc id="desc">At the top, a quote from Markus Borg, CodeScene, December 2026: “Just like humans, AI struggles in unhealthy code. The smaller the model, the bigger the challenge.” Below, data from Trivedi and Schmitt, 2026: Claude Code on Claude Sonnet 4.6, clean code versus messy code, 660 runs. The share of solved tasks does not change: 92 percent on messy code and 91 on clean code. Input tokens are 7 percent lower. Re-reads of already edited files are 34 percent lower, and 51 percent lower on tasks that span several modules. At the bottom, data from Gullstrand Heander et al., 2026: review and fixing on healthy code take 22–35 percent fewer tokens for claude-sonnet-5, Qwen3.6 and deepseek-v4-flash.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="4" width="1080" height="92" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="48" fill="#242424" font-size="22" font-style="italic">“Just like humans, AI struggles in unhealthy code. The smaller the model, the bigger the challenge.”</text>
+    <text x="34" y="80" fill="#5a5a54" font-size="19">— Markus Borg, CodeScene, December 2026</text>
+
+    <text x="10" y="140" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">CLAUDE CODE ON SONNET 4.6: CLEAN CODE VS. MESSY CODE, 660 RUNS</text>
+
+    <rect x="10" y="156" width="255" height="178" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="222" fill="#8a8a85" font-size="56" font-weight="800">92 → 91</text>
+    <text x="34" y="262" fill="#242424" font-size="21">% of tasks solved:</text>
+    <text x="34" y="290" fill="#242424" font-size="21" font-weight="700">no change</text>
+
+    <rect x="285" y="156" width="255" height="178" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="309" y="222" fill="#d96f00" font-size="64" font-weight="800">−7%</text>
+    <text x="309" y="262" fill="#242424" font-size="21">input tokens</text>
+
+    <rect x="560" y="156" width="255" height="178" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="584" y="222" fill="#d96f00" font-size="64" font-weight="800">−34%</text>
+    <text x="584" y="262" fill="#242424" font-size="21">re-reads of</text>
+    <text x="584" y="290" fill="#242424" font-size="21">edited files</text>
+
+    <rect x="835" y="156" width="255" height="178" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="859" y="222" fill="#d96f00" font-size="64" font-weight="800">−51%</text>
+    <text x="859" y="262" fill="#242424" font-size="21">re-reads when</text>
+    <text x="859" y="290" fill="#242424" font-size="21">the task spans</text>
+    <text x="859" y="318" fill="#242424" font-size="21">several modules</text>
+
+    <text x="10" y="388" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AGENTIC REVIEW AND FIXING, 465 CHANGES</text>
+    <text x="10" y="428" fill="#242424" font-size="23">On healthy code, <tspan font-weight="800" fill="#d96f00">22–35%</tspan> fewer tokens: claude-sonnet-5, Qwen3.6, deepseek-v4-flash</text>
+  </g>
+</svg>

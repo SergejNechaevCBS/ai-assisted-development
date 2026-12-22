@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">С AI задачу решили, а код поняли хуже</title>
+  <desc id="desc">Эксперимент Anthropic, 52 разработчика. Тест на понимание сразу после задачи: без AI 67%, с AI 50%. С AI справились примерно на 2 минуты быстрее, разница незначима. Больше всего отстали в вопросах на отладку. Справа: балл ниже 40% у тех, кто отдавал AI написание кода или отладку; балл 65% и выше у тех, кто после генерации расспрашивал AI, просил код с объяснением или задавал вопросы о понятиях.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="28" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">ТЕСТ НА ПОНИМАНИЕ СРАЗУ ПОСЛЕ ЗАДАЧИ</text>
+
+    <text x="10" y="112" fill="#242424" font-size="22">Без AI</text>
+    <rect x="110" y="84" width="248" height="40" rx="6" fill="#cfcfca"/>
+    <text x="370" y="114" fill="#242424" font-size="30" font-weight="800">67%</text>
+
+    <text x="10" y="192" fill="#242424" font-size="22">С AI</text>
+    <rect x="110" y="164" width="185" height="40" rx="6" fill="#f07d00"/>
+    <text x="307" y="194" fill="#d96f00" font-size="30" font-weight="800">50%</text>
+
+    <path d="M110 70v150" stroke="#8a8a85" stroke-width="1.5"/>
+    <text x="10" y="266" fill="#5a5a54" font-size="19">С AI быстрее примерно на 2 минуты,</text>
+    <text x="10" y="292" fill="#5a5a54" font-size="19">и эта разница незначима</text>
+    <text x="10" y="338" fill="#242424" font-size="20">Больше всего отстали</text>
+    <text x="10" y="366" fill="#242424" font-size="20" font-weight="700">в вопросах на отладку</text>
+
+    <text x="512" y="28" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">ВАЖНО, КАК ПОЛЬЗОВАЛИСЬ AI</text>
+    <rect x="512" y="44" width="578" height="140" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="536" y="84" fill="#242424" font-size="23" font-weight="700">Балл ниже 40%</text>
+    <text x="536" y="122" fill="#5a5a54" font-size="20">отдавали AI написание кода</text>
+    <text x="536" y="152" fill="#5a5a54" font-size="20">просили AI найти и исправить ошибку за них</text>
+
+    <rect x="512" y="204" width="578" height="170" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="536" y="244" fill="#d96f00" font-size="24" font-weight="800">Балл 65% и выше</text>
+    <text x="536" y="282" fill="#242424" font-size="20">после генерации расспрашивали AI о коде</text>
+    <text x="536" y="312" fill="#242424" font-size="20">просили код вместе с объяснением</text>
+    <text x="536" y="342" fill="#242424" font-size="20">задавали вопросы о понятиях, код писали сами</text>
+
+    <text x="10" y="424" fill="#5a5a54" font-size="19">52 разработчика, в основном junior · незнакомая библиотека · половина работала с AI</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">What the AI received and what nobody told it</title>
+  <desc id="desc">On the left, what the AI receives: the request “Fix the report: it doesn't show some of the orders” and a snippet of the old report that skips an item if anything has already been delivered for it. On the right, what the AI doesn't know: which row the business expects to see. Item 0010, 10 ordered, 4 delivered, must stay in the report with an open quantity of 6.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="28" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">WHAT THE AI GETS IN ONE MESSAGE</text>
+    <rect x="10" y="44" width="570" height="308" rx="18" fill="#fff" stroke="#5a5a54" stroke-width="2.5"/>
+    <rect x="10" y="44" width="570" height="38" rx="18" fill="#5a5a54"/>
+    <rect x="10" y="64" width="570" height="18" fill="#5a5a54"/>
+    <text x="32" y="70" fill="#fff" font-size="17" font-weight="700">Prompt for the AI</text>
+    <text x="32" y="114" fill="#5a5a54" font-size="16">Request</text>
+    <text x="32" y="144" fill="#242424" font-size="21" font-weight="700">“Fix the report: it doesn't show some of the orders”</text>
+    <path d="M32 166h526" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="32" y="194" fill="#5a5a54" font-size="16">Snippet of the old report (this is where the bug is)</text>
+    <rect x="32" y="206" width="526" height="104" rx="8" fill="#f7f7f5"/>
+    <rect x="32" y="206" width="5" height="104" fill="#f07d00"/>
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="22" fill="#242424">
+      <text x="50" y="238">IF ls_demo_item-delivered_qty &gt; 0.</text>
+      <text x="78" y="268">CONTINUE.</text>
+      <text x="50" y="298">ENDIF.</text>
+    </g>
+    <text x="32" y="336" fill="#a85400" font-size="18">something delivered for the item → skip the row</text>
+
+    <path d="M596 200h40m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <text x="652" y="28" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">WHAT THE AI DOESN'T KNOW</text>
+    <rect x="652" y="44" width="438" height="308" rx="16" fill="#fff" stroke="#f07d00" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="676" y="86" fill="#242424" font-size="22" font-weight="700">What result the business needs</text>
+    <text x="676" y="138" fill="#5a5a54" font-size="19">Item 0010</text>
+    <text x="676" y="174" fill="#242424" font-size="21"><tspan font-weight="800">10</tspan> ordered, <tspan font-weight="800">4</tspan> delivered</text>
+    <text x="676" y="236" fill="#d96f00" font-size="30" font-weight="800">open quantity 6,</text>
+    <text x="676" y="272" fill="#d96f00" font-size="30" font-weight="800">the row is needed</text>
+    <text x="676" y="322" fill="#5a5a54" font-size="18">neither the request nor the code says so</text>
+
+    <text x="10" y="404" fill="#242424" font-size="23">The code says <tspan font-weight="700">whom to skip</tspan>. But it doesn't say <tspan font-weight="700" fill="#a85400">whom to show</tspan>.</text>
+  </g>
+</svg>

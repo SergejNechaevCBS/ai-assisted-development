@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 426" role="img" aria-labelledby="title desc">
+  <title id="title">An answer you can check</title>
+  <desc id="desc">An AI answer in three parts. Found in the code: the condition skips any item where the delivered quantity is greater than zero. Assumption: item 0010 reaches the condition with 10 ordered and 4 delivered and is dropped here. How to check: stop before the IF and look at ordered_qty and delivered_qty. Two outcomes: we see 10 and 4, so the cause is the condition; other values or no item, so the cause is earlier, in the selection or the calculation. The answer doesn't fix the code; it tells you what to check next.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="330" height="196" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="52" fill="#242424" font-size="22" font-weight="700">Found in the code</text>
+    <text x="34" y="96" fill="#242424" font-size="19">The condition skips</text>
+    <text x="34" y="124" fill="#242424" font-size="19">any item where the</text>
+    <text x="34" y="152" fill="#242424" font-size="19">delivered quantity is above 0</text>
+
+    <path d="M346 108h30m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <rect x="385" y="10" width="330" height="196" rx="18" fill="#fff" stroke="#8a8a85" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <text x="409" y="52" fill="#242424" font-size="22" font-weight="700">I assume</text>
+    <text x="409" y="96" fill="#242424" font-size="19">Item 0010 reaches</text>
+    <text x="409" y="124" fill="#242424" font-size="19">the condition with 10 / 4</text>
+    <text x="409" y="152" fill="#242424" font-size="19">and is dropped here</text>
+
+    <path d="M721 108h30m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <rect x="760" y="10" width="330" height="196" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="784" y="52" fill="#242424" font-size="22" font-weight="700">How to check</text>
+    <text x="784" y="96" fill="#242424" font-size="19">Stop before the IF</text>
+    <text x="784" y="124" fill="#242424" font-size="19">and look at</text>
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="19" fill="#a85400">
+      <text x="784" y="156">ordered_qty</text>
+      <text x="784" y="184">delivered_qty</text>
+    </g>
+
+    <path d="M925 206v32M555 238h370M555 238v26M925 238v26" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+    <path d="M545 256l10 12 10-12M915 256l10 12 10-12" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <rect x="385" y="274" width="330" height="146" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="409" y="310" fill="#242424" font-size="21" font-weight="700">Other values</text>
+    <text x="409" y="338" fill="#242424" font-size="21" font-weight="700">or no item at all</text>
+    <text x="409" y="372" fill="#5a5a54" font-size="19">The cause is earlier: selection</text>
+    <text x="409" y="398" fill="#5a5a54" font-size="19">or quantity calculation</text>
+
+    <rect x="760" y="274" width="330" height="146" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="784" y="318" fill="#d96f00" font-size="28" font-weight="800">We see 10 and 4</text>
+    <text x="784" y="360" fill="#242424" font-size="19">Hypothesis confirmed:</text>
+    <text x="784" y="388" fill="#242424" font-size="19">the cause is the condition</text>
+
+    <text x="10" y="320" fill="#242424" font-size="24">The answer doesn't</text>
+    <text x="10" y="354" fill="#242424" font-size="24">fix the code yet. It says</text>
+    <text x="10" y="388" fill="#242424" font-size="24"><tspan font-weight="700" fill="#a85400">what to check next</tspan>.</text>
+  </g>
+</svg>

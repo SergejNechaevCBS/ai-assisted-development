@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Что говорят о длинном контексте</title>
+  <desc id="desc">Четыре цитаты о проблеме. Andrej Karpathy, 2025: “Too much or too irrelevant and the LLM costs might go up and performance might come down.” Drew Breunig, 2025: “…in reality, longer contexts do not generate better responses.” OpenAI, GPT-6 Astra, 2026: “Each compaction can leave out details about why a fix failed or how a component behaves.” Anthropic, Claude Code best practices, 2026: “…you'll rarely run out of context. You can still pay for context you don't need, though.” Вывод Anthropic, 2025: “…the smallest possible set of high-signal tokens that maximize the likelihood of some desired outcome.”</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="535" height="122" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="48" fill="#242424" font-size="20" font-style="italic">“Too much or too irrelevant and the LLM costs</text>
+    <text x="34" y="76" fill="#242424" font-size="20" font-style="italic">might go up and performance might come down.”</text>
+    <text x="34" y="112" fill="#5a5a54" font-size="19">Andrej Karpathy, 2025</text>
+
+    <rect x="555" y="10" width="535" height="122" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="579" y="48" fill="#242424" font-size="20" font-style="italic">“…in reality, longer contexts do not generate</text>
+    <text x="579" y="76" fill="#242424" font-size="20" font-style="italic">better responses.”</text>
+    <text x="579" y="112" fill="#5a5a54" font-size="19">Drew Breunig, 2025</text>
+
+    <rect x="10" y="144" width="535" height="122" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="182" fill="#242424" font-size="20" font-style="italic">“Each compaction can leave out details about</text>
+    <text x="34" y="210" fill="#242424" font-size="20" font-style="italic">why a fix failed or how a component behaves.”</text>
+    <text x="34" y="246" fill="#5a5a54" font-size="19">OpenAI, GPT-6 Astra, 2026</text>
+
+    <rect x="555" y="144" width="535" height="122" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="579" y="182" fill="#242424" font-size="20" font-style="italic">“…you'll rarely run out of context. You can</text>
+    <text x="579" y="210" fill="#242424" font-size="20" font-style="italic">still pay for context you don't need, though.”</text>
+    <text x="579" y="246" fill="#5a5a54" font-size="19">Anthropic, Claude Code best practices, 2026</text>
+
+    <rect x="10" y="290" width="1080" height="150" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="338" fill="#242424" font-size="26" font-weight="700">“…the smallest possible set of <tspan fill="#d96f00">high-signal tokens</tspan></text>
+    <text x="34" y="374" fill="#242424" font-size="26" font-weight="700">that maximize the likelihood of some desired outcome.”</text>
+    <text x="34" y="416" fill="#5a5a54" font-size="19">Anthropic, Effective context engineering for AI agents, 2025</text>
+  </g>
+</svg>

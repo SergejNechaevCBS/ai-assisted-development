@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Документ от AI: наблюдение со ссылкой отдельно от вопроса к бизнесу</title>
+  <desc id="desc">Слева карточка «Наблюдение: есть в коде, проверяется ссылкой»: include F01, строка 74, условие IF ls_demo_item-delivered_qty условие IF lv_flag2 = abap_true, CONTINUEgt; 0, CONTINUE; цитата Nik Malykhin, martinfowler.com, 2026: «Cite specific lines of code as forensic evidence.» Справа карточка «Открытый вопрос: в коде нет, отвечает бизнес»: показывать ли заблокированную позицию с остатком 6? Цитата Anthropic: «the information that was never in the repo». Внизу данные эксперимента 2026 года: программисты распознали верное описание поведения функции в 74 процентах случаев, неверное — в 49, а уверенность в обоих случаях около 4 из 5.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="4" width="525" height="280" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="32" y="40" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">НАБЛЮДЕНИЕ</text>
+    <text x="32" y="72" fill="#242424" font-size="23" font-weight="700">Есть в коде, проверяется ссылкой</text>
+    <rect x="32" y="92" width="481" height="104" rx="8" fill="#f7f7f5"/>
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="19">
+      <text x="48" y="122" fill="#a85400">F01, стр. 74:</text>
+      <text x="48" y="152" fill="#242424">IF ls_demo_item-delivered_qty &gt; 0.</text>
+      <text x="48" y="180" fill="#242424">&#160;&#160;CONTINUE.</text>
+    </g>
+    <text x="32" y="234" fill="#242424" font-size="20" font-style="italic">“Cite specific lines of code as ‘forensic evidence.’”</text>
+    <text x="32" y="262" fill="#5a5a54" font-size="19">— Nik Malykhin, martinfowler.com, 2026</text>
+
+    <rect x="565" y="4" width="525" height="280" rx="18" fill="#fff1e3" stroke="#f07d00" stroke-dasharray="8 6" stroke-width="1.5"/>
+    <text x="587" y="40" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ОТКРЫТЫЙ ВОПРОС</text>
+    <text x="587" y="72" fill="#242424" font-size="23" font-weight="700">В коде нет, отвечает бизнес</text>
+    <text x="587" y="132" fill="#242424" font-size="26" font-weight="700">Показывать ли</text>
+    <text x="587" y="166" fill="#242424" font-size="26" font-weight="700">заблокированную позицию</text>
+    <text x="587" y="200" fill="#d96f00" font-size="26" font-weight="800">с остатком 6?</text>
+    <text x="587" y="234" fill="#242424" font-size="20" font-style="italic">“the information that was never in the repo”</text>
+    <text x="587" y="262" fill="#5a5a54" font-size="19">— Anthropic, Claude Code Docs</text>
+
+    <text x="10" y="328" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">86 ПРОГРАММИСТОВ ПРОВЕРЯЮТ ОПИСАНИЕ ПОВЕДЕНИЯ ФУНКЦИИ, 2026</text>
+    <text x="10" y="404" fill="#8a8a85" font-size="64" font-weight="800">74%</text>
+    <text x="160" y="380" fill="#242424" font-size="20">верных описаний</text>
+    <text x="160" y="406" fill="#242424" font-size="20">распознали</text>
+    <text x="380" y="404" fill="#d96f00" font-size="64" font-weight="800">49%</text>
+    <text x="530" y="380" fill="#242424" font-size="20">неверных описаний</text>
+    <text x="530" y="406" fill="#242424" font-size="20">распознали</text>
+    <text x="790" y="404" fill="#242424" font-size="64" font-weight="800">≈4/5</text>
+    <text x="945" y="380" fill="#242424" font-size="20">уверенность</text>
+    <text x="945" y="406" fill="#242424" font-size="20">в обоих случаях</text>
+    <text x="10" y="448" fill="#5a5a54" font-size="19">Поэтому проверяет ссылка, а не убедительность текста</text>
+  </g>
+</svg>

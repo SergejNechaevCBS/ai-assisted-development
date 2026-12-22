@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Files and branches versus one dev system</title>
+  <desc id="desc">On the left, the world of files: two agents work in their own sandboxes and branches, changes are merged, and a conflict shows up in the diff. On the right, ABAP: both agents work in one dev system; an object opened for editing is locked; activation follows dependencies — DDIC, CDS, class. At the bottom, an Anthropic quote saying that tasks with shared context and many dependencies are not yet a good fit for multi-agent systems.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="270" y="30" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">A regular repository</text>
+    <g stroke="#8a8a85" stroke-width="3" fill="none">
+      <path d="M40 160h460"/><path d="M110 160c40 0 40-62 80-62h160c40 0 40 62 80 62"/><path d="M110 160c40 0 40 62 80 62h160c40 0 40-62 80-62"/>
+    </g>
+    <g fill="#fff" stroke="#cfcfca" stroke-width="1.5"><rect x="200" y="76" width="140" height="44" rx="10"/><rect x="200" y="200" width="140" height="44" rx="10"/></g>
+    <g fill="#242424" font-size="21" text-anchor="middle"><text x="270" y="105">Agent 1</text><text x="270" y="229">Agent 2</text></g>
+    <circle cx="430" cy="160" r="11" fill="#8a8a85"/>
+    <text x="270" y="292" fill="#5a5a54" font-size="21" text-anchor="middle">each has its own branch;</text>
+    <text x="270" y="320" fill="#5a5a54" font-size="21" text-anchor="middle">conflicts show up at merge</text>
+
+    <path d="M550 20v320" stroke="#e2e2de" stroke-width="2"/>
+
+    <text x="825" y="30" fill="#d96f00" font-size="24" font-weight="700" text-anchor="middle">ABAP: one development system</text>
+    <rect x="600" y="52" width="450" height="220" rx="18" fill="#fff" stroke="#f07d00" stroke-width="2"/>
+    <rect x="626" y="76" width="190" height="44" rx="10" fill="#f1f1ee"/>
+    <rect x="834" y="76" width="190" height="44" rx="10" fill="none" stroke="#8a8a85" stroke-dasharray="6 6"/>
+    <g font-size="21" text-anchor="middle"><text x="721" y="105" fill="#242424">Agent 1 edits</text><text x="929" y="105" fill="#5a5a54">Agent 2 waits</text></g>
+    <text x="825" y="164" fill="#a85400" font-size="19" font-weight="700" text-anchor="middle">🔒 ZCL_DEMO_OPEN_ITEMS is locked</text>
+    <g font-size="21" text-anchor="middle" fill="#242424">
+      <rect x="630" y="196" width="110" height="44" rx="10" fill="#f1f1ee"/><text x="685" y="225">DDIC</text>
+      <rect x="770" y="196" width="110" height="44" rx="10" fill="#f1f1ee"/><text x="825" y="225">CDS</text>
+      <rect x="910" y="196" width="110" height="44" rx="10" fill="#f1f1ee"/><text x="965" y="225">Class</text>
+    </g>
+    <path d="M744 218h20m-8-7 8 7-8 7M884 218h20m-8-7 8 7-8 7" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="825" y="306" fill="#5a5a54" font-size="21" text-anchor="middle">activation follows dependencies;</text>
+    <text x="825" y="334" fill="#5a5a54" font-size="21" text-anchor="middle">an error leaves inactive versions</text>
+
+    <rect x="10" y="362" width="1080" height="80" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="550" y="396" fill="#242424" font-size="20" font-style="italic" text-anchor="middle">“…domains that require all agents to share the same context or involve many dependencies</text>
+    <text x="550" y="426" fill="#242424" font-size="20" font-style="italic" text-anchor="middle">between agents are not a good fit for multi-agent systems today.” — Anthropic, 2025</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Когнитивный долг: перед «Принять» отвечаем на два вопроса</title>
+  <desc id="desc">Сверху цитата Thoughtworks Technology Radar, апрель 2026: «Codebase cognitive debt is the growing gap between a system’s implementation and a team’s shared understanding of how and why it works.» Долг копится в головах, а не в коде. Ниже слева правка от AI: позиция пропускается, только если отгружено не меньше заказанного; тест 10/4 проходит. Справа два вопроса из цитаты. How: почему строка появилась — условие сравнивает отгрузку с заказом, а не проверяет сам факт отгрузки; ответ в коде. Why: почему она должна появиться — бизнесу нужны позиции, по которым ещё есть что отгружать; в коде ответа нет. Внизу проверка: заблокированная позиция с остатком 6 — что покажет отчёт и почему?</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="4" width="1080" height="124" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="32" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">ДОЛГ КОПИТСЯ В ГОЛОВАХ, А НЕ В КОДЕ</text>
+    <text x="34" y="66" fill="#242424" font-size="22" font-style="italic">“Codebase cognitive debt is the growing gap between a system’s implementation</text>
+    <text x="34" y="94" fill="#242424" font-size="22" font-style="italic">and a team’s shared understanding of <tspan font-weight="800" font-style="normal" fill="#a85400">how</tspan> and <tspan font-weight="800" font-style="normal" fill="#a85400">why</tspan> it works.”</text>
+    <text x="1066" y="118" fill="#5a5a54" font-size="17" text-anchor="end">— Thoughtworks Technology Radar, апрель 2026</text>
+
+    <text x="10" y="162" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">AI ПРЕДЛОЖИЛ ПРАВКУ</text>
+    <rect x="10" y="174" width="470" height="236" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <rect x="30" y="190" width="430" height="134" rx="8" fill="#f7f7f5"/>
+    <rect x="30" y="190" width="5" height="134" fill="#f07d00"/>
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="20" fill="#242424">
+      <text x="48" y="220">IF ls_demo_item-delivered_qty</text>
+      <text x="62" y="249">&gt;= ls_demo_item-ordered_qty.</text>
+      <text x="76" y="278">CONTINUE.</text>
+      <text x="48" y="307">ENDIF.</text>
+    </g>
+    <text x="30" y="358" fill="#242424" font-size="22">Тест 10/4: строка на месте <tspan font-weight="800">✓</tspan></text>
+    <text x="30" y="392" fill="#5a5a54" font-size="19">Нажать «Принять» можно прямо сейчас</text>
+
+    <path d="M494 292h40m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <text x="550" y="162" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">НО СНАЧАЛА ДВА ВОПРОСА</text>
+    <rect x="550" y="174" width="540" height="112" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="572" y="210" fill="#242424" font-size="23" font-weight="700"><tspan fill="#a85400">how</tspan> · Почему строка появилась?</text>
+    <text x="572" y="242" fill="#5a5a54" font-size="19">Условие сравнивает отгрузку с заказом,</text>
+    <text x="572" y="268" fill="#5a5a54" font-size="19">а не проверяет сам факт отгрузки</text>
+    <text x="1070" y="268" fill="#5a5a54" font-size="18" text-anchor="end">ответ в коде</text>
+
+    <rect x="550" y="298" width="540" height="112" rx="16" fill="#fff" stroke="#f07d00" stroke-dasharray="8 6" stroke-width="1.5"/>
+    <text x="572" y="334" fill="#242424" font-size="23" font-weight="700"><tspan fill="#a85400">why</tspan> · Почему она должна появиться?</text>
+    <text x="572" y="366" fill="#5a5a54" font-size="19">Бизнесу нужны позиции, по которым</text>
+    <text x="572" y="392" fill="#5a5a54" font-size="19">ещё есть что отгружать</text>
+    <text x="1070" y="392" fill="#a85400" font-size="18" text-anchor="end" font-weight="700">в коде нет</text>
+
+    <text x="10" y="452" fill="#242424" font-size="22">Проверка: <tspan font-weight="700" fill="#a85400">заблокированная позиция с остатком 6</tspan>. Что покажет отчёт и почему?</text>
+  </g>
+</svg>

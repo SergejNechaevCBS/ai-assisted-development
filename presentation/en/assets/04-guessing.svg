@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">How often models guess when they don't know the answer</title>
+  <desc id="desc">Artificial Analysis, AA-Omniscience, December 2026. When a model doesn't know the answer, it still answers wrongly: DeepSeek V4.1 Flash in 64 percent of cases, Claude Opus 5.5 in 50, GPT-6.1 Terra in 35, Grok 4.7 in 20, Gemini 4 Neon in 14. OpenAI quote: training and evaluation reward guessing over acknowledging uncertainty.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="26" fill="#242424" font-size="21" font-weight="700">The model doesn't know the answer. How often does it answer anyway, and get it wrong?</text>
+    <text x="10" y="52" fill="#5a5a54" font-size="17">Artificial Analysis, AA-Omniscience benchmark, data as of December 2026 · in brackets: share of correct answers</text>
+    <g fill="#242424" font-size="21" text-anchor="end">
+      <text x="300" y="98">DeepSeek V4.1 Flash <tspan fill="#8a8a85" font-size="17">(39%)</tspan></text>
+      <text x="300" y="146">Claude Opus 5.5 <tspan fill="#8a8a85" font-size="17">(66%)</tspan></text>
+      <text x="300" y="194">GPT-6.1 Terra <tspan fill="#8a8a85" font-size="17">(48%)</tspan></text>
+      <text x="300" y="242">Grok 4.7 <tspan fill="#8a8a85" font-size="17">(43%)</tspan></text>
+      <text x="300" y="290">Gemini 4 Neon <tspan fill="#8a8a85" font-size="17">(60%)</tspan></text>
+    </g>
+    <g fill="#f07d00">
+      <rect x="320" y="74" width="410" height="34" rx="5"/>
+      <rect x="320" y="122" width="322" height="34" rx="5"/>
+      <rect x="320" y="170" width="221" height="34" rx="5"/>
+      <rect x="320" y="218" width="128" height="34" rx="5"/>
+      <rect x="320" y="266" width="92" height="34" rx="5"/>
+    </g>
+    <g fill="#d96f00" font-size="24" font-weight="800">
+      <text x="742" y="100">64%</text><text x="654" y="148">50%</text><text x="553" y="196">35%</text><text x="460" y="244">20%</text><text x="424" y="292">14%</text>
+    </g>
+    <path d="M320 64v246M960 64v246" stroke="#e2e2de" stroke-width="1.5"/>
+    <g fill="#8a8a85" font-size="15" text-anchor="middle"><text x="320" y="328">0%</text><text x="960" y="328">100%</text></g>
+
+    <rect x="10" y="346" width="1080" height="90" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="378" fill="#a85400" font-size="17" font-weight="700">Why: OpenAI, September 2025</text>
+    <text x="36" y="414" fill="#242424" font-size="21" font-weight="700" font-style="italic">“…standard training and evaluation procedures reward guessing over acknowledging uncertainty.”</text>
+  </g>
+</svg>

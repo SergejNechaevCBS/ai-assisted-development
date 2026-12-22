@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Three techniques for long-running tasks</title>
+  <desc id="desc">The first, exploratory session is compacted into a task card stored in a file: the goal, the contract that 10/4 gives an open quantity of 6, code excerpts, open questions. A new session starts from the card. Reading a large ST05 trace is handed to a subagent with its own context, which returns ten lines with references.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="290" height="230" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="155" y="52" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">Session 1</text>
+    <g fill="#e2e2de">
+      <rect x="36" y="76" width="238" height="16" rx="4"/><rect x="36" y="102" width="200" height="16" rx="4"/>
+      <rect x="36" y="154" width="220" height="16" rx="4"/><rect x="36" y="180" width="170" height="16" rx="4"/>
+    </g>
+    <rect x="36" y="128" width="238" height="16" rx="4" fill="#f07d00"/>
+    <text x="155" y="272" fill="#5a5a54" font-size="20" text-anchor="middle">dead ends and the old</text>
+    <text x="155" y="298" fill="#5a5a54" font-size="20" text-anchor="middle">version of the rule</text>
+
+    <path d="M308 125h64m-12-10 12 10-12 10" fill="none" stroke="#f07d00" stroke-width="3"/>
+    <text x="340" y="106" fill="#a85400" font-size="18" font-weight="700" text-anchor="middle">compact</text>
+
+    <rect x="380" y="10" width="340" height="230" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="550" y="52" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">Task card</text>
+    <g fill="#242424" font-size="21">
+      <text x="406" y="96">Goal: where 10/4 gets lost</text>
+      <text x="406" y="130">Contract: open qty 6</text>
+      <text x="406" y="164">Excerpts: calc, filter</text>
+      <text x="406" y="198">Open: debugger step</text>
+    </g>
+    <text x="550" y="272" fill="#5a5a54" font-size="20" text-anchor="middle">a file in the repo,</text>
+    <text x="550" y="298" fill="#5a5a54" font-size="20" text-anchor="middle">not chat memory</text>
+
+    <path d="M728 125h64m-12-10 12 10-12 10" fill="none" stroke="#f07d00" stroke-width="3"/>
+    <text x="760" y="106" fill="#a85400" font-size="18" font-weight="700" text-anchor="middle">start</text>
+
+    <rect x="800" y="10" width="290" height="230" rx="18" fill="#fff" stroke="#f07d00" stroke-width="2"/>
+    <text x="945" y="52" fill="#242424" font-size="24" font-weight="700" text-anchor="middle">Session 2</text>
+    <rect x="826" y="76" width="238" height="16" rx="4" fill="#f4c18b"/>
+    <rect x="826" y="102" width="170" height="16" rx="4" fill="#e2e2de"/>
+    <text x="945" y="272" fill="#5a5a54" font-size="20" text-anchor="middle">only the task</text>
+    <text x="945" y="298" fill="#5a5a54" font-size="20" text-anchor="middle">state</text>
+
+    <rect x="10" y="330" width="1080" height="76" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="36" y="376" fill="#242424" font-size="23">A <tspan font-weight="700" fill="#a85400">subagent</tspan> reads the ST05 trace in its own context → returns 10 lines with references</text>
+  </g>
+</svg>

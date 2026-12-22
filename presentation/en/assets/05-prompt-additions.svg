@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">The same prompt plus three additions</title>
+  <desc id="desc">At the top, what the AI already saw in topic 04: the request “Fix the report: it doesn't show some of the orders” and the condition that skips an item with a delivery. Below, three additions: the expected result as an example (item 0010, 10 ordered, 4 delivered, the row is needed with an open quantity of 6), the related code (the delivered-quantity calculation and the whole selection loop) and an instruction file with the system release and the rule to separate what was found in the code from assumptions. Takeaway: we didn't add paragraphs of text, we added what the AI cannot guess.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="28" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.06em">WHAT THE AI HAS ALREADY SEEN</text>
+    <rect x="10" y="42" width="1080" height="86" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="78" fill="#5a5a54" font-size="21">“Fix the report: it doesn't show some of the orders”</text>
+    <text x="34" y="111" fill="#5a5a54" font-size="19" font-family="'SF Mono', Menlo, Consolas, monospace">IF ls_demo_item-delivered_qty &gt; 0. CONTINUE. ENDIF.</text>
+
+    <text x="10" y="170" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.06em">WHAT WE ADDED</text>
+
+    <rect x="10" y="184" width="346" height="198" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="232" fill="#d96f00" font-size="40" font-weight="800">1</text>
+    <text x="68" y="228" fill="#242424" font-size="22" font-weight="700">Expected result</text>
+    <text x="34" y="272" fill="#242424" font-size="19">Item 0010:</text>
+    <text x="34" y="300" fill="#242424" font-size="19">10 ordered, 4 delivered</text>
+    <text x="34" y="338" fill="#a85400" font-size="21" font-weight="700">row needed, open qty 6</text>
+
+    <rect x="377" y="184" width="346" height="198" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="401" y="232" fill="#d96f00" font-size="40" font-weight="800">2</text>
+    <text x="435" y="228" fill="#242424" font-size="22" font-weight="700">Related code</text>
+    <text x="401" y="272" fill="#242424" font-size="19">The delivered-quantity</text>
+    <text x="401" y="300" fill="#242424" font-size="19">calculation and the whole</text>
+    <text x="401" y="328" fill="#242424" font-size="19">row selection loop</text>
+
+    <rect x="744" y="184" width="346" height="198" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="768" y="232" fill="#d96f00" font-size="40" font-weight="800">3</text>
+    <text x="802" y="228" fill="#242424" font-size="22" font-weight="700">Instruction file</text>
+    <text x="768" y="272" fill="#242424" font-size="19">System release and the rule</text>
+    <text x="768" y="300" fill="#242424" font-size="19">“separate what you found</text>
+    <text x="768" y="328" fill="#242424" font-size="19">in the code from assumptions”</text>
+    <text x="768" y="364" fill="#5a5a54" font-size="19">loaded automatically</text>
+
+    <text x="10" y="428" fill="#242424" font-size="24">We didn't add paragraphs of text, we added what the AI <tspan font-weight="700" fill="#a85400">cannot guess</tspan>.</text>
+  </g>
+</svg>

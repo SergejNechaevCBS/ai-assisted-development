@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Три правила Clean ABAP и что каждое из них даёт модели</title>
+  <desc id="desc">Слева правила SAP Clean ABAP с цитатами, справа их эффект для агента по данным 2026 года. Первое: описательные имена, «Use names that convey the content and meaning of things», антипример read_t005, пример read_user_preferences. Агенту: имена работают как инструкция — при нейтральных именах агенты дописывают уязвимый код в 7 процентах случаев, при подобранных злоумышленником — в 31 проценте. Второе: маленькие методы, меньше 20 операторов, оптимально 3–5; наш цикл из отчёта делает четыре дела. Агенту: меньше контекста на один вопрос; сложные методы и условия удорожают исправление у всех трёх моделей 2026 года. Третье: тестируемый код, «test it in an automatic fashion»; в legacy хотя бы то, что добавляем. Агенту: ответ «прошло» или «не прошло»; даже на чистом коде агент не решил 9 процентов задач; цитата Markus Borg: «Trust the tests before you trust the agents.»</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПРАВИЛО CLEAN ABAP</text>
+    <text x="620" y="24" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧТО ЭТО ДАЁТ АГЕНТУ (2026)</text>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="38" width="1080" height="128" rx="18"/>
+      <rect x="10" y="178" width="1080" height="128" rx="18"/>
+      <rect x="10" y="318" width="1080" height="128" rx="18"/>
+    </g>
+    <g stroke="#e2e2de" stroke-width="1.5">
+      <line x1="596" y1="54" x2="596" y2="150"/>
+      <line x1="596" y1="194" x2="596" y2="290"/>
+      <line x1="596" y1="334" x2="596" y2="430"/>
+    </g>
+
+    <text x="32" y="74" fill="#242424" font-size="23" font-weight="700">Описательные имена</text>
+    <text x="32" y="106" fill="#5a5a54" font-size="19" font-style="italic">“Use names that convey the content and meaning of things.”</text>
+    <text x="32" y="144" font-size="20" font-family="'SF Mono', Menlo, Consolas, monospace"><tspan fill="#8a8a85" text-decoration="line-through">read_t005</tspan><tspan fill="#5a5a54" font-family="Aptos, 'Segoe UI', system-ui, sans-serif"> → </tspan><tspan fill="#242424">read_user_preferences</tspan></text>
+
+    <text x="620" y="74" fill="#242424" font-size="23" font-weight="700">Имена работают как инструкция</text>
+    <text x="620" y="118" fill="#d96f00" font-size="32" font-weight="800">7% → 31%</text>
+    <text x="808" y="104" fill="#5a5a54" font-size="19">доля уязвимого кода,</text>
+    <text x="808" y="128" fill="#5a5a54" font-size="19">который дописал агент</text>
+    <text x="620" y="154" fill="#5a5a54" font-size="19">Нейтральные имена → подобранные</text>
+
+    <text x="32" y="214" fill="#242424" font-size="23" font-weight="700">Маленькие методы, одна задача</text>
+    <text x="32" y="246" fill="#5a5a54" font-size="19" font-style="italic">“less than 20 statements, optimal around 3 to 5”</text>
+    <text x="32" y="284" fill="#242424" font-size="20">Наш цикл из отчёта делает <tspan font-weight="700" fill="#a85400">четыре дела</tspan></text>
+
+    <text x="620" y="214" fill="#242424" font-size="23" font-weight="700">Дешевле каждое исправление</text>
+    <text x="620" y="248" fill="#5a5a54" font-size="20">Сложные методы и условия удорожают</text>
+    <text x="620" y="276" fill="#5a5a54" font-size="20">исправление у всех трёх моделей 2026 года</text>
+
+    <text x="32" y="354" fill="#242424" font-size="23" font-weight="700">Тестируемый код</text>
+    <text x="32" y="386" fill="#5a5a54" font-size="19" font-style="italic">“…test it in an automatic fashion.”</text>
+    <text x="32" y="424" fill="#242424" font-size="20">В legacy: хотя бы то, что добавляем</text>
+
+    <text x="620" y="354" fill="#242424" font-size="23" font-weight="700">Ответ «прошло» или «не прошло»</text>
+    <text x="620" y="388" fill="#5a5a54" font-size="20">Даже на чистом коде агент не решил <tspan font-weight="700" fill="#a85400">9%</tspan> задач</text>
+    <text x="620" y="418" fill="#242424" font-size="19" font-style="italic">“Trust the tests before you trust the agents.”</text>
+  </g>
+</svg>

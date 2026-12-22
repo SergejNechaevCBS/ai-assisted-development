@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">With AI the task got done, but the code was understood worse</title>
+  <desc id="desc">Anthropic experiment, 52 developers. Comprehension quiz right after the task: without AI 67%, with AI 50%. With AI they finished about 2 minutes faster, and the difference is not significant. The biggest gap was on debugging questions. On the right: scores below 40% for those who handed code writing or debugging over to AI; scores of 65% and above for those who questioned the AI after generation, asked for code with an explanation, or asked conceptual questions.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="28" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">COMPREHENSION QUIZ RIGHT AFTER THE TASK</text>
+
+    <text x="10" y="112" fill="#242424" font-size="22">No AI</text>
+    <rect x="110" y="84" width="248" height="40" rx="6" fill="#cfcfca"/>
+    <text x="370" y="114" fill="#242424" font-size="30" font-weight="800">67%</text>
+
+    <text x="10" y="192" fill="#242424" font-size="22">With AI</text>
+    <rect x="110" y="164" width="185" height="40" rx="6" fill="#f07d00"/>
+    <text x="307" y="194" fill="#d96f00" font-size="30" font-weight="800">50%</text>
+
+    <path d="M110 70v150" stroke="#8a8a85" stroke-width="1.5"/>
+    <text x="10" y="266" fill="#5a5a54" font-size="19">With AI about 2 minutes faster,</text>
+    <text x="10" y="292" fill="#5a5a54" font-size="19">and the difference is not significant</text>
+    <text x="10" y="338" fill="#242424" font-size="20">The biggest gap was</text>
+    <text x="10" y="366" fill="#242424" font-size="20" font-weight="700">on debugging questions</text>
+
+    <text x="512" y="28" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">WHAT MATTERS IS HOW THEY USED AI</text>
+    <rect x="512" y="44" width="578" height="140" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="536" y="84" fill="#242424" font-size="23" font-weight="700">Score below 40%</text>
+    <text x="536" y="122" fill="#5a5a54" font-size="20">handed code writing over to AI</text>
+    <text x="536" y="152" fill="#5a5a54" font-size="20">asked AI to find and fix the bug for them</text>
+
+    <rect x="512" y="204" width="578" height="170" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="536" y="244" fill="#d96f00" font-size="24" font-weight="800">Score 65% and above</text>
+    <text x="536" y="282" fill="#242424" font-size="20">questioned AI about the code after generation</text>
+    <text x="536" y="312" fill="#242424" font-size="20">asked for code together with an explanation</text>
+    <text x="536" y="342" fill="#242424" font-size="20">asked conceptual questions, wrote code themselves</text>
+
+    <text x="10" y="424" fill="#5a5a54" font-size="19">52 developers, mostly junior · unfamiliar library · half worked with AI</text>
+  </g>
+</svg>

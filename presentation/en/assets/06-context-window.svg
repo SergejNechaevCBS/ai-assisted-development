@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" role="img" aria-labelledby="title desc">
+  <title id="title">What is already in the context window before the question</title>
+  <desc id="desc">Diagram of the context window: instructions, MCP tool descriptions, session history, open files such as a 4,000-line include, tool output such as an ST05 trace, and at the very end a narrow strip — our question about item 0010. Anthropic’s example: five MCP servers and 58 tools take up about 55K tokens before the conversation starts.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="30" fill="#5a5a54" font-size="20">Context window of a single session</text>
+    <rect x="10" y="50" width="1080" height="110" rx="16" fill="#fff" stroke="#cfcfca" stroke-width="1.5"/>
+    <g>
+      <rect x="20" y="60" width="130" height="90" rx="10" fill="#e9e9e5"/>
+      <rect x="156" y="60" width="210" height="90" rx="10" fill="#dcdcd7"/>
+      <rect x="372" y="60" width="210" height="90" rx="10" fill="#e9e9e5"/>
+      <rect x="588" y="60" width="250" height="90" rx="10" fill="#dcdcd7"/>
+      <rect x="844" y="60" width="190" height="90" rx="10" fill="#e9e9e5"/>
+      <rect x="1040" y="60" width="40" height="90" rx="8" fill="#f07d00"/>
+    </g>
+    <g fill="#242424" font-size="21" text-anchor="middle">
+      <text x="85" y="112">Instructions</text>
+      <text x="261" y="100">MCP tool</text><text x="261" y="128">descriptions</text>
+      <text x="477" y="100">Session</text><text x="477" y="128">history</text>
+      <text x="713" y="100">Open files:</text><text x="713" y="128">4,000-line include</text>
+      <text x="939" y="100">Output of</text><text x="939" y="128">ST05, ATC</text>
+    </g>
+    <path d="M1060 160v44" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="1080" y="232" fill="#d96f00" font-size="24" font-weight="700" text-anchor="end">Our question about item 0010</text>
+    <path d="M261 160v108" stroke="#8a8a85" stroke-width="2" stroke-dasharray="4 6"/>
+    <rect x="10" y="272" width="640" height="110" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="322" fill="#242424" font-size="34" font-weight="800">58 tools ≈ 55,000 tokens</text>
+    <text x="36" y="358" fill="#5a5a54" font-size="20">Anthropic’s example: 5 MCP servers, before the first question</text>
+    <text x="1090" y="372" fill="#5a5a54" font-size="17" text-anchor="end">bar proportions are schematic</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Карта потока данных одной позиции вместо пересказа кода</title>
+  <desc id="desc">Сверху три рекомендации вендоров. Anthropic, Claude Code: «trace the login process from front-end to database». OpenAI, Codex: «a concrete map, not just a list of filenames». GitHub Copilot: «Describe the data flow… Provide references.» Ниже карта для позиции 0010, заказано 10, отгружено 4. Четыре шага, у каждого ссылка на строку и вопрос. Выборка, include F01, строка 31: позиция 0010 выбрана? Расчёт, F01, строка 58: отгружено 4, остаток 6? Фильтрация, F01, строка 74: на каком условии строка уходит? ALV, F02, строка 12: строка дошла до вывода? Внизу: каждый шаг — ссылка на строку и вопрос, который проверит отладчик.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="22" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ЧТО СОВЕТУЮТ ВЕНДОРЫ</text>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="36" width="346" height="118" rx="18"/>
+      <rect x="377" y="36" width="346" height="118" rx="18"/>
+      <rect x="744" y="36" width="346" height="118" rx="18"/>
+    </g>
+    <g fill="#242424" font-size="21" font-style="italic">
+      <text x="30" y="76">“trace the login process</text>
+      <text x="30" y="104">from front-end to database”</text>
+      <text x="397" y="76">“a concrete map, not just</text>
+      <text x="397" y="104">a list of filenames”</text>
+      <text x="764" y="76">“Describe the data flow…</text>
+      <text x="764" y="104">Provide references.”</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="30" y="138">Anthropic, Claude Code</text>
+      <text x="397" y="138">OpenAI, Codex</text>
+      <text x="764" y="138">GitHub Copilot</text>
+    </g>
+
+    <text x="10" y="196" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">КАРТА ДЛЯ ПОЗИЦИИ 0010: ЗАКАЗАНО 10, ОТГРУЖЕНО 4</text>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="212" width="246" height="186" rx="18"/>
+      <rect x="288" y="212" width="246" height="186" rx="18"/>
+      <rect x="844" y="212" width="246" height="186" rx="18"/>
+    </g>
+    <rect x="566" y="212" width="246" height="186" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+
+    <g fill="none" stroke="#8a8a85" stroke-width="2.5">
+      <path d="M260 305h22m-9-8 9 8-9 8"/>
+      <path d="M538 305h22m-9-8 9 8-9 8"/>
+      <path d="M816 305h22m-9-8 9 8-9 8"/>
+    </g>
+
+    <g fill="#242424" font-size="24" font-weight="700">
+      <text x="30" y="252">Выборка</text>
+      <text x="308" y="252">Расчёт</text>
+      <text x="586" y="252">Фильтрация</text>
+      <text x="864" y="252">ALV</text>
+    </g>
+    <g fill="#a85400" font-size="19" font-family="'SF Mono', Menlo, Consolas, monospace">
+      <text x="30" y="290">F01, стр. 31</text>
+      <text x="308" y="290">F01, стр. 58</text>
+      <text x="586" y="290">F01, стр. 74</text>
+      <text x="864" y="290">F02, стр. 12</text>
+    </g>
+    <g fill="#5a5a54" font-size="20">
+      <text x="30" y="336">Позиция 0010</text>
+      <text x="30" y="362">выбрана?</text>
+      <text x="308" y="336">Отгружено 4,</text>
+      <text x="308" y="362">остаток 6?</text>
+      <text x="586" y="336" fill="#242424">На каком условии</text>
+      <text x="586" y="362" fill="#242424">строка уходит?</text>
+      <text x="864" y="336">Строка дошла</text>
+      <text x="864" y="362">до вывода?</text>
+    </g>
+
+    <text x="10" y="444" fill="#242424" font-size="22">Каждый шаг: <tspan font-weight="700">ссылка на строку</tspan> и вопрос, который проверит отладчик</text>
+  </g>
+</svg>
