@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">We only accept what we can explain</title>
+  <desc id="desc">Three stages. Before the code: the agent proposes a plan, a human approves it; changes are small enough to actually read. While the agent works: a step-by-step walkthrough with snippets from the files; a human writes the business rule, the agent leaves room for it. Before accepting: at least one human understands the whole change; the reason it was done this way is written down. At the bottom, an example from the case: the test “10/4 → open quantity 6” and the rule “show it while something is left to deliver”.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="1080" height="110" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="74" fill="#5a5a54" font-size="22" font-weight="700">Before the code</text>
+    <text x="270" y="56" fill="#242424" font-size="22" font-weight="700">Plan first</text>
+    <text x="270" y="88" fill="#5a5a54" font-size="19">the agent proposes, a human approves</text>
+    <text x="690" y="56" fill="#242424" font-size="22" font-weight="700">Small changes</text>
+    <text x="690" y="88" fill="#5a5a54" font-size="19">small enough to actually read</text>
+
+    <rect x="10" y="136" width="1080" height="110" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="187" fill="#5a5a54" font-size="22" font-weight="700">While the</text>
+    <text x="34" y="215" fill="#5a5a54" font-size="22" font-weight="700">agent works</text>
+    <text x="270" y="182" fill="#242424" font-size="22" font-weight="700">Step-by-step walkthrough</text>
+    <text x="270" y="214" fill="#5a5a54" font-size="19">with real snippets from the files</text>
+    <text x="690" y="182" fill="#242424" font-size="22" font-weight="700">A human writes the business rule</text>
+    <text x="690" y="214" fill="#5a5a54" font-size="19">the agent leaves room for it</text>
+
+    <rect x="10" y="262" width="1080" height="110" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="313" fill="#a85400" font-size="22" font-weight="700">Before</text>
+    <text x="34" y="341" fill="#a85400" font-size="22" font-weight="700">accepting</text>
+    <text x="270" y="308" fill="#242424" font-size="22" font-weight="700">One human understood it all</text>
+    <text x="270" y="340" fill="#5a5a54" font-size="19">the whole change, or we don't accept it</text>
+    <text x="690" y="308" fill="#242424" font-size="22" font-weight="700">The “why” is written down</text>
+    <text x="690" y="340" fill="#5a5a54" font-size="19">not just what changed</text>
+
+    <text x="10" y="418" fill="#242424" font-size="22">In the case: the test <tspan font-weight="700">“10/4 → open qty 6”</tspan> and the rule <tspan font-weight="700" fill="#a85400">“show it while something is left to deliver”</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">A report is more than its source code</title>
+  <desc id="desc">Above the water is the program source, which the model sees. Below the water is what also defines behavior: DDIC with the field type and unit, enhancements and BAdIs, customizing with blocking statuses, language version and release, and the business process — what “open for delivery” means.</desc>
+  <defs><clipPath id="r"><rect width="1100" height="440" rx="24"/></clipPath></defs>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">
+    <rect x="0" y="150" width="1100" height="290" fill="#e9eff2" clip-path="url(#r)"/>
+    <path d="M0 150h1100" stroke="#9fb3bf" stroke-width="2" stroke-dasharray="10 8"/>
+    <polygon points="390,150 450,40 650,40 710,150" fill="#fff" stroke="#cfcfca" stroke-width="1.5"/>
+    <text x="550" y="98" fill="#242424" font-size="26" font-weight="700">Program source</text>
+    <text x="550" y="132" fill="#5a5a54" font-size="20">the model sees this</text>
+    <polygon points="390,150 710,150 900,396 200,396" fill="#d3dee4"/>
+    <g fill="#242424" font-size="23">
+      <text x="550" y="198">DDIC: field type and unit</text>
+      <text x="550" y="242">Enhancements, BAdIs, calling programs</text>
+      <text x="550" y="286">Customizing: which statuses block an item</text>
+      <text x="550" y="330">ABAP language version and system release</text>
+      <text x="550" y="374">The business process and its terms</text>
+    </g>
+    <text x="1074" y="426" fill="#5a5a54" font-size="18" text-anchor="end">but all of this defines behavior too</text>
+  </g>
+</svg>

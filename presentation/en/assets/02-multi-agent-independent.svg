@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">2026 research: a second agent is not always a plus</title>
+  <desc id="desc">SWE-bench, share of tasks solved. Cambridge and Google Cloud, December 2026, Sonnet 4.6, SWE-bench Lite: one agent 66.2 percent at 0.87 dollars, four agents 60.0 percent at 1.29 dollars. UIUC and Amazon, June 2026, GPT-5.4, SWE-bench Pro: one agent 59.1 percent, multi-agent scaffold 67.4 percent. MIT and Google, Nature Machine Intelligence 2026: if one agent solves more than 45 percent of tasks, additional agents add zero or less. Harvard and MIT, 2026: concurrent PRs from different agents conflict at merge in 41.7 percent of cases, from the same agent in 19.8.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="26" fill="#242424" font-size="21" font-weight="700">Share of SWE-bench tasks solved</text>
+    <g fill="#5a5a54" font-size="17"><circle cx="18" cy="46" r="7" fill="#cfcfca"/><text x="32" y="52">one agent</text><circle cx="150" cy="46" r="7" fill="#f07d00"/><text x="164" y="52">multiple agents</text></g>
+
+    <text x="10" y="80" fill="#5a5a54" font-size="17">Cambridge and Google · December 2026 · Sonnet 4.6, SWE-bench Lite</text>
+    <rect x="10" y="88" width="400" height="38" rx="6" fill="#cfcfca"/>
+    <rect x="10" y="134" width="362" height="38" rx="6" fill="#f07d00"/>
+    <g font-size="22" font-weight="800"><text x="422" y="115" fill="#242424">66.2% · $0.87</text><text x="384" y="161" fill="#d96f00">60.0% · $1.29</text></g>
+
+    <text x="10" y="222" fill="#5a5a54" font-size="17">UIUC and Amazon · June 2026 · GPT-5.4, SWE-bench Pro</text>
+    <rect x="10" y="236" width="357" height="38" rx="6" fill="#cfcfca"/>
+    <rect x="10" y="282" width="407" height="38" rx="6" fill="#f07d00"/>
+    <g font-size="22" font-weight="800"><text x="379" y="263" fill="#242424">59.1%</text><text x="429" y="309" fill="#d96f00">67.4%</text></g>
+
+    <path d="M10 340h595" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="10" y="372" fill="#242424" font-size="20">The result depends on the task, the model and the</text>
+    <text x="10" y="398" fill="#242424" font-size="20">system design, not on the number of agents</text>
+    <text x="10" y="440" fill="#8a8a85" font-size="16">scale from 0 to 100%</text>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5"><rect x="640" y="10" width="450" height="205" rx="18"/></g>
+    <rect x="640" y="235" width="450" height="205" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="664" y="44" fill="#5a5a54" font-size="17">MIT and Google · Nature Machine Intelligence, 2026</text>
+    <text x="664" y="104" fill="#242424" font-size="50" font-weight="800">&gt; 45%</text>
+    <g fill="#242424" font-size="19"><text x="664" y="140">If one agent solves more than 45% of</text><text x="664" y="166">tasks, extra agents do not help</text><text x="664" y="192">or even get in the way</text></g>
+
+    <text x="664" y="269" fill="#a85400" font-size="17">Harvard and MIT · 2026 · changes on GitHub</text>
+    <text x="664" y="330" fill="#d96f00" font-size="50" font-weight="800">41.7% <tspan fill="#5a5a54" font-size="26" font-weight="700">vs 19.8%</tspan></text>
+    <g fill="#242424" font-size="19"><text x="664" y="366">merge conflicts: changes from</text><text x="664" y="392">different agents vs the same agent</text></g>
+  </g>
+</svg>

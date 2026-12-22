@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">The middle of a long context is still a blind spot</title>
+  <desc id="desc">Left: the Lost in the Middle diagram (Liu et al., 2024): answer quality is high when the relevant information is at the beginning or end of the input, and drops when it is in the middle. Right: two confirmations from 2026. Theory (Chowdhury, 2026): the U-shaped dip exists before training, and standard training does not remove it. Agents (Martin and Roger, Anthropic, 2026): Opus 4.6 catches a coding agent’s dangerous action 98.6% of the time in a short transcript and 88% of the time when it is preceded by 800K tokens of ordinary work. Takeaway: put what matters at the beginning or the end, and cut the rest from the window.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="515" height="380" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="50" fill="#242424" font-size="22" font-weight="700">Lost in the Middle</text>
+    <text x="34" y="78" fill="#5a5a54" font-size="19">Liu et al., 2024</text>
+    <rect x="196" y="104" width="150" height="214" fill="#fff1e3"/>
+    <text x="34" y="122" fill="#5a5a54" font-size="19">quality</text>
+    <path d="M34 318h470" stroke="#cfcfca" stroke-width="2"/>
+    <path d="M52 146C130 150 170 290 271 292S420 150 496 136" fill="none" stroke="#5a5a54" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="52" cy="146" r="7" fill="#5a5a54"/>
+    <circle cx="271" cy="292" r="8" fill="#f07d00"/>
+    <circle cx="496" cy="136" r="7" fill="#5a5a54"/>
+    <text x="34" y="350" fill="#5a5a54" font-size="19">beginning</text>
+    <text x="271" y="350" fill="#a85400" font-size="19" font-weight="700" text-anchor="middle">middle</text>
+    <text x="504" y="350" fill="#5a5a54" font-size="19" text-anchor="end">end</text>
+    <text x="34" y="378" fill="#5a5a54" font-size="19">where the relevant info sits in the input</text>
+
+    <rect x="545" y="10" width="545" height="150" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="569" y="44" fill="#a85400" font-size="19" font-weight="700">2026 · theory</text>
+    <text x="569" y="80" fill="#242424" font-size="21">The dip in the middle exists before training,</text>
+    <text x="569" y="108" fill="#242424" font-size="21">and standard training does not remove it</text>
+    <text x="569" y="142" fill="#5a5a54" font-size="19">Chowdhury, 2026</text>
+
+    <rect x="545" y="176" width="545" height="214" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="569" y="210" fill="#a85400" font-size="19" font-weight="700">2026 · coding agents</text>
+    <text x="569" y="276" fill="#d96f00" font-size="56" font-weight="800">98.6% → 88%</text>
+    <text x="569" y="314" fill="#242424" font-size="19">Opus 4.6 catching a dangerous agent action:</text>
+    <text x="569" y="340" fill="#242424" font-size="19">short transcript → after 800K tokens of work</text>
+    <text x="569" y="374" fill="#5a5a54" font-size="19">Martin, Roger · Anthropic, 2026</text>
+
+    <text x="10" y="436" fill="#242424" font-size="23">Put what matters <tspan font-weight="700" fill="#a85400">at the beginning or the end</tspan>, and cut the rest from the window.</text>
+  </g>
+</svg>

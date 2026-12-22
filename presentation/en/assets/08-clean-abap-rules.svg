@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Three Clean ABAP rules and what each one gives the model</title>
+  <desc id="desc">Left, SAP Clean ABAP rules with quotes; right, their effect for the agent according to 2026 data. First: descriptive names, “Use names that convey the content and meaning of things”, anti-example read_t005, example read_user_preferences. For the agent: names work as instructions — with neutral names agents write vulnerable code in 7 percent of cases, with attacker-crafted names in 31 percent. Second: small methods, fewer than 20 statements, optimally 3–5; the loop in our report does four things. For the agent: less context per question; complex methods and conditions make fixes more expensive for all three 2026 models. Third: testable code, “test it in an automatic fashion”; in legacy code, at least what we add. For the agent: a pass or fail answer; even on clean code the agent failed 9 percent of tasks; quote from Markus Borg: “Trust the tests before you trust the agents.”</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">CLEAN ABAP RULE</text>
+    <text x="620" y="24" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">WHAT IT GIVES THE AGENT (2026)</text>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="38" width="1080" height="128" rx="18"/>
+      <rect x="10" y="178" width="1080" height="128" rx="18"/>
+      <rect x="10" y="318" width="1080" height="128" rx="18"/>
+    </g>
+    <g stroke="#e2e2de" stroke-width="1.5">
+      <line x1="596" y1="54" x2="596" y2="150"/>
+      <line x1="596" y1="194" x2="596" y2="290"/>
+      <line x1="596" y1="334" x2="596" y2="430"/>
+    </g>
+
+    <text x="32" y="74" fill="#242424" font-size="23" font-weight="700">Descriptive names</text>
+    <text x="32" y="106" fill="#5a5a54" font-size="19" font-style="italic">“Use names that convey the content and meaning of things.”</text>
+    <text x="32" y="144" font-size="20" font-family="'SF Mono', Menlo, Consolas, monospace"><tspan fill="#8a8a85" text-decoration="line-through">read_t005</tspan><tspan fill="#5a5a54" font-family="Aptos, 'Segoe UI', system-ui, sans-serif"> → </tspan><tspan fill="#242424">read_user_preferences</tspan></text>
+
+    <text x="620" y="74" fill="#242424" font-size="23" font-weight="700">Names work as instructions</text>
+    <text x="620" y="118" fill="#d96f00" font-size="32" font-weight="800">7% → 31%</text>
+    <text x="808" y="104" fill="#5a5a54" font-size="19">share of vulnerable code</text>
+    <text x="808" y="128" fill="#5a5a54" font-size="19">the agent wrote</text>
+    <text x="620" y="154" fill="#5a5a54" font-size="19">Neutral names → crafted names</text>
+
+    <text x="32" y="214" fill="#242424" font-size="23" font-weight="700">Small methods, one thing each</text>
+    <text x="32" y="246" fill="#5a5a54" font-size="19" font-style="italic">“less than 20 statements, optimal around 3 to 5”</text>
+    <text x="32" y="284" fill="#242424" font-size="20">The loop in our report does <tspan font-weight="700" fill="#a85400">four things</tspan></text>
+
+    <text x="620" y="214" fill="#242424" font-size="23" font-weight="700">Every fix gets cheaper</text>
+    <text x="620" y="248" fill="#5a5a54" font-size="20">Complex methods and conditions make</text>
+    <text x="620" y="276" fill="#5a5a54" font-size="20">fixes pricier for all three 2026 models</text>
+
+    <text x="32" y="354" fill="#242424" font-size="23" font-weight="700">Testable code</text>
+    <text x="32" y="386" fill="#5a5a54" font-size="19" font-style="italic">“…test it in an automatic fashion.”</text>
+    <text x="32" y="424" fill="#242424" font-size="20">In legacy code: at least what we add</text>
+
+    <text x="620" y="354" fill="#242424" font-size="23" font-weight="700">A clear pass or fail answer</text>
+    <text x="620" y="388" fill="#5a5a54" font-size="20">Even on clean code the agent failed <tspan font-weight="700" fill="#a85400">9%</tspan> of tasks</text>
+    <text x="620" y="418" fill="#242424" font-size="19" font-style="italic">“Trust the tests before you trust the agents.”</text>
+  </g>
+</svg>

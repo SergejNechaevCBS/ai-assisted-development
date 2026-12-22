@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Принимаем только то, что можем объяснить</title>
+  <desc id="desc">Три этапа. До кода: агент предлагает план, человек утверждает; изменения небольшие, чтобы их можно было прочитать. Пока агент работает: пошаговый разбор с фрагментами из файлов; бизнес-правило пишет человек, агент оставляет для него место. Перед принятием: хотя бы один человек понимает изменение целиком; записано, почему именно так. Внизу пример кейса: тест «10/4 — остаток 6» и фраза «показываем, пока есть что отгружать».</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="1080" height="110" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="74" fill="#5a5a54" font-size="22" font-weight="700">До кода</text>
+    <text x="270" y="56" fill="#242424" font-size="22" font-weight="700">Сначала план</text>
+    <text x="270" y="88" fill="#5a5a54" font-size="19">агент предлагает, человек утверждает</text>
+    <text x="690" y="56" fill="#242424" font-size="22" font-weight="700">Небольшие изменения</text>
+    <text x="690" y="88" fill="#5a5a54" font-size="19">такие, которые реально прочитать</text>
+
+    <rect x="10" y="136" width="1080" height="110" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="187" fill="#5a5a54" font-size="22" font-weight="700">Пока агент</text>
+    <text x="34" y="215" fill="#5a5a54" font-size="22" font-weight="700">работает</text>
+    <text x="270" y="182" fill="#242424" font-size="22" font-weight="700">Пошаговый разбор</text>
+    <text x="270" y="214" fill="#5a5a54" font-size="19">с настоящими фрагментами из файлов</text>
+    <text x="690" y="182" fill="#242424" font-size="22" font-weight="700">Бизнес-правило пишет человек</text>
+    <text x="690" y="214" fill="#5a5a54" font-size="19">агент оставляет для него место</text>
+
+    <rect x="10" y="262" width="1080" height="110" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="313" fill="#a85400" font-size="22" font-weight="700">Перед</text>
+    <text x="34" y="341" fill="#a85400" font-size="22" font-weight="700">принятием</text>
+    <text x="270" y="308" fill="#242424" font-size="22" font-weight="700">Хотя бы один человек понял</text>
+    <text x="270" y="340" fill="#5a5a54" font-size="19">изменение целиком, иначе не принимаем</text>
+    <text x="690" y="308" fill="#242424" font-size="22" font-weight="700">Записано, почему именно так</text>
+    <text x="690" y="340" fill="#5a5a54" font-size="19">а не только что изменилось</text>
+
+    <text x="10" y="418" fill="#242424" font-size="22">В кейсе: тест <tspan font-weight="700">«10/4 → остаток 6»</tspan> и фраза <tspan font-weight="700" fill="#a85400">«показываем, пока есть что отгружать»</tspan></text>
+  </g>
+</svg>

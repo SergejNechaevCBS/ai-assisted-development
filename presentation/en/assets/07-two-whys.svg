@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Cognitive debt: answer two questions before you click “Accept”</title>
+  <desc id="desc">At the top, a quote from the Thoughtworks Technology Radar, April 2026: “Codebase cognitive debt is the growing gap between a system’s implementation and a team’s shared understanding of how and why it works.” The debt builds up in people's heads, not in the code. Below left, a change from AI: the item is skipped only if delivered is at least ordered; the 10/4 test passes. On the right, the two questions from the quote. How: why did the row appear — the condition compares delivered with ordered instead of checking whether anything was delivered at all; the answer is in the code. Why: why should it appear — the business needs items that still have something left to deliver; the code has no answer. At the bottom, a check: a blocked item with an open quantity of 6 — what will the report show, and why?</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="4" width="1080" height="124" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="34" y="32" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">THE DEBT BUILDS UP IN HEADS, NOT IN THE CODE</text>
+    <text x="34" y="66" fill="#242424" font-size="22" font-style="italic">“Codebase cognitive debt is the growing gap between a system’s implementation</text>
+    <text x="34" y="94" fill="#242424" font-size="22" font-style="italic">and a team’s shared understanding of <tspan font-weight="800" font-style="normal" fill="#a85400">how</tspan> and <tspan font-weight="800" font-style="normal" fill="#a85400">why</tspan> it works.”</text>
+    <text x="1066" y="118" fill="#5a5a54" font-size="17" text-anchor="end">— Thoughtworks Technology Radar, April 2026</text>
+
+    <text x="10" y="162" fill="#5a5a54" font-size="17" font-weight="700" letter-spacing="0.06em">AI PROPOSED A CHANGE</text>
+    <rect x="10" y="174" width="470" height="236" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <rect x="30" y="190" width="430" height="134" rx="8" fill="#f7f7f5"/>
+    <rect x="30" y="190" width="5" height="134" fill="#f07d00"/>
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="20" fill="#242424">
+      <text x="48" y="220">IF ls_demo_item-delivered_qty</text>
+      <text x="62" y="249">&gt;= ls_demo_item-ordered_qty.</text>
+      <text x="76" y="278">CONTINUE.</text>
+      <text x="48" y="307">ENDIF.</text>
+    </g>
+    <text x="30" y="358" fill="#242424" font-size="22">Test 10/4: the row is there <tspan font-weight="800">✓</tspan></text>
+    <text x="30" y="392" fill="#5a5a54" font-size="19">You could click “Accept” right now</text>
+
+    <path d="M494 292h40m-12-10 12 10-12 10" fill="none" stroke="#8a8a85" stroke-width="2.5"/>
+
+    <text x="550" y="162" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">BUT FIRST, TWO QUESTIONS</text>
+    <rect x="550" y="174" width="540" height="112" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="572" y="210" fill="#242424" font-size="23" font-weight="700"><tspan fill="#a85400">how</tspan> · Why did the row appear?</text>
+    <text x="572" y="242" fill="#5a5a54" font-size="19">The condition compares delivered with</text>
+    <text x="572" y="268" fill="#5a5a54" font-size="19">ordered, not whether anything shipped</text>
+    <text x="1070" y="268" fill="#5a5a54" font-size="18" text-anchor="end">in the code</text>
+
+    <rect x="550" y="298" width="540" height="112" rx="16" fill="#fff" stroke="#f07d00" stroke-dasharray="8 6" stroke-width="1.5"/>
+    <text x="572" y="334" fill="#242424" font-size="23" font-weight="700"><tspan fill="#a85400">why</tspan> · Why should it appear?</text>
+    <text x="572" y="366" fill="#5a5a54" font-size="19">The business needs items that still</text>
+    <text x="572" y="392" fill="#5a5a54" font-size="19">have something left to deliver</text>
+    <text x="1070" y="392" fill="#a85400" font-size="18" text-anchor="end" font-weight="700">not in the code</text>
+
+    <text x="10" y="452" fill="#242424" font-size="22">Check: <tspan font-weight="700" fill="#a85400">a blocked item with an open quantity of 6</tspan>. What will the report show, and why?</text>
+  </g>
+</svg>

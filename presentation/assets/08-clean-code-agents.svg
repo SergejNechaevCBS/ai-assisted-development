@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">AI-friendly codebase: на чистом коде агент не точнее, но меньше блуждает и тратит меньше токенов</title>
+  <desc id="desc">Сверху цитата Markus Borg, CodeScene, декабрь 2026: «Just like humans, AI struggles in unhealthy code. The smaller the model, the bigger the challenge.» Ниже данные Trivedi и Schmitt, 2026: Claude Code на Claude Sonnet 4.6, чистый код против грязного, 660 прогонов. Доля решённых задач не меняется: 92 процента на грязном и 91 на чистом. Токенов на вход меньше на 7 процентов. Повторных чтений уже изменённых файлов меньше на 34 процента, а в задачах через несколько модулей — на 51 процент. Внизу данные Gullstrand Heander и др., 2026: ревью и исправление на здоровом коде требуют на 22–35 процентов меньше токенов у claude-sonnet-5, Qwen3.6 и deepseek-v4-flash.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="4" width="1080" height="92" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="48" fill="#242424" font-size="22" font-style="italic">“Just like humans, AI struggles in unhealthy code. The smaller the model, the bigger the challenge.”</text>
+    <text x="34" y="80" fill="#5a5a54" font-size="19">— Markus Borg, CodeScene, декабрь 2026</text>
+
+    <text x="10" y="140" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">CLAUDE CODE НА SONNET 4.6: ЧИСТЫЙ КОД ПРОТИВ ГРЯЗНОГО, 660 ПРОГОНОВ</text>
+
+    <rect x="10" y="156" width="255" height="178" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="34" y="222" fill="#8a8a85" font-size="56" font-weight="800">92 → 91</text>
+    <text x="34" y="262" fill="#242424" font-size="21">% решённых задач:</text>
+    <text x="34" y="290" fill="#242424" font-size="21" font-weight="700">не меняется</text>
+
+    <rect x="285" y="156" width="255" height="178" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="309" y="222" fill="#d96f00" font-size="64" font-weight="800">−7%</text>
+    <text x="309" y="262" fill="#242424" font-size="21">токенов на вход</text>
+
+    <rect x="560" y="156" width="255" height="178" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="584" y="222" fill="#d96f00" font-size="64" font-weight="800">−34%</text>
+    <text x="584" y="262" fill="#242424" font-size="21">повторных чтений</text>
+    <text x="584" y="290" fill="#242424" font-size="21">изменённых файлов</text>
+
+    <rect x="835" y="156" width="255" height="178" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="859" y="222" fill="#d96f00" font-size="64" font-weight="800">−51%</text>
+    <text x="859" y="262" fill="#242424" font-size="21">повторных чтений,</text>
+    <text x="859" y="290" fill="#242424" font-size="21">если задача задевает</text>
+    <text x="859" y="318" fill="#242424" font-size="21">несколько модулей</text>
+
+    <text x="10" y="388" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">РЕВЬЮ И ИСПРАВЛЕНИЕ АГЕНТАМИ, 465 ИЗМЕНЕНИЙ</text>
+    <text x="10" y="428" fill="#242424" font-size="23">На здоровом коде на <tspan font-weight="800" fill="#d96f00">22–35%</tspan> меньше токенов: claude-sonnet-5, Qwen3.6, deepseek-v4-flash</text>
+  </g>
+</svg>

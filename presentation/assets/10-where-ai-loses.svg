@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">AI теряет нить, когда поток уходит из файла</title>
+  <desc id="desc">Слева столбцы по данным SWE-Flux, сентябрь 2026: доля верных ответов GPT-5.4 о реальном выполнении кода. Путь внутри функции — 70 процентов, путь через вызовы — 26, откуда пришло значение (поток данных) — 7. Справа пять конструкций legacy-ABAP, которые уводят поток из одного файла. INCLUDE: текст без семантики, смысл появляется только в программе. Макрос: не отлаживается и может лежать в таблице TRMAC. FORM и глобальные данные: состояние меняет другая подпрограмма. Динамический вызов: имя в переменной не найдёт даже where-used. Enhancement: код лежит в другом include, а выполнится ли он, решает switch.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="22" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">GPT-5.4 ОТВЕЧАЕТ ВЕРНО, %</text>
+
+    <line x1="20" y1="380" x2="430" y2="380" stroke="#8a8a85" stroke-width="1.5"/>
+    <rect x="40" y="170" width="100" height="210" fill="#cfcfca"/>
+    <rect x="175" y="302" width="100" height="78" fill="#cfcfca"/>
+    <rect x="310" y="359" width="100" height="21" fill="#f07d00"/>
+    <g font-size="30" font-weight="800" text-anchor="middle">
+      <text x="90" y="158" fill="#242424">70</text>
+      <text x="225" y="290" fill="#242424">26</text>
+      <text x="360" y="347" fill="#d96f00">7</text>
+    </g>
+    <g font-size="20" fill="#242424" text-anchor="middle">
+      <text x="90" y="408">Внутри</text>
+      <text x="90" y="432">функции</text>
+      <text x="225" y="408">Через</text>
+      <text x="225" y="432">вызовы</text>
+      <text x="360" y="408" fill="#a85400" font-weight="700">Откуда</text>
+      <text x="360" y="432" fill="#a85400" font-weight="700">значение</text>
+    </g>
+
+    <text x="480" y="22" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕГО НЕ ВИДНО В ОДНОМ ФАЙЛЕ ABAP</text>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="480" y="36" width="610" height="74" rx="16"/>
+      <rect x="480" y="118" width="610" height="74" rx="16"/>
+      <rect x="480" y="200" width="610" height="74" rx="16"/>
+      <rect x="480" y="364" width="610" height="74" rx="16"/>
+    </g>
+    <rect x="480" y="282" width="610" height="74" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <g fill="#242424" font-size="21" font-weight="700">
+      <text x="500" y="66">INCLUDE</text>
+      <text x="500" y="148">Макрос</text>
+      <text x="500" y="230">FORM и глобальные данные</text>
+      <text x="500" y="312">Динамический вызов</text>
+      <text x="500" y="394">Enhancement</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="500" y="94">Текст без семантики: смысл появляется только в программе</text>
+      <text x="500" y="176">Не отлаживается, может лежать в таблице TRMAC</text>
+      <text x="500" y="258">Состояние меняет другая подпрограмма</text>
+      <text x="500" y="340" fill="#242424">Имя в переменной не найдёт даже where-used</text>
+      <text x="500" y="422">Код в другом include, выполнение решает switch</text>
+    </g>
+  </g>
+</svg>

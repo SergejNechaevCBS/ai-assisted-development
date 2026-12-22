@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">The model doesn't know which version you have</title>
+  <desc id="desc">ICSE 2025 study: when a library has both a deprecated API and its replacement, models suggest the deprecated one in 25–38 percent of cases. The model has seen code from many versions and doesn't know which one you have. In ABAP, the version is the system release and the object's language version, so a suggested API raises three questions: does it exist in our release, is it allowed in the object's language version, is it acceptable under clean core.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="400" height="400" rx="20" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="36" y="56" fill="#5a5a54" font-size="19">If a library has an old API</text>
+    <text x="36" y="80" fill="#5a5a54" font-size="19">and its replacement, the model</text>
+    <text x="36" y="104" fill="#5a5a54" font-size="19">picks the deprecated one in</text>
+    <text x="34" y="206" fill="#d96f00" font-size="80" font-weight="800">25–38%</text>
+    <text x="36" y="256" fill="#242424" font-size="22">of cases</text>
+    <text x="36" y="320" fill="#242424" font-size="20">The model has seen all versions</text>
+    <text x="36" y="346" fill="#242424" font-size="20">and doesn't know which is yours.</text>
+    <text x="36" y="392" fill="#8a8a85" font-size="17">Wang et al., ICSE 2025 · Python</text>
+
+    <text x="450" y="44" fill="#a85400" font-size="17" font-weight="700" letter-spacing="0.06em">IN ABAP, THAT'S THREE QUESTIONS</text>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="450" y="62" width="640" height="104" rx="16"/><rect x="450" y="184" width="640" height="104" rx="16"/><rect x="450" y="306" width="640" height="104" rx="16"/>
+    </g>
+    <g fill="#f07d00"><circle cx="492" cy="114" r="20"/><circle cx="492" cy="236" r="20"/><circle cx="492" cy="358" r="20"/></g>
+    <g fill="#fff" font-size="21" font-weight="800" text-anchor="middle"><text x="492" y="121">1</text><text x="492" y="243">2</text><text x="492" y="365">3</text></g>
+    <g fill="#242424" font-size="24" font-weight="700">
+      <text x="530" y="106">Does the API exist in our release?</text>
+      <text x="530" y="228">Is it allowed in the object's language version?</text>
+      <text x="530" y="350">Is it acceptable under clean core?</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="530" y="140">Cloudification Repository: released APIs and successors</text>
+      <text x="530" y="262">ABAP for Cloud Development: released APIs only</text>
+      <text x="530" y="384">levels A–D, ATC checks</text>
+    </g>
+  </g>
+</svg>

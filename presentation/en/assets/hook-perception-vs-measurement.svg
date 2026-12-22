@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">We feel, we measure, we pay: the effect of AI in 2026 data</title>
+  <desc id="desc">We feel: METR 2026 survey, median self-assessed value of work with AI is 1.4 to 2 times higher. We measure: randomized studies. METR 2026, minus 18 percent time with an interval from minus 38 to plus 9; MIT and Anthropic 2026, plus 14 percent projects started, but completed work plus 3.5 percent, indistinguishable from zero; Microsoft and Accenture, plus 26 percent tasks on early Copilot. The load moves to verification, Faros telemetry across 22 thousand developers. Q2 2026 report, moving to AI: PRs per developer plus 16 percent, incidents per PR 3.4 times higher. Q3 2026 report, AI already rolled out: incidents per PR plus 14.5 percent, but tasks spend 4 times longer in testing, because changes are 72 percent larger and PRs merged without review are up 76 percent.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="10" width="320" height="400" rx="20"/>
+      <rect x="350" y="10" width="400" height="400" rx="20"/>
+    </g>
+    <rect x="770" y="10" width="320" height="400" rx="20" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+
+    <g font-size="17" font-weight="700" letter-spacing="0.06em">
+      <text x="36" y="50" fill="#5a5a54">PERCEPTION</text>
+      <text x="376" y="50" fill="#5a5a54">EXPERIMENTS</text>
+      <text x="796" y="50" fill="#a85400">THE LOAD MOVES</text><text x="796" y="72" fill="#a85400">TO VERIFICATION</text>
+    </g>
+    <g fill="#5a5a54" font-size="17">
+      <text x="36" y="74">survey</text><text x="376" y="74">randomized</text><text x="796" y="94">Faros, 22,000 developers</text>
+    </g>
+
+    <text x="32" y="196" fill="#242424" font-size="76" font-weight="800">×1.4–2</text>
+    <text x="36" y="240" fill="#242424" font-size="22">how people themselves rate</text>
+    <text x="36" y="268" fill="#242424" font-size="22">the value of AI</text>
+    <text x="36" y="312" fill="#5a5a54" font-size="19">and their speed: ×3</text>
+    <text x="36" y="372" fill="#8a8a85" font-size="17">METR, May 2026</text><text x="36" y="394" fill="#8a8a85" font-size="17">349 specialists</text>
+
+    <g fill="#242424">
+      <text x="376" y="132" font-size="38" font-weight="800">−18% <tspan font-size="20" font-weight="400">time per task</tspan></text>
+      <text x="376" y="160" fill="#5a5a54" font-size="17">METR, 2026 · range from −38% to +9%</text>
+      <text x="376" y="228" font-size="38" font-weight="800">+3.5% <tspan font-size="20" font-weight="400">completed work</tspan></text>
+      <text x="376" y="256" fill="#5a5a54" font-size="17">MIT and Anthropic, 2026 · not significant;</text>
+      <text x="376" y="278" fill="#5a5a54" font-size="17">projects started +14%</text>
+      <text x="376" y="346" font-size="38" font-weight="800">+26% <tspan font-size="20" font-weight="400">tasks completed</tspan></text>
+      <text x="376" y="374" fill="#5a5a54" font-size="17">Microsoft, Accenture et al. · early Copilot</text>
+    </g>
+    <path d="M376 186h350M376 304h350" stroke="#e2e2de" stroke-width="1.5"/>
+
+    <text x="796" y="124" fill="#a85400" font-size="14" font-weight="700" letter-spacing="0.06em">SPRING 2026: MOVING TO AI</text>
+    <g fill="#242424" font-size="26" font-weight="800"><text x="796" y="158">+16%</text><text x="796" y="192">×3.4</text></g>
+    <g fill="#242424" font-size="16"><text x="886" y="153">changes per person</text><text x="886" y="187" font-size="15">incidents per change</text></g>
+    <path d="M796 210h268" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="796" y="234" fill="#a85400" font-size="14" font-weight="700" letter-spacing="0.06em">AUTUMN 2026: AI ROLLED OUT</text>
+    <g fill="#242424" font-size="24" font-weight="800"><text x="796" y="268">+14.5%</text></g>
+    <text x="892" y="263" fill="#242424" font-size="15">incidents per change</text>
+    <text x="796" y="304" fill="#d96f00" font-size="30" font-weight="800">×4</text>
+    <text x="886" y="299" fill="#242424" font-size="16">longer in testing</text>
+    <text x="796" y="326" fill="#a85400" font-size="14" font-weight="700">because these grew:</text>
+    <g fill="#242424" font-size="26" font-weight="800"><text x="796" y="358">+72%</text><text x="796" y="392">+76%</text></g>
+    <g fill="#242424" font-size="16"><text x="886" y="353">change size</text><text x="886" y="387">merges without review</text></g>
+  </g>
+</svg>

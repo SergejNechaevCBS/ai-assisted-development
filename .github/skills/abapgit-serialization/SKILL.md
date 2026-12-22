@@ -24,7 +24,7 @@ description: "Как создавать ABAP-объекты в формате ab
 | Behavior definition | `zi_demo_x.bdef.asbdef`, `zi_demo_x.bdef.xml` |
 | Service definition | `zui_demo_x.srvd.srvdsrv`, `zui_demo_x.srvd.xml` |
 
-Service binding (`.srvb.xml`) **не генерируй**: докладчик создаёт его в ADT. Это часть сюжета темы 16.
+Service binding (`.srvb.xml`) **не генерируй**: докладчик создаёт его в ADT. Это часть сюжета темы 17.
 
 ## Шаблоны XML
 
