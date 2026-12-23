@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Три способа, которыми агент видит ABAP-код</title>
+  <desc id="desc">Три карточки. Первая: только чат. Агент видит фрагмент, который в чат вставили. Цитата Microsoft, 2026: «Without a connected tool, Copilot can generate source. It cannot prove that an SAP repository object exists…» Не видит остальной код системы, активацию и тесты. Вторая, выделенная: ADT и MCP-сервер, в Eclipse начиная с ADT 3.60 и в VS Code. Агент находит объект по имени, читает и правит исходник, активирует, запускает ATC и ABAP Unit, видит изменения в транспорте. Нет where-used и поиска по тексту всего кода. Третья: git, abapGit или gCTS. Весь код как простой текст: поиск по всему коду, все версии и ветки, проверка изменения до импорта. Активировать и проверить код можно только в системе.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="345" height="440" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <rect x="377" y="10" width="345" height="440" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <rect x="744" y="10" width="345" height="440" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+
+    <text x="32" y="48" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ТОЛЬКО ЧАТ</text>
+    <text x="32" y="84" fill="#242424" font-size="23" font-weight="700">Фрагмент, который</text>
+    <text x="32" y="112" fill="#242424" font-size="23" font-weight="700">вставили в чат</text>
+    <g fill="#5a5a54" font-size="19" font-style="italic">
+      <text x="32" y="164">“Without a connected tool,</text>
+      <text x="32" y="190">Copilot can generate source.</text>
+      <text x="32" y="216">It cannot prove that an SAP</text>
+      <text x="32" y="242">repository object exists…”</text>
+    </g>
+    <text x="32" y="270" fill="#5a5a54" font-size="19">— Microsoft, 2026</text>
+    <g fill="#5a5a54" font-size="20">
+      <text x="32" y="372"><tspan fill="#8a8a85">✗</tspan> остальной код системы</text>
+      <text x="32" y="410"><tspan fill="#8a8a85">✗</tspan> активация и тесты</text>
+    </g>
+
+    <text x="399" y="48" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ADT + MCP-СЕРВЕР</text>
+    <text x="399" y="84" fill="#242424" font-size="23" font-weight="700">Живая система</text>
+    <text x="399" y="112" fill="#5a5a54" font-size="19">Eclipse с ADT 3.60 и VS Code</text>
+    <g fill="#242424" font-size="20">
+      <text x="399" y="168"><tspan fill="#a85400" font-weight="700">✓</tspan> найти объект по имени</text>
+      <text x="399" y="206"><tspan fill="#a85400" font-weight="700">✓</tspan> читать и править исходник</text>
+      <text x="399" y="244"><tspan fill="#a85400" font-weight="700">✓</tspan> активировать, ATC, ABAP Unit</text>
+      <text x="399" y="282"><tspan fill="#a85400" font-weight="700">✓</tspan> изменения в транспорте</text>
+    </g>
+    <g fill="#5a5a54" font-size="20">
+      <text x="399" y="372"><tspan fill="#8a8a85">✗</tspan> where-used</text>
+      <text x="399" y="410"><tspan fill="#8a8a85">✗</tspan> поиск по тексту всего кода</text>
+    </g>
+
+    <text x="766" y="48" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">GIT · ABAPGIT / GCTS</text>
+    <text x="766" y="84" fill="#242424" font-size="23" font-weight="700">Весь код как текст</text>
+    <text x="766" y="112" fill="#5a5a54" font-size="19">в репозитории команды</text>
+    <g fill="#242424" font-size="20">
+      <text x="766" y="168"><tspan fill="#a85400" font-weight="700">✓</tspan> поиск по всему коду</text>
+      <text x="766" y="206"><tspan fill="#a85400" font-weight="700">✓</tspan> все версии и ветки</text>
+      <text x="766" y="244"><tspan fill="#a85400" font-weight="700">✓</tspan> проверка до импорта</text>
+    </g>
+    <g fill="#5a5a54" font-size="20">
+      <text x="766" y="372"><tspan fill="#8a8a85">✗</tspan> активация и проверки:</text>
+      <text x="766" y="410" dx="22">только в системе</text>
+    </g>
+
+    <g stroke="#e2e2de" stroke-width="1.5">
+      <line x1="32" y1="326" x2="333" y2="326"/>
+      <line x1="399" y1="326" x2="700" y2="326"/>
+      <line x1="766" y1="326" x2="1067" y2="326"/>
+    </g>
+  </g>
+</svg>
