@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Тест 10/0 покраснел: JOIN потерял позиции без отгрузок</title>
+  <desc id="desc">Те же три теста после JOIN. 10/0: ждём строку с остатком 10, красный, строки нет. 10/4: ждём строку с остатком 6, зелёный. 10/10: ждём, что строки нет, зелёный. Почему: INNER JOIN создаёт строку, только если нашлась пара; у 10/0 отгрузок нет, пары нет. Правка: LEFT OUTER JOIN. Внизу: без теста отчёт стал бы быстрее и тихо потерял бы позиции.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ТЕ ЖЕ ТРИ ТЕСТА ПОСЛЕ JOIN</text>
+    <rect x="2" y="44" width="660" height="72" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="26" y="90" fill="#242424" font-size="26" font-weight="700">10/0</text>
+    <text x="140" y="90" fill="#5a5a54" font-size="21">ждём строку, остаток 10</text>
+    <text x="640" y="90" text-anchor="end" fill="#d96f00" font-size="24" font-weight="800">✗ красный</text>
+    <rect x="2" y="130" width="660" height="72" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="176" fill="#242424" font-size="26" font-weight="700">10/4</text>
+    <text x="140" y="176" fill="#5a5a54" font-size="21">ждём строку, остаток 6</text>
+    <text x="640" y="176" text-anchor="end" fill="#5a5a54" font-size="21" font-weight="400">✓ зелёный</text>
+    <rect x="2" y="216" width="660" height="72" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="262" fill="#242424" font-size="26" font-weight="700">10/10</text>
+    <text x="140" y="262" fill="#5a5a54" font-size="21">ждём: строки нет</text>
+    <text x="640" y="262" text-anchor="end" fill="#5a5a54" font-size="21" font-weight="400">✓ зелёный</text>
+    <rect x="690" y="44" width="408" height="244" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="712" y="84" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПОЧЕМУ</text>
+    <text x="712" y="124" fill="#242424" font-size="21">INNER JOIN создаёт строку,</text>
+    <text x="712" y="154" fill="#242424" font-size="21">только если нашлась пара.</text>
+    <text x="712" y="184" fill="#242424" font-size="21">У 10/0 отгрузок нет,</text>
+    <text x="712" y="214" fill="#242424" font-size="21">значит, нет и строки.</text>
+    <text x="712" y="268" fill="#a85400" font-size="21" font-weight="700">Правка: LEFT OUTER JOIN</text>
+    <rect x="2" y="316" width="1096" height="92" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="550" y="372" text-anchor="middle" fill="#242424" font-size="26" font-weight="700">Без теста отчёт стал бы быстрее и тихо потерял позиции</text>
+  </g>
+</svg>

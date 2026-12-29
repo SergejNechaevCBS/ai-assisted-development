@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" role="img" aria-labelledby="title desc">
+  <title id="title">Доля запросов на слияние, которые начинают с агента</title>
+  <desc id="desc">Телеметрия GitHub за 2026 год. Доля запросов на слияние, которые разработчики начинают с агента: в марте 2026 года 17%, в сентябре 2026 года больше 40%. Шкала от 0 до 50%. Внизу цитата GitHub Octoverse 2026: For a growing share of work, the first move is now directing an agent.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="32" fill="#242424" font-size="24">Доля запросов на слияние, которые разработчики начинают с агента</text>
+    <text x="2" y="64" fill="#5a5a54" font-size="19">Телеметрия GitHub, 2026 год</text>
+
+    <line x1="60" y1="200" x2="1040" y2="200" stroke="#e2e2de" stroke-width="2"/>
+    <line x1="60" y1="190" x2="60" y2="210" stroke="#cfcfca" stroke-width="2"/>
+    <line x1="550" y1="190" x2="550" y2="210" stroke="#cfcfca" stroke-width="2"/>
+    <line x1="1040" y1="190" x2="1040" y2="210" stroke="#cfcfca" stroke-width="2"/>
+    <text x="60" y="238" fill="#5a5a54" font-size="19" text-anchor="middle">0%</text>
+    <text x="550" y="238" fill="#5a5a54" font-size="19" text-anchor="middle">25%</text>
+    <text x="1040" y="238" fill="#5a5a54" font-size="19" text-anchor="middle">50%</text>
+
+    <line x1="393" y1="200" x2="844" y2="200" stroke="#cfcfca" stroke-width="8"/>
+    <circle cx="393" cy="200" r="14" fill="#cfcfca"/>
+    <circle cx="844" cy="200" r="17" fill="#f07d00"/>
+
+    <text x="393" y="118" fill="#5a5a54" font-size="19" text-anchor="middle">март 2026</text>
+    <text x="393" y="164" fill="#242424" font-size="42" font-weight="700" text-anchor="middle">17%</text>
+    <text x="844" y="118" fill="#a85400" font-size="19" font-weight="700" text-anchor="middle">сентябрь 2026</text>
+    <text x="844" y="164" fill="#d96f00" font-size="42" font-weight="700" text-anchor="middle">больше 40%</text>
+
+    <text x="2" y="310" fill="#242424" font-size="24" font-style="italic">“For a growing share of work, the first move is now directing an agent.”</text>
+    <text x="2" y="346" fill="#5a5a54" font-size="19">GitHub Octoverse, 2026</text>
+  </g>
+</svg>

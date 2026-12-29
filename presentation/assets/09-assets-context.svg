@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Что команда повторяет и в каком формате это сохранить</title>
+  <desc id="desc">Общие правила проекта включают в instructions. Запрос для ручного вызова сохраняют в prompt file. Для повторяемой процедуры создают skill. Роль с набором инструментов задают в custom agent.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="32" font-size="28" font-weight="700" fill="#a85400">Выбор зависит от того, что вы повторяете из чата в чат.</text>
+    <g fill="#5a5a54" font-size="19" font-weight="700">
+      <text x="20" y="92">ЧТО ПОВТОРЯЕТСЯ</text>
+      <text x="392" y="92">ГДЕ СОХРАНИТЬ</text>
+      <text x="630" y="92">КАК ЭТО РАБОТАЕТ В COPILOT</text>
+    </g>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="2" y="108" width="1096" height="76" rx="16"/>
+      <rect x="2" y="194" width="1096" height="76" rx="16"/>
+      <rect x="2" y="280" width="1096" height="76" rx="16"/>
+      <rect x="2" y="366" width="1096" height="76" rx="16"/>
+    </g>
+    <g font-size="23" fill="#242424">
+      <text x="20" y="154">Общие правила проекта</text>
+      <text x="20" y="240">Текст запроса</text>
+      <text x="20" y="326">Порядок действий</text>
+      <text x="20" y="412">Роль и набор инструментов</text>
+    </g>
+    <path d="M334 146h32m-9 -8 9 8 -9 8 M334 232h32m-9 -8 9 8 -9 8 M334 318h32m-9 -8 9 8 -9 8 M334 404h32m-9 -8 9 8 -9 8" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <g font-size="24" fill="#a85400" font-weight="700">
+      <text x="392" y="154">Instructions</text>
+      <text x="392" y="240">Prompt file</text>
+      <text x="392" y="326">Skill</text>
+      <text x="392" y="412">Custom agent</text>
+    </g>
+    <g font-size="21" fill="#242424">
+      <text x="630" y="140">Правила проекта входят в контекст</text>
+      <text x="630" y="166">каждого запроса автоматически.</text>
+      <text x="630" y="226">Вы сами вызываете готовый запрос</text>
+      <text x="630" y="252">командой в чате.</text>
+      <text x="630" y="312">Агент читает шаги, когда задача</text>
+      <text x="630" y="338">подходит под описание skill.</text>
+      <text x="630" y="398">Вы выбираете роль. Агенту доступны</text>
+      <text x="630" y="424">только разрешённые инструменты.</text>
+    </g>
+  </g>
+</svg>

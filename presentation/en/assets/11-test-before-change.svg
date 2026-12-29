@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 456" role="img" aria-labelledby="title desc">
+  <title id="title">The test always comes first; only its colour changes</title>
+  <desc id="desc">Two lanes. Fixing a bug, today: the test expects the required behaviour, red, the bug is visible, a one-condition fix, green. Changing the code structure, a month later: the test captures the current behaviour, green, the behaviour is right, the change is a JOIN instead of a loop, green again, the behaviour is the same. Bottom, a Michael Feathers quote: The purpose of characterization testing is to document your system’s actual behavior, not check for the behavior you wish your system had.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="4" width="1096" height="160" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="38" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">FIXING A BUG · TODAY</text>
+    <rect x="24" y="54" width="242" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="42" y="92" fill="#242424" font-size="24" font-weight="700">Test</text>
+    <text x="42" y="124" fill="#5a5a54" font-size="20">expects the right</text>
+    <line x1="272" y1="100" x2="286" y2="100" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M284 94 L290 100 L284 106" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="294" y="54" width="242" height="92" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="312" y="92" fill="#d96f00" font-size="24" font-weight="700">Red</text>
+    <text x="312" y="124" fill="#5a5a54" font-size="20">the bug shows</text>
+    <line x1="542" y1="100" x2="556" y2="100" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M554 94 L560 100 L554 106" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="564" y="54" width="242" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="582" y="92" fill="#242424" font-size="24" font-weight="700">Fix</text>
+    <text x="582" y="124" fill="#5a5a54" font-size="20">one condition</text>
+    <line x1="812" y1="100" x2="826" y2="100" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M824 94 L830 100 L824 106" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="834" y="54" width="242" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="852" y="92" fill="#242424" font-size="24" font-weight="700">Green</text>
+    <text x="852" y="124" fill="#5a5a54" font-size="20">bug gone</text>
+    <rect x="2" y="184" width="1096" height="160" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="218" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">CHANGING THE STRUCTURE · A MONTH LATER</text>
+    <rect x="24" y="234" width="242" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="42" y="272" fill="#242424" font-size="24" font-weight="700">Test</text>
+    <text x="42" y="304" fill="#5a5a54" font-size="20">captures today</text>
+    <line x1="272" y1="280" x2="286" y2="280" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M284 274 L290 280 L284 286" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="294" y="234" width="242" height="92" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="312" y="272" fill="#d96f00" font-size="24" font-weight="700">Green</text>
+    <text x="312" y="304" fill="#5a5a54" font-size="20">before the change</text>
+    <line x1="542" y1="280" x2="556" y2="280" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M554 274 L560 280 L554 286" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="564" y="234" width="242" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="582" y="272" fill="#242424" font-size="24" font-weight="700">Change</text>
+    <text x="582" y="304" fill="#5a5a54" font-size="20">JOIN, not a loop</text>
+    <line x1="812" y1="280" x2="826" y2="280" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M824 274 L830 280 L824 286" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="834" y="234" width="242" height="92" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="852" y="272" fill="#242424" font-size="24" font-weight="700">Green</text>
+    <text x="852" y="304" fill="#5a5a54" font-size="20">same behaviour</text>
+    <text x="2" y="378" fill="#242424" font-size="22" font-style="italic">“The purpose of characterization testing is to document your system’s actual behavior,</text>
+    <text x="2" y="406" fill="#242424" font-size="22" font-style="italic">not check for the behavior you wish your system had.”</text>
+    <text x="2" y="440" fill="#5a5a54" font-size="19">— Michael Feathers, Characterization Testing, 2016</text>
+  </g>
+</svg>

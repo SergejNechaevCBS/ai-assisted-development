@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" role="img" aria-labelledby="title desc">
+  <title id="title">Одно слово «открытая позиция», три смысла</title>
+  <desc id="desc">Сверху слово «открытая позиция». Три смысла. Продажи: заказ ещё не закрыт целиком, для 10/4 открыт весь заказ. Код отчёта сейчас: отгрузок ещё не было, delivered_qty = 0, строку 10/4 скрыть. Склад: позиция ещё ждёт отгрузки, остаток больше нуля, 10/4 показать с остатком 6. Внизу: модель видит одно слово и сама выбирает, какой смысл взять.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="350" y="6" width="400" height="76" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="550" y="56" text-anchor="middle" fill="#d96f00" font-size="32" font-weight="700">«открытая позиция»</text>
+    <path d="M550 82 L550 104 M180 104 L920 104 M180 104 L180 122 M550 104 L550 122 M920 104 L920 122" fill="none" stroke="#5a5a54" stroke-width="2"/>
+
+    <rect x="2" y="126" width="356" height="200" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="22" y="162" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПРОДАЖИ</text>
+    <text x="22" y="204" fill="#242424" font-size="24" font-weight="700">заказ ещё не закрыт</text>
+    <text x="22" y="236" fill="#242424" font-size="24" font-weight="700">целиком</text>
+    <line x1="22" y1="262" x2="338" y2="262" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="22" y="300" fill="#242424" font-size="22">10/4 → открыт весь заказ</text>
+
+    <rect x="372" y="126" width="356" height="200" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="392" y="162" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">КОД ОТЧЁТА СЕЙЧАС</text>
+    <text x="392" y="204" fill="#242424" font-size="24" font-weight="700">отгрузок ещё не было</text>
+    <text x="392" y="236" fill="#5a5a54" font-size="21" font-family="Consolas, 'SF Mono', monospace">delivered_qty = 0</text>
+    <line x1="392" y1="262" x2="708" y2="262" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="392" y="300" fill="#242424" font-size="22">10/4 → строку скрыть</text>
+
+    <rect x="742" y="126" width="356" height="200" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="762" y="162" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">СКЛАД</text>
+    <text x="762" y="204" fill="#242424" font-size="24" font-weight="700">ещё ждёт отгрузки</text>
+    <text x="762" y="236" fill="#242424" font-size="22">остаток больше нуля</text>
+    <line x1="762" y1="262" x2="1078" y2="262" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="762" y="300" fill="#a85400" font-size="22" font-weight="700">10/4 → показать остаток 6</text>
+
+    <text x="2" y="380" fill="#242424" font-size="24">Модель видит одно слово и сама выбирает, какой смысл взять.</text>
+  </g>
+</svg>

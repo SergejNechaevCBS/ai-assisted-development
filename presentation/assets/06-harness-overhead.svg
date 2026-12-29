@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Сколько окна агент занимает до первого вопроса</title>
+  <desc id="desc">Слева столбцы: первый запрос к модели в чистом репозитории без инструкций, MCP и skills, октябрь 2026. Claude Code с Opus 5.5 — 31 480 токенов, Copilot CLI с Opus 5.5 по замеру докладчика в декабре 2026 — 26 527, Codex CLI с GPT-6.1 Sol — 14 768, Cursor CLI с моделью Auto — 13 174. Справа выделенная карточка: Claude Code с десятью MCP-серверами и 395 инструментами занимает 407 тысяч токенов, 41% окна в миллион, если загружать все схемы сразу, и 29,8 тысячи с поиском инструментов, который включён по умолчанию.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="30" fill="#5a5a54" font-size="20">Первый запрос к модели в чистом репозитории, токены</text>
+
+    <g fill="#242424" font-size="23" font-weight="600">
+      <text x="10" y="88">Claude Code</text>
+      <text x="10" y="173">Copilot CLI</text>
+      <text x="10" y="258">Codex CLI</text>
+      <text x="10" y="343">Cursor CLI</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="10" y="114">Opus 5.5</text>
+      <text x="10" y="199">Opus 5.5, замер докладчика</text>
+      <text x="10" y="284">GPT-6.1 Sol</text>
+      <text x="10" y="369">модель Auto</text>
+    </g>
+
+    <path d="M300 56v330" stroke="#8a8a85" stroke-width="1.5"/>
+    <g fill="#cfcfca">
+      <rect x="300" y="70" width="280" height="44" rx="6"/>
+      <rect x="300" y="155" width="236" height="44" rx="6"/>
+      <rect x="300" y="240" width="131" height="44" rx="6"/>
+      <rect x="300" y="325" width="117" height="44" rx="6"/>
+    </g>
+    <g fill="#242424" font-size="24" font-weight="700">
+      <text x="592" y="100">31 480</text>
+      <text x="548" y="185">26 527</text>
+      <text x="443" y="270">14 768</text>
+      <text x="429" y="355">13 174</text>
+    </g>
+
+    <rect x="700" y="56" width="390" height="352" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="726" y="98" fill="#242424" font-size="22" font-weight="600">Claude Code, 10 MCP-серверов</text>
+    <text x="726" y="126" fill="#5a5a54" font-size="21">и 395 инструментов</text>
+    <text x="726" y="196" fill="#d96f00" font-size="64" font-weight="800">407 тысяч</text>
+    <text x="726" y="232" fill="#242424" font-size="21">41% окна в миллион токенов,</text>
+    <text x="726" y="258" fill="#242424" font-size="21">если все схемы грузить сразу</text>
+    <path d="M726 282h338" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="726" y="334" fill="#242424" font-size="40" font-weight="700">29,8 тысячи</text>
+    <text x="726" y="368" fill="#5a5a54" font-size="21">с поиском инструментов,</text>
+    <text x="726" y="394" fill="#5a5a54" font-size="21">он включён по умолчанию</text>
+  </g>
+</svg>

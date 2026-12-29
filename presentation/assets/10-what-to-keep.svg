@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Документация — это ответы, которых нет в коде</title>
+  <desc id="desc">Сверху цель: следующий разбор начнётся с кода и документации. Три строки: что записываем, где хранится и кто пишет. Правило «позиция 10/4 остаётся в отчёте»: тест ABAP Unit, ABAP Doc, если правило не видно из имени; пишет разработчик. Решение о заблокированной позиции: markdown-файл в git рядом с кодом, в папке docs вне src; решает бизнес, записывает разработчик. Пересказ кода: не храним, агент прочтёт код заново. Внизу три требования: только то, чего нет в коде; у каждого утверждения ссылка на строку; устаревшее удаляет человек.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="24" fill="#242424" font-size="22"><tspan fill="#a85400" font-weight="700">Цель:</tspan> следующий разбор начнётся с кода и документации</text>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="44" width="1080" height="84" rx="16"/>
+    </g>
+    <rect x="10" y="136" width="1080" height="84" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <rect x="10" y="228" width="1080" height="64" rx="16" fill="none" stroke="#cfcfca" stroke-dasharray="8 6" stroke-width="1.5"/>
+
+    <g fill="none" stroke="#8a8a85" stroke-width="2.5">
+      <path d="M420 86h40m-9-8 9 8-9 8"/>
+      <path d="M420 178h40m-9-8 9 8-9 8"/>
+      <path d="M420 260h40m-9-8 9 8-9 8"/>
+    </g>
+
+    <g font-size="22" font-weight="700" fill="#242424">
+      <text x="32" y="80">Правило</text>
+      <text x="32" y="172">Решение бизнеса</text>
+      <text x="32" y="268" fill="#8a8a85">Пересказ кода</text>
+    </g>
+    <g font-size="19" fill="#5a5a54">
+      <text x="32" y="108">позиция 10/4 остаётся в отчёте</text>
+      <text x="32" y="200">о заблокированной позиции</text>
+    </g>
+
+    <text x="480" y="80" fill="#242424" font-size="22" font-weight="700">Тест ABAP Unit <tspan font-weight="400" fill="#5a5a54" font-size="19">и ABAP Doc у объявления</tspan></text>
+    <text x="480" y="108" fill="#a85400" font-size="19" font-weight="700">Пишет разработчик</text>
+    <text x="480" y="172" fill="#242424" font-size="22" font-weight="700">Markdown в git рядом с кодом <tspan font-weight="400" fill="#5a5a54" font-size="19">папка <tspan font-family="'SF Mono', Menlo, Consolas, monospace">docs/</tspan> вне <tspan font-family="'SF Mono', Menlo, Consolas, monospace">src/</tspan></tspan></text>
+    <text x="480" y="200" fill="#a85400" font-size="19" font-weight="700">Решает бизнес, записывает разработчик</text>
+    <text x="480" y="268" fill="#8a8a85" font-size="22" font-weight="700">Не храним <tspan font-weight="400" font-size="19">агент прочтёт код заново</tspan></text>
+
+    <text x="10" y="338" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ТРЕБОВАНИЯ</text>
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="10" y="352" width="348" height="84" rx="16"/>
+      <rect x="376" y="352" width="348" height="84" rx="16"/>
+      <rect x="742" y="352" width="348" height="84" rx="16"/>
+    </g>
+    <g fill="#242424" font-size="21">
+      <text x="30" y="388">Только то,</text>
+      <text x="30" y="416">чего нет в коде</text>
+      <text x="396" y="388">У каждого утверждения</text>
+      <text x="396" y="416">ссылка на строку</text>
+      <text x="762" y="388">Устаревшее</text>
+      <text x="762" y="416">удаляет человек</text>
+    </g>
+  </g>
+</svg>

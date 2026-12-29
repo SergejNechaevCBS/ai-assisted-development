@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Ревьюер в новой сессии только читает, решает человек</title>
+  <desc id="desc">Схема: агент-автор пишет изменение, его получает агент-ревьюер, находки получает человек. Агент-ревьюер: новая сессия — не видел рассуждений автора; только чтение — находит проблемы, но не правит код; правила ревью из базовой версии — автор не может поправить их в том же изменении. Человек сверяет каждую находку с кодом и решает. Внизу слева: ревьюер другой модели, модели первой половины 2026 года, доля решённых задач до и после ревью. Claude Opus 4.7 проверяет решения GPT-5.5: 71,6% → 89,7%. GPT-5.5 проверяет решения Claude Opus 4.7: 91,4% → 82,8%. Польза есть не в обе стороны, пару проверяем на своих задачах. Внизу справа: оформление и правила кода проверяет ATC, поведение проверяют тесты; в правила ревью их не пишем.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5a5a54"/>
+    </marker>
+  </defs>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="44" width="190" height="150" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="97" y="108" text-anchor="middle" fill="#242424" font-size="22" font-weight="700">Агент-автор</text>
+    <text x="97" y="138" text-anchor="middle" fill="#5a5a54" font-size="19">пишет изменение</text>
+
+    <line x1="196" y1="119" x2="234" y2="119" stroke="#5a5a54" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="240" y="2" width="580" height="234" rx="20" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="264" y="34" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">АГЕНТ-РЕВЬЮЕР</text>
+    <text x="264" y="70" fill="#242424" font-size="22" font-weight="700">Новая сессия</text>
+    <text x="264" y="94" fill="#5a5a54" font-size="19">не видел рассуждений автора</text>
+    <text x="264" y="130" fill="#242424" font-size="22" font-weight="700">Только чтение</text>
+    <text x="264" y="154" fill="#5a5a54" font-size="19">находит проблемы, но не правит код</text>
+    <text x="264" y="190" fill="#242424" font-size="22" font-weight="700">Правила ревью из базовой версии</text>
+    <text x="264" y="214" fill="#5a5a54" font-size="19">автор не может поправить их в том же изменении</text>
+
+    <line x1="824" y1="119" x2="862" y2="119" stroke="#5a5a54" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="868" y="44" width="230" height="150" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="983" y="96" text-anchor="middle" fill="#242424" font-size="22" font-weight="700">Человек</text>
+    <text x="983" y="126" text-anchor="middle" fill="#5a5a54" font-size="19">сверяет каждую</text>
+    <text x="983" y="150" text-anchor="middle" fill="#5a5a54" font-size="19">находку с кодом</text>
+    <text x="983" y="174" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">и решает</text>
+
+    <rect x="2" y="258" width="700" height="198" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="290" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">РЕВЬЮЕР ДРУГОЙ МОДЕЛИ · МОДЕЛИ ПЕРВОЙ ПОЛОВИНЫ 2026</text>
+    <text x="26" y="318" fill="#5a5a54" font-size="19">доля решённых задач до и после ревью</text>
+    <text x="26" y="360" fill="#242424" font-size="21">Claude Opus 4.7 проверяет GPT-5.5</text>
+    <text x="680" y="360" text-anchor="end" fill="#d96f00" font-size="26" font-weight="700">71,6% → 89,7%</text>
+    <text x="26" y="400" fill="#242424" font-size="21">GPT-5.5 проверяет Claude Opus 4.7</text>
+    <text x="680" y="400" text-anchor="end" fill="#242424" font-size="26" font-weight="700">91,4% → 82,8%</text>
+    <text x="26" y="440" fill="#a85400" font-size="19" font-weight="700">Польза есть не в обе стороны: пару проверяем на своих задачах</text>
+
+    <rect x="720" y="258" width="378" height="198" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="744" y="290" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">МЕХАНИЧЕСКИЕ ПРОВЕРКИ</text>
+    <text x="744" y="330" fill="#242424" font-size="21">Оформление и правила кода</text>
+    <text x="744" y="358" fill="#242424" font-size="21">проверяет ATC, поведение</text>
+    <text x="744" y="386" fill="#242424" font-size="21">проверяют тесты.</text>
+    <text x="744" y="430" fill="#a85400" font-size="21" font-weight="700">В правила ревью их не пишем</text>
+  </g>
+</svg>

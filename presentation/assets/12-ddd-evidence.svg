@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Знание домена в контексте поднимает результат агента</title>
+  <desc id="desc">Три замера на моделях 2026 года; серая точка — без знания домена, оранжевая — с ним. 1. Бизнес-правила и контракты проекта, GPT-5.5, код: доля задач, решённых с первой попытки, 16% без них и 43% с ними. 2. Описание терминов и правил на 4 КБ, Opus 4.7, Sonnet 4.6, GPT-5.4, SQL: доля верных ответов на 100 вопросов к данным, 45–51% без описания и 68–69% с ним. 3. Правило названо словами, Qwen3.8-27B: доля задач, где код следует заданному правилу, 66%, когда правило задано только примерами, и 100%, когда оно названо словами. Шкала от 0 до 100%.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="70" fill="#242424" font-size="22" font-weight="700">Бизнес-правила проекта</text>
+    <text x="2" y="98" fill="#242424" font-size="19">задач решено с первой попытки</text>
+    <text x="2" y="124" fill="#5a5a54" font-size="19">GPT-5.5 · код</text>
+    <line x1="380" y1="90" x2="1000" y2="90" stroke="#e2e2de" stroke-width="1.5"/>
+    <line x1="479" y1="90" x2="645" y2="90" stroke="#f07d00" stroke-width="4"/>
+    <circle cx="479" cy="90" r="12" fill="#cfcfca"/>
+    <circle cx="645" cy="90" r="12" fill="#f07d00"/>
+    <text x="479" y="66" text-anchor="middle" fill="#5a5a54" font-size="21" font-weight="700">16%</text>
+    <text x="645" y="64" text-anchor="middle" fill="#d96f00" font-size="26" font-weight="700">43%</text>
+    <text x="479" y="124" text-anchor="middle" fill="#5a5a54" font-size="19">без них</text>
+    <text x="645" y="124" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">с ними</text>
+
+    <text x="2" y="205" fill="#242424" font-size="22" font-weight="700">Описание терминов, 4 КБ</text>
+    <text x="2" y="233" fill="#242424" font-size="19">верных ответов на вопросы к данным</text>
+    <text x="2" y="259" fill="#5a5a54" font-size="19">Opus 4.7, Sonnet 4.6, GPT-5.4 · SQL</text>
+    <line x1="380" y1="225" x2="1000" y2="225" stroke="#e2e2de" stroke-width="1.5"/>
+    <line x1="693" y1="225" x2="800" y2="225" stroke="#f07d00" stroke-width="4"/>
+    <rect x="662" y="213" width="31" height="24" rx="12" fill="#cfcfca"/>
+    <rect x="799" y="213" width="12" height="24" rx="6" fill="#f07d00"/>
+    <text x="677" y="201" text-anchor="middle" fill="#5a5a54" font-size="21" font-weight="700">45–51%</text>
+    <text x="805" y="199" text-anchor="middle" fill="#d96f00" font-size="26" font-weight="700">68–69%</text>
+    <text x="677" y="259" text-anchor="middle" fill="#5a5a54" font-size="19">без него</text>
+    <text x="805" y="259" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">с ним</text>
+
+    <text x="2" y="340" fill="#242424" font-size="22" font-weight="700">Правило названо словами</text>
+    <text x="2" y="368" fill="#242424" font-size="19">задач, где код следует правилу</text>
+    <text x="2" y="394" fill="#5a5a54" font-size="19">Qwen3.8-27B</text>
+    <line x1="380" y1="360" x2="1000" y2="360" stroke="#e2e2de" stroke-width="1.5"/>
+    <line x1="788" y1="360" x2="1000" y2="360" stroke="#f07d00" stroke-width="4"/>
+    <circle cx="788" cy="360" r="12" fill="#cfcfca"/>
+    <circle cx="1000" cy="360" r="12" fill="#f07d00"/>
+    <text x="788" y="336" text-anchor="middle" fill="#5a5a54" font-size="21" font-weight="700">66%</text>
+    <text x="1000" y="334" text-anchor="middle" fill="#d96f00" font-size="26" font-weight="700">100%</text>
+    <text x="788" y="394" text-anchor="middle" fill="#5a5a54" font-size="19">только примеры</text>
+    <text x="1000" y="394" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">словами</text>
+
+    <line x1="380" y1="426" x2="1000" y2="426" stroke="#5a5a54" stroke-width="1.5"/>
+    <g fill="#5a5a54" font-size="19" text-anchor="middle">
+      <line x1="380" y1="420" x2="380" y2="432" stroke="#5a5a54" stroke-width="1.5"/>
+      <text x="380" y="456">0%</text>
+      <line x1="690" y1="420" x2="690" y2="432" stroke="#5a5a54" stroke-width="1.5"/>
+      <text x="690" y="456">50%</text>
+      <line x1="1000" y1="420" x2="1000" y2="432" stroke="#5a5a54" stroke-width="1.5"/>
+      <text x="1000" y="456">100%</text>
+    </g>
+  </g>
+</svg>

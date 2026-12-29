@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Авторы DDD в 2026 году о языке домена и агентах</title>
+  <desc id="desc">Три цитаты. Eric Evans, автор DDD, DDD Europe 2026: My working hypothesis: domain models still matter, bounded contexts still matter, language still matters -- but the models will look different. Unmesh Joshi, Thoughtworks, martinfowler.com 2026: If our prompts use vague or inconsistent language, the model has to guess the design we intend. Vaughn Vernon, автор Implementing DDD, WSO2Con 2026: Even when I provide significant guidance, the agent quickly and autonomously falls back to CRUD. Внизу: модель домена и язык задаёт человек, агент работает внутри них.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="6" width="352" height="330" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="22" y="62" fill="#d96f00" font-size="48" font-weight="700">“</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="22" y="84">My working hypothesis:</tspan>
+      <tspan x="22" y="114">domain models still matter,</tspan>
+      <tspan x="22" y="144">bounded contexts still matter,</tspan>
+      <tspan x="22" y="174">language still matters --</tspan>
+      <tspan x="22" y="204">but the models will look</tspan>
+      <tspan x="22" y="234">different.”</tspan>
+    </text>
+    <text x="22" y="292" fill="#242424" font-size="20" font-weight="700">Eric Evans, автор DDD</text>
+    <text x="22" y="318" fill="#5a5a54" font-size="19">DDD Europe, 2026</text>
+
+    <rect x="374" y="6" width="352" height="330" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="394" y="62" fill="#d96f00" font-size="48" font-weight="700">“</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="394" y="84">If our prompts use vague</tspan>
+      <tspan x="394" y="114">or inconsistent language,</tspan>
+      <tspan x="394" y="144" font-weight="700">the model has to guess</tspan>
+      <tspan x="394" y="174" font-weight="700">the design we intend.”</tspan>
+    </text>
+    <text x="394" y="292" fill="#242424" font-size="20" font-weight="700">Unmesh Joshi, Thoughtworks</text>
+    <text x="394" y="318" fill="#5a5a54" font-size="19">martinfowler.com, 2026</text>
+
+    <rect x="746" y="6" width="352" height="330" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="766" y="62" fill="#d96f00" font-size="48" font-weight="700">“</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="766" y="84">Even when I provide</tspan>
+      <tspan x="766" y="114">significant guidance,</tspan>
+      <tspan x="766" y="144">the agent quickly and</tspan>
+      <tspan x="766" y="174">autonomously falls back</tspan>
+      <tspan x="766" y="204">to CRUD.”</tspan>
+    </text>
+    <text x="766" y="292" fill="#242424" font-size="20" font-weight="700">Vaughn Vernon, автор IDDD</text>
+    <text x="766" y="318" fill="#5a5a54" font-size="19">WSO2Con, 2026</text>
+
+    <text x="2" y="396" fill="#242424" font-size="24">Модель домена и язык задаёт человек. Агент работает внутри них.</text>
+  </g>
+</svg>

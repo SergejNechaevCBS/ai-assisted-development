@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Спецификация стоит токенов и устаревает без владельца</title>
+  <desc id="desc">Слева, как SDD ведут на практике, 266 репозиториев: 81,5% файлов спецификаций не менялись после первого коммита; 98,3% спецификаций с историей писал и правил один человек. Вывод: написали один раз и больше не обновляют. Справа, одна задача, четыре способа, токенов на задачу, тысяч: обычный промпт 68, BMAD 95 (+40% к обычному промпту), OpenSpec 111 (+63%), Spec Kit 129 (+89%). Качество одинаковое: все прошли 36 из 36 приёмочных тестов. Claude Sonnet 5.6. Внизу: спецификация работает, когда её читают и ведут.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">КАК SDD ВЕДУТ: 266 РЕПОЗИТОРИЕВ</text>
+    <text x="2" y="112" fill="#d96f00" font-size="64" font-weight="700">81,5%</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="230" y="66">файлов спецификаций</tspan>
+      <tspan x="230" y="94">не менялись после</tspan>
+      <tspan x="230" y="122">первого коммита</tspan>
+    </text>
+    <text x="2" y="230" fill="#242424" font-size="64" font-weight="700">98,3%</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="230" y="184">спецификаций с историей</tspan>
+      <tspan x="230" y="212">писал и правил</tspan>
+      <tspan x="230" y="240">один человек</tspan>
+    </text>
+    <text fill="#a85400" font-size="21" font-weight="700">
+      <tspan x="2" y="306">Написали один раз</tspan>
+      <tspan x="2" y="334">и больше не обновляют</tspan>
+    </text>
+
+    <line x1="555" y1="10" x2="555" y2="350" stroke="#e2e2de" stroke-width="1.5"/>
+
+    <text x="584" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ОДНА ЗАДАЧА, ЧЕТЫРЕ СПОСОБА</text>
+    <text x="584" y="52" fill="#5a5a54" font-size="19">токенов на задачу, тысяч</text>
+    <g font-size="21" fill="#242424">
+      <text x="584" y="95">обычный промпт</text>
+      <rect x="760" y="72" width="109" height="32" rx="4" fill="#cfcfca"/>
+      <text x="879" y="95" font-weight="700">68</text>
+      <text x="584" y="147">BMAD</text>
+      <rect x="760" y="124" width="152" height="32" rx="4" fill="#cfcfca"/>
+      <text x="922" y="147" font-weight="700">95 · +40%</text>
+      <text x="584" y="199">OpenSpec</text>
+      <rect x="760" y="176" width="178" height="32" rx="4" fill="#cfcfca"/>
+      <text x="948" y="199" font-weight="700">111 · +63%</text>
+      <text x="584" y="251">Spec Kit</text>
+      <rect x="760" y="228" width="206" height="32" rx="4" fill="#f07d00"/>
+      <text x="976" y="251" font-weight="700" fill="#d96f00">129 · +89%</text>
+    </g>
+    <line x1="760" y1="64" x2="760" y2="268" stroke="#5a5a54" stroke-width="1.5"/>
+    <text fill="#a85400" font-size="21" font-weight="700">
+      <tspan x="584" y="306">Качество одинаковое: все прошли</tspan>
+      <tspan x="584" y="334">36 из 36 приёмочных тестов</tspan>
+    </text>
+    <text x="584" y="364" fill="#5a5a54" font-size="19">+% — сверх обычного промпта · Claude Sonnet 5.6</text>
+
+    <text x="2" y="420" fill="#242424" font-size="24">Спецификация работает, когда её читают и ведут.</text>
+  </g>
+</svg>

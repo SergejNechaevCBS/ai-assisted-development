@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Где жить правилу: в цикле отчёта или в CDS-модели</title>
+  <desc id="desc">Два варианта. Оставить правило в цикле отчёта: правка уже закреплена тестом, ничего не нужно переносить; проверить, хватит ли скорости на большом объёме. Перенести правило в CDS-модель: расчёт выполняется в базе, правило могут читать другие отчёты; проверить, что тест переедет на cl_cds_test_environment и не останется копии в отчёте. Внизу: AI называет факты, которых не хватает для выбора: нужно ли правило другим отчётам, сколько данных читает отчёт, кто прогоняет примеры при изменении правила.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="6" width="536" height="282" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="50" fill="#242424" font-size="24" font-weight="700">Оставить правило в цикле отчёта</text>
+    <text x="26" y="94" fill="#5a5a54" font-size="19">Что выигрываем</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="26" y="126">Правка уже закреплена тестом</tspan>
+      <tspan x="26" y="156">Ничего не нужно переносить</tspan>
+    </text>
+    <text x="26" y="200" fill="#5a5a54" font-size="19">Что проверить</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="26" y="232">Хватит ли скорости на большом объёме</tspan>
+    </text>
+
+    <rect x="562" y="6" width="536" height="282" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="586" y="50" fill="#242424" font-size="24" font-weight="700">Перенести правило в CDS-модель</text>
+    <text x="586" y="94" fill="#5a5a54" font-size="19">Что выигрываем</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="586" y="126">Расчёт выполняется в базе</tspan>
+      <tspan x="586" y="156">Правило могут читать другие отчёты</tspan>
+    </text>
+    <text x="586" y="200" fill="#5a5a54" font-size="19">Что проверить</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="586" y="232">Тест переезжает на cl_cds_test_environment</tspan>
+      <tspan x="586" y="262">Не осталась ли копия правила в отчёте</tspan>
+    </text>
+
+    <rect x="2" y="306" width="1096" height="130" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="26" y="346" fill="#d96f00" font-size="24" font-weight="700">AI называет факты, которых не хватает для выбора</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="26" y="386">Нужно ли правило</tspan>
+      <tspan x="26" y="414">другим отчётам?</tspan>
+      <tspan x="392" y="386">Сколько данных</tspan>
+      <tspan x="392" y="414">читает отчёт?</tspan>
+      <tspan x="758" y="386">Кто прогоняет примеры</tspan>
+      <tspan x="758" y="414">при изменении правила?</tspan>
+    </text>
+  </g>
+</svg>

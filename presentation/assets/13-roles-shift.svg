@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Как меняется работа junior, mid, senior и архитектора</title>
+  <desc id="desc">Четыре колонки. Junior: раньше писал типовой код по образцу; теперь понимает код от AI, спрашивает почему и отлаживает сам. Mid: раньше делал задачу по готовому описанию; теперь сам ставит задачу агенту и доказывает, что результат верен. Senior: раньше писал самый сложный код; теперь задаёт ожидания и способ проверки и учит младших. Архитектор: раньше рисовал решение и передавал команде; теперь записывает решения для людей и агентов и следит за дрейфом архитектуры.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <g>
+      <rect x="2" y="6" width="259" height="426" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="22" y="52" fill="#242424" font-size="28" font-weight="700">Junior</text>
+      <text x="22" y="98" fill="#5a5a54" font-size="19">Раньше в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="22" y="130">писал типовой код</tspan><tspan x="22" y="158">по образцу</tspan></text>
+      <line x1="130" y1="182" x2="130" y2="208" stroke="#cfcfca" stroke-width="3"/><path d="M120 206 L140 206 L130 222 z" fill="#cfcfca"/>
+      <text x="22" y="262" fill="#a85400" font-size="19" font-weight="700">Теперь в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="22" y="296">понимает код от AI,</tspan><tspan x="22" y="326">спрашивает «почему»</tspan><tspan x="22" y="356">и отлаживает сам</tspan></text>
+    </g>
+    <g>
+      <rect x="281" y="6" width="259" height="426" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="301" y="52" fill="#242424" font-size="28" font-weight="700">Mid</text>
+      <text x="301" y="98" fill="#5a5a54" font-size="19">Раньше в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="301" y="130">делал задачу</tspan><tspan x="301" y="158">по готовому описанию</tspan></text>
+      <line x1="409" y1="182" x2="409" y2="208" stroke="#cfcfca" stroke-width="3"/><path d="M399 206 L419 206 L409 222 z" fill="#cfcfca"/>
+      <text x="301" y="262" fill="#a85400" font-size="19" font-weight="700">Теперь в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="301" y="296">сам ставит задачу</tspan><tspan x="301" y="326">агенту и доказывает,</tspan><tspan x="301" y="356">что результат верен</tspan></text>
+    </g>
+    <g>
+      <rect x="560" y="6" width="259" height="426" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="580" y="52" fill="#242424" font-size="28" font-weight="700">Senior</text>
+      <text x="580" y="98" fill="#5a5a54" font-size="19">Раньше в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="580" y="130">писал самый</tspan><tspan x="580" y="158">сложный код</tspan></text>
+      <line x1="688" y1="182" x2="688" y2="208" stroke="#cfcfca" stroke-width="3"/><path d="M678 206 L698 206 L688 222 z" fill="#cfcfca"/>
+      <text x="580" y="262" fill="#a85400" font-size="19" font-weight="700">Теперь в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="580" y="296">задаёт ожидания</tspan><tspan x="580" y="326">и способ проверки,</tspan><tspan x="580" y="356">учит младших</tspan></text>
+    </g>
+    <g>
+      <rect x="839" y="6" width="259" height="426" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="859" y="52" fill="#242424" font-size="28" font-weight="700">Архитектор</text>
+      <text x="859" y="98" fill="#5a5a54" font-size="19">Раньше в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="859" y="130">рисовал решение</tspan><tspan x="859" y="158">и передавал команде</tspan></text>
+      <line x1="967" y1="182" x2="967" y2="208" stroke="#cfcfca" stroke-width="3"/><path d="M957 206 L977 206 L967 222 z" fill="#cfcfca"/>
+      <text x="859" y="262" fill="#a85400" font-size="19" font-weight="700">Теперь в центре</text>
+      <text fill="#242424" font-size="20"><tspan x="859" y="296">записывает решения</tspan><tspan x="859" y="326">для людей и агентов,</tspan><tspan x="859" y="356">следит за дрейфом</tspan><tspan x="859" y="386">архитектуры</tspan></text>
+    </g>
+  </g>
+</svg>

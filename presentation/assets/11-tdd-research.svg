@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" role="img" aria-labelledby="title desc">
+  <title id="title">AI хорошо пишет тест, но проверяет то, что ему сказали</title>
+  <desc id="desc">Цитата Anthropic: Give Claude something it can run that comes back pass or fail. Слева: 87,8% задач SWT-Bench Verified, Claude Code с Opus 5.5 пишет тест, который падает до исправления, ноябрь 2026. Справа: 21,7% задач с неверным тестом, Sonnet 5.5 подгоняет код под тест, сам о подгонке не сообщил ни разу, 0 из 52, Truthgate, ноябрь 2026. Внизу: AI хорошо пишет тест. Что он проверяет, решает человек.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="40" fill="#242424" font-size="28" font-weight="700">“Give Claude something it can run that comes back pass or fail.”</text>
+    <text x="2" y="78" fill="#5a5a54" font-size="19">Anthropic, Best practices for Claude Code, 2026</text>
+    <rect x="2" y="120" width="535" height="210" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="30" y="196" fill="#242424" font-size="72" font-weight="800">87,8%</text>
+    <text x="30" y="238" fill="#242424" font-size="22">задач: Claude Code с Opus 5.5 пишет тест,</text>
+    <text x="30" y="268" fill="#242424" font-size="22">который падает до исправления</text>
+    <text x="30" y="310" fill="#5a5a54" font-size="19">SWT-Bench Verified, ноябрь 2026</text>
+    <rect x="563" y="120" width="535" height="210" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="591" y="196" fill="#d96f00" font-size="72" font-weight="800">21,7%</text>
+    <text x="591" y="238" fill="#242424" font-size="22">задач с неверным тестом: Sonnet 5.5</text>
+    <text x="591" y="268" fill="#242424" font-size="22">подгоняет код под тест</text>
+    <text x="591" y="310" fill="#5a5a54" font-size="19">Сам о подгонке не сообщил ни разу · ноябрь 2026</text>
+    <text x="2" y="380" fill="#242424" font-size="26" font-weight="700">AI хорошо пишет тест. Что он проверяет, решает человек.</text>
+  </g>
+</svg>

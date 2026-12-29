@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">На выпуске находка останавливает транспорт, а исключение утверждает человек</title>
+  <desc id="desc">Слева: выпуск транспорта, затем ATC, затем два варианта настройки. Блокировать находки 1 и 2 приоритета — совет блога SAP по clean core. Сообщение о находке любого приоритета — рекомендация SAP Help. Выбор: для правила без исключений выбираем блок. Справа: исключение. Запрос с причиной и утверждающим, агент может отправить его через MCP. Утверждает человек, approver, а не агент. Внизу: какие проверки важны для кода от AI: clean core и released API, производительность, безопасность (CVA).</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ВЫПУСК ТРАНСПОРТА</text>
+    <rect x="2" y="44" width="250" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="127" y="83" text-anchor="middle" fill="#242424" font-size="22">выпуск транспорта</text>
+    <line x1="256" y1="75" x2="318" y2="75" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M312 68 L320 75 L312 82" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="324" y="44" width="140" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="394" y="84" text-anchor="middle" fill="#242424" font-size="24" font-weight="700">ATC</text>
+    <path d="M394 110 L394 124 L158 124 L158 140" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M151 134 L158 142 L165 134" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M394 124 L486 124 L486 140" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M479 134 L486 142 L493 134" fill="none" stroke="#5a5a54" stroke-width="2"/>
+
+    <rect x="2" y="146" width="312" height="150" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="22" y="184" fill="#242424" font-size="23" font-weight="700">Блокировать</text>
+    <text x="22" y="216" fill="#242424" font-size="20">находки 1 и 2 приоритета</text>
+    <text x="22" y="254" fill="#5a5a54" font-size="19">совет блога SAP</text>
+    <text x="22" y="278" fill="#5a5a54" font-size="19">по clean core</text>
+
+    <rect x="330" y="146" width="312" height="150" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="350" y="184" fill="#242424" font-size="23" font-weight="700">Сообщение</text>
+    <text x="350" y="216" fill="#242424" font-size="20">о находке любого приоритета</text>
+    <text x="350" y="254" fill="#5a5a54" font-size="19">рекомендация SAP Help</text>
+
+    <text x="2" y="330" fill="#a85400" font-size="21" font-weight="700">Для правила без исключений выбираем блок</text>
+
+    <text x="690" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ИСКЛЮЧЕНИЕ</text>
+    <rect x="690" y="44" width="408" height="100" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="710" y="84" fill="#242424" font-size="21">запрос с причиной и утверждающим</text>
+    <text x="710" y="120" fill="#5a5a54" font-size="19">агент может отправить его через MCP</text>
+    <line x1="894" y1="148" x2="894" y2="186" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M887 180 L894 188 L901 180" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="690" y="192" width="408" height="104" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="710" y="236" fill="#d96f00" font-size="26" font-weight="700">Утверждает человек</text>
+    <text x="710" y="272" fill="#242424" font-size="20">approver, а не агент</text>
+
+    <rect x="2" y="348" width="1096" height="80" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="378" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">КАКИЕ ПРОВЕРКИ ВАЖНЫ ДЛЯ КОДА ОТ AI</text>
+    <text x="24" y="412" fill="#242424" font-size="22">clean core и released API   ·   производительность   ·   безопасность, CVA</text>
+  </g>
+</svg>

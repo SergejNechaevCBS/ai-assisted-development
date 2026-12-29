@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
+  <title id="title">Две проверки перед повторным использованием настроек AI</title>
+  <desc id="desc">В 23% из 356 репозиториев настройки AI ссылались на отсутствующие элементы кода. В SkillsBench с отобранными skills от людей прирост составил 19,7 и 24,8 процентного пункта, а со skills, которые агент сам написал себе по ходу задачи и которые никто не проверил, падение составило 11,3 и 11,5 пункта относительно работы без skills. Вывод: агент не должен сам писать себе skills по ходу задачи; черновик может подготовить заранее, но проверяет его человек.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="2" y="4" width="404" height="438" rx="18"/>
+      <rect x="426" y="4" width="672" height="438" rx="18"/>
+    </g>
+    <g fill="#5a5a54" font-size="19" font-weight="700">
+      <text x="26" y="46">НАСТРОЙКИ AI · 356 РЕПОЗИТОРИЕВ</text>
+      <text x="450" y="46">SKILLSBENCH · 87 ЗАДАЧ В ТЕРМИНАЛЕ</text>
+    </g>
+    <text x="24" y="174" fill="#d96f00" font-size="96" font-weight="700">23%</text>
+    <g fill="#242424" font-size="24">
+      <text x="26" y="222">репозиториев содержали</text>
+      <text x="26" y="256">в настройках AI ссылки на код,</text>
+      <text x="26" y="290">которого уже нет.</text>
+    </g>
+    <g fill="#242424" font-size="21">
+      <text x="450" y="88">Изменение доли решённых задач по сравнению</text>
+      <text x="450" y="115">с работой без skills, в процентных пунктах</text>
+    </g>
+    <g fill="#5a5a54" font-size="19" text-anchor="middle">
+      <text x="789" y="161">Codex</text>
+      <text x="789" y="185">GPT-5.5</text>
+      <text x="982" y="161">Gemini CLI</text>
+      <text x="982" y="185">Gemini 3.1 Pro</text>
+    </g>
+    <path d="M450 199H1074 M450 268H1074" stroke="#e2e2de" stroke-width="1.5"/>
+    <g fill="#242424" font-size="20">
+      <text x="450" y="228">Отобранные skills,</text>
+      <text x="450" y="253">написанные людьми</text>
+      <text x="450" y="297">Агент сам написал себе</text>
+      <text x="450" y="322">skills, без проверки</text>
+    </g>
+    <g font-size="32" text-anchor="middle" font-weight="700">
+      <text x="789" y="246" fill="#a85400">+19,7</text>
+      <text x="982" y="246" fill="#a85400">+24,8</text>
+      <text x="789" y="315" fill="#242424">−11,3</text>
+      <text x="982" y="315" fill="#242424">−11,5</text>
+    </g>
+    <path d="M26 348H382 M450 348H1074" stroke="#f4c18b" stroke-width="2"/>
+    <g fill="#a85400" font-size="22" font-weight="700">
+      <text x="26" y="384">Удаляйте из инструкций</text>
+      <text x="26" y="413">устаревшие ссылки.</text>
+      <text x="450" y="384">Агент не должен писать себе skills по ходу задачи.</text>
+      <text x="450" y="413">Заранее сравните результат со skill и без него.</text>
+    </g>
+  </g>
+</svg>

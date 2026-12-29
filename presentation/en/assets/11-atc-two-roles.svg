@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 446" role="img" aria-labelledby="title desc">
+  <title id="title">ATC for AI: static analysis in the agent loop and at release</title>
+  <desc id="desc">Two roles of ATC for AI-written code. First, in the agent loop: edit, activate, ABAP Unit, ATC; a finding goes back to the agent, and it fixes the code before a human sees it. Between the roles, a human reviews the changes. Second, at transport release: ATC runs on release, a finding blocks the transport or shows a message; one rule for humans and agents; a human approves exemptions. Bottom: why we need both, each has its own gap. An ABAP Unit test holds the business rule, but paths that are not in its examples stay unchecked. ATC checks cover all the code, but they hold no business rules.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">TWO ROLES OF ATC FOR AI-WRITTEN CODE</text>
+
+    <rect x="2" y="44" width="470" height="220" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="24" y="86" fill="#242424" font-size="26" font-weight="700"><tspan fill="#d96f00">1</tspan>  In the agent loop</text>
+    <text x="24" y="130" fill="#242424" font-size="22">edit → activate →</text>
+    <text x="24" y="164" fill="#242424" font-size="22">ABAP Unit → <tspan fill="#a85400" font-weight="700">ATC</tspan></text>
+    <text x="24" y="204" fill="#a85400" font-size="21" font-weight="700">↺ finding → edit again</text>
+    <text x="24" y="242" fill="#5a5a54" font-size="20">the agent fixes it before a human sees it</text>
+
+    <line x1="482" y1="154" x2="612" y2="154" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M606 147 L614 154 L606 161" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <text x="548" y="136" text-anchor="middle" fill="#5a5a54" font-size="19">a human</text>
+    <text x="548" y="184" text-anchor="middle" fill="#5a5a54" font-size="19">reviews</text>
+    <text x="548" y="208" text-anchor="middle" fill="#5a5a54" font-size="19">changes</text>
+
+    <rect x="624" y="44" width="474" height="220" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="646" y="86" fill="#242424" font-size="26" font-weight="700"><tspan fill="#d96f00">2</tspan>  At transport release</text>
+    <text x="646" y="130" fill="#242424" font-size="22">transport release → ATC</text>
+    <text x="646" y="164" fill="#242424" font-size="22">finding: block or message</text>
+    <text x="646" y="204" fill="#5a5a54" font-size="20">one rule for humans and agents</text>
+    <text x="646" y="242" fill="#a85400" font-size="21" font-weight="700">a human approves exemptions</text>
+
+    <text x="2" y="304" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">WHY WE NEED BOTH: EACH HAS ITS OWN GAP</text>
+    <rect x="2" y="320" width="540" height="120" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="358" fill="#242424" font-size="24" font-weight="700">ABAP Unit test</text>
+    <text x="24" y="390" fill="#5a5a54" font-size="21">the test holds the business rule</text>
+    <text x="24" y="424" fill="#a85400" font-size="21" font-weight="700">gap: paths not in the examples</text>
+    <rect x="558" y="320" width="540" height="120" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="580" y="358" fill="#242424" font-size="24" font-weight="700">ATC</text>
+    <text x="580" y="390" fill="#5a5a54" font-size="21">the checks cover all the code</text>
+    <text x="580" y="424" fill="#a85400" font-size="21" font-weight="700">gap: business rules</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Где лежат файлы assets и что поддерживает Copilot Chat в VS Code и Eclipse</title>
+  <desc id="desc">Общие инструкции: .github/copilot-instructions.md, обе IDE. Инструкции агента: AGENTS.md в корне и в папках, только VS Code. Инструкции к путям: .github/instructions/*.instructions.md, только VS Code. Prompt files: .github/prompts/*.prompt.md, в VS Code только в режиме Local, в Eclipse да. Skills: .github/skills/имя/SKILL.md, обе IDE. Custom agents: .github/agents/*.agent.md, VS Code да, Eclipse да, но не в ABAP-проекте. Пути в обеих IDE одинаковые; в Eclipse папка .github лежит в корне проекта Eclipse. Microsoft планирует убрать режим Local к февралю 2027 года.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="2" width="1096" height="386" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <g fill="#fff1e3">
+      <rect x="3" y="58" width="1094" height="55"/>
+      <rect x="3" y="278" width="1094" height="55"/>
+    </g>
+    <path d="M2 58H1098 M2 113H1098 M2 168H1098 M2 223H1098 M2 278H1098 M2 333H1098 M250 2V388 M722 2V388 M892 2V388" fill="none" stroke="#e2e2de" stroke-width="1.5"/>
+    <g fill="#242424" font-size="22" font-weight="700">
+      <text x="20" y="39">Формат</text>
+      <text x="266" y="39">Файл в репозитории</text>
+      <text x="807" y="39" text-anchor="middle">VS Code</text>
+      <text x="995" y="39" text-anchor="middle">Eclipse</text>
+    </g>
+    <g fill="#242424" font-size="21">
+      <text x="20" y="93">Общие инструкции</text>
+      <text x="20" y="148">Инструкции агента</text>
+      <text x="20" y="203">Инструкции к путям</text>
+      <text x="20" y="258">Prompt files</text>
+      <text x="20" y="313">Skills</text>
+      <text x="20" y="368">Custom agents</text>
+    </g>
+    <g fill="#242424" font-size="19" font-family="'SF Mono', Menlo, Consolas, monospace">
+      <text x="266" y="92">.github/copilot-instructions.md</text>
+      <text x="266" y="147">AGENTS.md<tspan fill="#5a5a54" font-family="Aptos, 'Segoe UI', system-ui, sans-serif" font-size="20"> в корне и в папках</tspan></text>
+      <text x="266" y="202">.github/instructions/*.instructions.md</text>
+      <text x="266" y="257">.github/prompts/*.prompt.md</text>
+      <text x="266" y="312">.github/skills/&lt;имя&gt;/SKILL.md</text>
+      <text x="266" y="367">.github/agents/*.agent.md</text>
+    </g>
+    <g text-anchor="middle" font-size="28" font-weight="700" fill="#a85400">
+      <text x="807" y="95">✓</text>
+      <text x="995" y="95">✓</text>
+      <text x="807" y="150">✓</text>
+      <text x="995" y="150" fill="#5a5a54">✗</text>
+      <text x="807" y="205">✓</text>
+      <text x="995" y="205" fill="#5a5a54">✗</text>
+      <text x="995" y="260">✓</text>
+      <text x="807" y="315">✓</text>
+      <text x="995" y="315">✓</text>
+      <text x="807" y="370">✓</text>
+    </g>
+    <g text-anchor="middle" font-size="20" fill="#242424">
+      <text x="807" y="258"><tspan fill="#a85400" font-weight="700">✓</tspan> только Local</text>
+      <text x="995" y="367" font-size="19"><tspan fill="#5a5a54" font-weight="700">✗</tspan> не в ABAP-проекте</text>
+    </g>
+    <g fill="#5a5a54" font-size="20">
+      <text x="2" y="424">Пути в обеих IDE одинаковые. В Eclipse папка .github лежит в корне проекта Eclipse.</text>
+      <text x="2" y="452">Режим Local в VS Code Microsoft планирует убрать к февралю 2027 года.</text>
+    </g>
+  </g>
+</svg>

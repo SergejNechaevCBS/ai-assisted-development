@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" role="img" aria-labelledby="title desc">
+  <title id="title">The agent runs the tests, a human guards each phase</title>
+  <desc id="desc">Five phases. 1, human, task: examples and the rule in words. 2, agent, test: writes the test, runs it, red, stop. 3, human, check: is the test right? Make it green. 4, agent, code: loop of edit, activate, ABAP Unit, result, repeats until green; doesn't touch the tests. 5, human, acceptance: reviews the changes, releases. Bottom: the same agent runs the tests and reads the result itself, no separate tester agent is needed. If the agent has no access to the system, a human runs them; an unrun test is unverified.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="10" width="180" height="250" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="18" y="46" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">HUMAN</text>
+    <text x="18" y="88" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">1</tspan>  Task</text>
+    <text x="18" y="128" fill="#242424" font-size="20">examples</text>
+    <text x="18" y="156" fill="#242424" font-size="20">plus the rule</text>
+    <text x="18" y="184" fill="#242424" font-size="20">in words</text>
+    <line x1="185" y1="135.0" x2="197" y2="135.0" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M194 129.0 L200 135.0 L194 141.0" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="202" y="10" width="180" height="250" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="218" y="46" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AGENT</text>
+    <text x="218" y="88" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">2</tspan>  Test</text>
+    <text x="218" y="128" fill="#242424" font-size="20">writes it,</text>
+    <text x="218" y="156" fill="#242424" font-size="20">runs it:</text>
+    <text x="218" y="184" fill="#242424" font-size="20">red → stop</text>
+    <line x1="385" y1="135.0" x2="397" y2="135.0" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M394 129.0 L400 135.0 L394 141.0" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="402" y="10" width="180" height="250" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="418" y="46" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">HUMAN</text>
+    <text x="418" y="88" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">3</tspan>  Check</text>
+    <text x="418" y="128" fill="#242424" font-size="20">is it right?</text>
+    <text x="418" y="156" fill="#242424" font-size="20">“Make it</text>
+    <text x="418" y="184" fill="#242424" font-size="20">green”</text>
+    <line x1="585" y1="135.0" x2="597" y2="135.0" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M594 129.0 L600 135.0 L594 141.0" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="602" y="10" width="296" height="250" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="618" y="46" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AGENT</text>
+    <text x="618" y="88" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">4</tspan>  Code</text>
+    <text x="618" y="128" fill="#242424" font-size="20">edit</text>
+    <text x="618" y="156" fill="#242424" font-size="20">activate</text>
+    <text x="618" y="184" fill="#242424" font-size="20">ABAP Unit</text>
+    <text x="618" y="212" fill="#242424" font-size="20">result</text>
+    <path d="M732 206 C792 206, 792 122, 732 122" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <path d="M740 115 L732 122 L740 129" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="784" y="160" fill="#a85400" font-size="19" font-weight="700">until</text>
+    <text x="784" y="184" fill="#a85400" font-size="19" font-weight="700">green</text>
+    <text x="618" y="244" fill="#5a5a54" font-size="19">doesn't touch tests</text>
+    <line x1="901" y1="135.0" x2="913" y2="135.0" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M910 129.0 L916 135.0 L910 141.0" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="918" y="10" width="180" height="250" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="934" y="46" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">HUMAN</text>
+    <text x="934" y="88" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">5</tspan>  Accept</text>
+    <text x="934" y="128" fill="#242424" font-size="20">reviews</text>
+    <text x="934" y="156" fill="#242424" font-size="20">changes,</text>
+    <text x="934" y="184" fill="#242424" font-size="20">releases</text>
+    <text x="2" y="310" fill="#242424" font-size="22">The same agent runs the tests and reads the result. No separate tester agent needed.</text>
+    <text x="2" y="348" fill="#242424" font-size="22">No system access for the agent? A human runs them. An unrun test is unverified.</text>
+  </g>
+</svg>

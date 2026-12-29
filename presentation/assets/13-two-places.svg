@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Правило в двух местах однажды разойдётся</title>
+  <desc id="desc">Три шага. Сегодня: правило есть в цикле отчёта и в CDS-модели, они совпадают. Через год: правило поправили в одном месте, про второе забыли. Итог: склад видит на двух экранах разные цифры. Ниже два честных ответа. Один источник правила: правило живёт в одном месте, в цикле отчёта или в CDS-модели, остальные читают его оттуда. Общие примеры для всех копий: 10/0, 10/4 и 10/10 прогоняют при каждом изменении и в отчёте, и в CDS-модели.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5a5a54"/>
+    </marker>
+  </defs>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="6" width="320" height="156" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="44" fill="#5a5a54" font-size="19">Сегодня</text>
+    <text fill="#242424" font-size="22">
+      <tspan x="24" y="80">Правило в цикле отчёта</tspan>
+      <tspan x="24" y="110">и в CDS-модели,</tspan>
+      <tspan x="24" y="140">они совпадают</tspan>
+    </text>
+
+    <line x1="330" y1="84" x2="384" y2="84" stroke="#5a5a54" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="390" y="6" width="320" height="156" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="412" y="44" fill="#5a5a54" font-size="19">Через год</text>
+    <text fill="#242424" font-size="22">
+      <tspan x="412" y="80">Правило поправили</tspan>
+      <tspan x="412" y="110">в одном месте,</tspan>
+      <tspan x="412" y="140">про второе забыли</tspan>
+    </text>
+
+    <line x1="718" y1="84" x2="772" y2="84" stroke="#5a5a54" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="778" y="6" width="320" height="156" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="800" y="44" fill="#a85400" font-size="19" font-weight="700">Итог</text>
+    <text fill="#242424" font-size="22" font-weight="700">
+      <tspan x="800" y="80">Склад видит</tspan>
+      <tspan x="800" y="110">на двух экранах</tspan>
+      <tspan x="800" y="140">разные цифры</tspan>
+    </text>
+
+    <text x="2" y="218" fill="#242424" font-size="24" font-weight="700">Два честных ответа</text>
+
+    <rect x="2" y="240" width="536" height="190" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="282" fill="#242424" font-size="24" font-weight="700">Один источник правила</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="26" y="324">Правило живёт в одном месте:</tspan>
+      <tspan x="26" y="354">в цикле отчёта или в CDS-модели.</tspan>
+      <tspan x="26" y="384">Остальные читают его оттуда</tspan>
+    </text>
+
+    <rect x="562" y="240" width="536" height="190" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="586" y="282" fill="#242424" font-size="24" font-weight="700">Общие примеры для всех копий</text>
+    <text fill="#242424" font-size="21">
+      <tspan x="586" y="324">10/0, 10/4 и 10/10 прогоняют</tspan>
+      <tspan x="586" y="354">при каждом изменении</tspan>
+      <tspan x="586" y="384">и в отчёте, и в CDS-модели</tspan>
+    </text>
+  </g>
+</svg>

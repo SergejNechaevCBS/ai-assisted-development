@@ -12,8 +12,8 @@ PRESENTATION = ROOT / "presentation"
 SLIDES = PRESENTATION / "slides"
 SOURCES = PRESENTATION / "sources.md"
 
-SOURCE_ROW_RE = re.compile(r"^\|\s*([A-Z]\d{2})\s*\|(.+)\|\s*$")
-CITE_RE = re.compile(r"\[([A-Z]\d{2})\]")
+SOURCE_ROW_RE = re.compile(r"^\|\s*([A-Z]\d{2,3})\s*\|(.+)\|\s*$")
+CITE_RE = re.compile(r"\[([A-Z]\d{2,3})\]")
 COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
 CODE_RE = re.compile(r"```.*?```", re.S)
 IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)")

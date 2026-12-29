@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Единый язык действует внутри границы контекста</title>
+  <desc id="desc">Две области с пунктирной границей. Контекст «Продажи»: открытый заказ — заказ ещё не закрыт целиком. Контекст «Отгрузка»: открытая к отгрузке позиция — остаток больше нуля. В обоих контекстах этим словом говорят бизнес, спецификация и код. Внизу: единый язык — внутри границы у слова один смысл, его используют люди и код. Bounded context — граница, за которой то же слово может значить другое.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="3" y="3" width="530" height="270" rx="20" fill="none" stroke="#5a5a54" stroke-width="2" stroke-dasharray="10 7"/>
+    <text x="30" y="46" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">КОНТЕКСТ «ПРОДАЖИ»</text>
+    <rect x="30" y="70" width="476" height="116" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="52" y="116" fill="#242424" font-size="26" font-weight="700">Открытый заказ</text>
+    <text x="52" y="156" fill="#242424" font-size="22">заказ ещё не закрыт целиком</text>
+    <text x="30" y="236" fill="#5a5a54" font-size="20">так говорят бизнес, спецификация и код</text>
+
+    <rect x="567" y="3" width="530" height="270" rx="20" fill="none" stroke="#f07d00" stroke-width="2" stroke-dasharray="10 7"/>
+    <text x="594" y="46" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">КОНТЕКСТ «ОТГРУЗКА»</text>
+    <rect x="594" y="70" width="476" height="116" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="616" y="116" fill="#242424" font-size="26" font-weight="700">Открытая к отгрузке позиция</text>
+    <text x="616" y="156" fill="#242424" font-size="22">остаток больше нуля</text>
+    <text x="594" y="236" fill="#5a5a54" font-size="20">так говорят бизнес, спецификация и код</text>
+
+    <text x="2" y="334" fill="#d96f00" font-size="24" font-weight="700">Единый язык</text>
+    <text x="172" y="334" fill="#242424" font-size="23">внутри границы у слова один смысл, и им пользуются люди и код.</text>
+    <text x="2" y="388" fill="#d96f00" font-size="24" font-weight="700">Bounded context</text>
+    <text x="208" y="388" fill="#242424" font-size="23">граница, за которой то же слово может значить другое.</text>
+  </g>
+</svg>

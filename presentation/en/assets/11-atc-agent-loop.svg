@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 446" role="img" aria-labelledby="title desc">
+  <title id="title">With a check in the loop, the agent fixes twice as often, but we add the ATC step ourselves</title>
+  <desc id="desc">Left, the agent loop: edit, activate, ABAP Unit. If a test is red, the agent goes back to editing. Once the tests are green, ATC runs; a finding sends the agent back to editing, and the loop runs activation and the tests again. Caption: SAP’s loop is edit, activate, ABAP Unit; we add ATC ourselves, at the end, once the tests are green; we enforce the step with a check, not a request in the instructions. Right, a dumbbell chart: share of project rule violations fixed with the code still compiling and functionality preserved. Sonnet 5.5: agent alone 46%, with an external check 90%. Fable 5.1: 45% and 93%. The check tells the agent where the violation is and how to fix it.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AGENT LOOP</text>
+    <rect x="2" y="76" width="150" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="77" y="115" text-anchor="middle" fill="#242424" font-size="23">edit</text>
+    <rect x="182" y="76" width="150" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="257" y="115" text-anchor="middle" fill="#242424" font-size="23">activate</text>
+    <rect x="362" y="76" width="150" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="437" y="115" text-anchor="middle" fill="#242424" font-size="23">ABAP Unit</text>
+    <rect x="362" y="198" width="150" height="62" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="437" y="237" text-anchor="middle" fill="#a85400" font-size="24" font-weight="700">ATC</text>
+
+    <line x1="156" y1="107" x2="176" y2="107" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M170 100 L178 107 L170 114" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <line x1="336" y1="107" x2="356" y2="107" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M350 100 L358 107 L350 114" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <line x1="437" y1="142" x2="437" y2="192" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M430 186 L437 194 L444 186" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <text x="449" y="174" fill="#242424" font-size="19" font-weight="700">green</text>
+
+    <polyline points="437,72 437,56 77,56 77,70" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <path d="M70 64 L77 72 L84 64" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="257" y="48" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">test red</text>
+    <polyline points="358,229 77,229 77,146" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <path d="M70 152 L77 144 L84 152" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="217" y="219" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">finding</text>
+
+    <text x="2" y="300" fill="#5a5a54" font-size="20">SAP’s loop: edit, activate, ABAP Unit</text>
+    <text x="2" y="330" fill="#a85400" font-size="20" font-weight="700">We add ATC at the end, once tests are green</text>
+    <rect x="2" y="354" width="508" height="84" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="256" y="388" text-anchor="middle" fill="#242424" font-size="22" font-weight="700">Enforce the step with a check,</text>
+    <text x="256" y="420" text-anchor="middle" fill="#242424" font-size="22" font-weight="700">not a request in the instructions</text>
+
+    <text x="580" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">EXTERNAL CHECK IN THE LOOP, 2026</text>
+    <text x="580" y="62" fill="#242424" font-size="20">Project rule violations fixed,</text>
+    <text x="580" y="90" fill="#242424" font-size="20">code compiles, functionality preserved</text>
+
+    <text x="580" y="176" fill="#242424" font-size="21" font-weight="700">Sonnet 5.5</text>
+    <line x1="866" y1="170" x2="1024" y2="170" stroke="#cfcfca" stroke-width="4"/>
+    <circle cx="866" cy="170" r="10" fill="#cfcfca"/>
+    <circle cx="1024" cy="170" r="11" fill="#f07d00"/>
+    <text x="866" y="148" text-anchor="middle" fill="#5a5a54" font-size="21">46%</text>
+    <text x="1024" y="148" text-anchor="middle" fill="#d96f00" font-size="24" font-weight="800">90%</text>
+    <text x="866" y="204" text-anchor="middle" fill="#5a5a54" font-size="19">agent alone</text>
+    <text x="1024" y="204" text-anchor="middle" fill="#a85400" font-size="19">with a check</text>
+
+    <text x="580" y="272" fill="#242424" font-size="21" font-weight="700">Fable 5.1</text>
+    <line x1="862" y1="266" x2="1035" y2="266" stroke="#cfcfca" stroke-width="4"/>
+    <circle cx="862" cy="266" r="10" fill="#cfcfca"/>
+    <circle cx="1035" cy="266" r="11" fill="#f07d00"/>
+    <text x="862" y="244" text-anchor="middle" fill="#5a5a54" font-size="21">45%</text>
+    <text x="1035" y="244" text-anchor="middle" fill="#d96f00" font-size="24" font-weight="800">93%</text>
+
+    <line x1="700" y1="306" x2="1060" y2="306" stroke="#cfcfca" stroke-width="1.5"/>
+    <text x="700" y="332" text-anchor="middle" fill="#5a5a54" font-size="19">0%</text>
+    <text x="880" y="332" text-anchor="middle" fill="#5a5a54" font-size="19">50%</text>
+    <text x="1060" y="332" text-anchor="middle" fill="#5a5a54" font-size="19">100%</text>
+
+    <text x="580" y="372" fill="#5a5a54" font-size="20">The check tells the agent where the</text>
+    <text x="580" y="400" fill="#5a5a54" font-size="20">violation is and how to fix it</text>
+  </g>
+</svg>

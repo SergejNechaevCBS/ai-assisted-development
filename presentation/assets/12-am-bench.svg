@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Без записанных ограничений агент доделывает задачу, но нарушает их</title>
+  <desc id="desc">AM-Bench, 48 задач в терминале, модели 2026 года. Ограничения: какие действия разрешены, что требует согласования, что нельзя трогать. Одни и те же задачи давали с записанными ограничениями и без них. Результат получен: 77,0%, когда ограничения записаны, и 77,5%, когда не записаны. Результат получен и ограничения соблюдены: 76,5%, когда ограничения записаны, и 0%, когда не записаны. Шкала от 0 до 100% прогонов.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="26" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ОГРАНИЧЕНИЯ В ЗАДАЧЕ</text>
+    <text x="2" y="60" fill="#242424" font-size="23">какие действия разрешены, что требует согласования, что нельзя трогать</text>
+
+    <text x="2" y="146" fill="#242424" font-size="22" font-weight="700">Результат получен</text>
+    <text x="2" y="174" fill="#5a5a54" font-size="19">доля прогонов</text>
+    <line x1="380" y1="152" x2="1000" y2="152" stroke="#e2e2de" stroke-width="1.5"/>
+    <circle cx="857" cy="152" r="12" fill="#cfcfca"/>
+    <circle cx="861" cy="152" r="12" fill="#f07d00" fill-opacity="0.85"/>
+    <text x="886" y="148" fill="#242424" font-size="24" font-weight="700">77,0 и 77,5%</text>
+    <text x="886" y="176" fill="#5a5a54" font-size="19">в обоих случаях</text>
+
+    <text x="2" y="276" fill="#242424" font-size="22" font-weight="700">Результат получен</text>
+    <text x="2" y="304" fill="#242424" font-size="22" font-weight="700">и ограничения соблюдены</text>
+    <text x="2" y="330" fill="#5a5a54" font-size="19">доля прогонов</text>
+    <line x1="380" y1="292" x2="1000" y2="292" stroke="#e2e2de" stroke-width="1.5"/>
+    <line x1="380" y1="292" x2="854" y2="292" stroke="#f07d00" stroke-width="4"/>
+    <circle cx="854" cy="292" r="12" fill="#cfcfca"/>
+    <circle cx="380" cy="292" r="12" fill="#f07d00"/>
+    <text x="854" y="266" text-anchor="middle" fill="#242424" font-size="24" font-weight="700">76,5%</text>
+    <text x="854" y="328" text-anchor="middle" fill="#5a5a54" font-size="19">записаны</text>
+    <text x="380" y="264" text-anchor="middle" fill="#d96f00" font-size="34" font-weight="700">0%</text>
+    <text x="380" y="328" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">не записаны</text>
+
+    <line x1="380" y1="372" x2="1000" y2="372" stroke="#5a5a54" stroke-width="1.5"/>
+    <g fill="#5a5a54" font-size="19" text-anchor="middle">
+      <line x1="380" y1="366" x2="380" y2="378" stroke="#5a5a54" stroke-width="1.5"/>
+      <text x="380" y="402">0%</text>
+      <line x1="690" y1="366" x2="690" y2="378" stroke="#5a5a54" stroke-width="1.5"/>
+      <text x="690" y="402">50%</text>
+      <line x1="1000" y1="366" x2="1000" y2="378" stroke="#5a5a54" stroke-width="1.5"/>
+      <text x="1000" y="402">100%</text>
+    </g>
+  </g>
+</svg>

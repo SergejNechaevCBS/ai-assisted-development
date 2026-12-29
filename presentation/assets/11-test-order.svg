@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Тест по готовому коду закрепит ошибку</title>
+  <desc id="desc">Две дорожки. Сверху: AI пишет тест по готовому коду. Готовый код пропускает 10/4, тест от AI ждёт, что строки нет, тест зелёный с первого запуска, ошибка закреплена тестом. Снизу: AI пишет тест по примерам человека. Три примера 10/0, 10/4, 10/10, тест от AI ждёт остаток 6, тест красный, потому что строки 10/4 нет, после правки все три зелёные. Внизу: по коду с ошибкой тестов, которые её закрепляют, в 8 раз больше, 3,84% против 0,46%, ISSTA 2026, 11 моделей 2025 года.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="10" width="1096" height="176" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="46" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AI ПИШЕТ ТЕСТ ПО ГОТОВОМУ КОДУ</text>
+    <rect x="24" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="42" y="106" fill="#242424" font-size="24" font-weight="700">Готовый код</text>
+    <text x="42" y="138" fill="#5a5a54" font-size="20">пропускает 10/4</text>
+    <line x1="272" y1="114" x2="286" y2="114" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M284 108 L290 114 L284 120" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="294" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="312" y="106" fill="#242424" font-size="24" font-weight="700">Тест от AI</text>
+    <text x="312" y="138" fill="#5a5a54" font-size="20">ждёт: строки нет</text>
+    <line x1="542" y1="114" x2="556" y2="114" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M554 108 L560 114 L554 120" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="564" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="582" y="106" fill="#242424" font-size="24" font-weight="700">Зелёный</text>
+    <text x="582" y="138" fill="#5a5a54" font-size="20">с первого запуска</text>
+    <line x1="812" y1="114" x2="826" y2="114" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M824 108 L830 114 L824 120" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="834" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="852" y="106" fill="#d96f00" font-size="24" font-weight="700">Ошибка</text>
+    <text x="852" y="138" fill="#a85400" font-size="20">закреплена тестом</text>
+    <rect x="2" y="212" width="1096" height="176" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="24" y="248" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AI ПИШЕТ ТЕСТ ПО ПРИМЕРАМ ЧЕЛОВЕКА</text>
+    <rect x="24" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="42" y="308" fill="#242424" font-size="24" font-weight="700">Три примера</text>
+    <text x="42" y="340" fill="#5a5a54" font-size="20">10/0 · 10/4 · 10/10</text>
+    <line x1="272" y1="316" x2="286" y2="316" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M284 310 L290 316 L284 322" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="294" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="312" y="308" fill="#242424" font-size="24" font-weight="700">Тест от AI</text>
+    <text x="312" y="340" fill="#5a5a54" font-size="20">ждёт: остаток 6</text>
+    <line x1="542" y1="316" x2="556" y2="316" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M554 310 L560 316 L554 322" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="564" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="582" y="308" fill="#242424" font-size="24" font-weight="700">Красный</text>
+    <text x="582" y="340" fill="#5a5a54" font-size="20">строки 10/4 нет</text>
+    <line x1="812" y1="316" x2="826" y2="316" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M824 310 L830 316 L824 322" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="834" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="852" y="308" fill="#242424" font-size="24" font-weight="700">Правка</text>
+    <text x="852" y="340" fill="#5a5a54" font-size="20">все три зелёные</text>
+    <text x="2" y="424" fill="#242424" font-size="22" font-weight="700">По коду с ошибкой тестов, которые её закрепляют, в 8 раз больше: 3,84% против 0,46%</text>
+    <text x="2" y="452" fill="#5a5a54" font-size="19">ISSTA 2026 · 11 моделей 2025 года (Gemini 2.5, Claude 4 Sonnet, GPT-4.1 и др.) · Java</text>
+  </g>
+</svg>

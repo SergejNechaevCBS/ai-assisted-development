@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Both changes are green; the only difference is in the test file</title>
+  <desc id="desc">Test 10/0 went red after the INNER JOIN, and there are two ways to make it green. Left, fix the code: the INNER JOIN query is replaced with LEFT OUTER JOIN; test 10/0 is unchanged and expects a row with an open quantity of 10; all tests green; the human accepts. Right, fix the test: the query keeps the INNER JOIN; test 10/0 is changed and expects no row; all tests green; the human returns it to the agent. Bottom: what a human checks first in a change from AI: same requirements; tests not changed or weakened; ATC findings not suppressed; the change is small.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AFTER THE INNER JOIN, TEST 10/0 IS RED. TWO WAYS TO MAKE IT GREEN</text>
+
+    <rect x="2" y="44" width="540" height="236" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="80" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">FIX THE CODE</text>
+    <text x="26" y="122" fill="#5a5a54" font-size="19">query</text>
+    <text x="150" y="122" fill="#242424" font-size="21" font-weight="700">INNER → LEFT OUTER JOIN</text>
+    <text x="26" y="162" fill="#5a5a54" font-size="19">test 10/0</text>
+    <text x="150" y="162" fill="#242424" font-size="21">unchanged: expects a row</text>
+    <text x="150" y="190" fill="#242424" font-size="21">with an open quantity of 10</text>
+    <text x="26" y="230" fill="#5a5a54" font-size="19">tests</text>
+    <text x="150" y="230" fill="#242424" font-size="21">✓ all green</text>
+    <text x="26" y="266" fill="#242424" font-size="22" font-weight="700">The human accepts</text>
+
+    <rect x="558" y="44" width="540" height="236" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="582" y="80" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">FIX THE TEST</text>
+    <text x="582" y="122" fill="#5a5a54" font-size="19">query</text>
+    <text x="706" y="122" fill="#242424" font-size="21" font-weight="700">INNER JOIN stays</text>
+    <text x="582" y="162" fill="#5a5a54" font-size="19">test 10/0</text>
+    <text x="706" y="162" fill="#a85400" font-size="21" font-weight="700">changed: expects</text>
+    <text x="706" y="190" fill="#a85400" font-size="21" font-weight="700">no row</text>
+    <text x="582" y="230" fill="#5a5a54" font-size="19">tests</text>
+    <text x="706" y="230" fill="#242424" font-size="21">✓ all green</text>
+    <text x="582" y="266" fill="#d96f00" font-size="24" font-weight="700">The human returns it to the agent</text>
+
+    <text x="2" y="320" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">WHAT A HUMAN CHECKS FIRST IN A CHANGE FROM AI</text>
+    <g font-size="21" text-anchor="middle" fill="#242424">
+      <rect x="2" y="336" width="265" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="134" y="378">Same</text>
+      <text x="134" y="406">requirements?</text>
+      <rect x="279" y="336" width="265" height="96" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+      <text x="411" y="378" font-weight="700">Tests not changed</text>
+      <text x="411" y="406" font-weight="700">or weakened?</text>
+      <rect x="556" y="336" width="265" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="688" y="378">ATC findings</text>
+      <text x="688" y="406">not suppressed?</text>
+      <rect x="833" y="336" width="265" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="965" y="378">Is the change</text>
+      <text x="965" y="406">small?</text>
+    </g>
+  </g>
+</svg>

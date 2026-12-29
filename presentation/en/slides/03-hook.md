@@ -12,5 +12,5 @@ Now from the general to one specific report that we'll carry through the whole t
 
 [Bottom.] Where does it get lost? Maybe the item isn't selected from the database. Maybe the open quantity is calculated wrong. Or maybe the filter before output cuts it off. Where would you set your first breakpoint? [Pause for answers from the audience.] All three versions produce the same symptom; you can't tell them apart from the screen.
 
-We'll walk the whole talk with this one row: find where it gets lost, confirm it in the debugger, pin it down with a test and bring it back through an API. And on this row we'll see where AI shortens the path and where it adds work.
+We'll walk the whole talk with this one row: find where it gets lost, confirm it in the debugger and pin it down with a test. And on this row we'll see where AI shortens the path and where it adds work.
 -->

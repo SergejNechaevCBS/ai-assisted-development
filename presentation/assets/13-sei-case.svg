@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Модель без ошибок по форме изменила архитектурные решения</title>
+  <desc id="desc">CMU SEI, 2026: Claude Opus 4.6 строит архитектурную модель роя дронов по требованиям. Слева, что показала автоматическая проверка: 0 ошибок валидатора и 97,2 из 100 по метрике проекта. Справа, что модель изменила без предупреждения: дистанция между дронами в требованиях 50 и 20 метров, в модели 30 и 10 метров; разведение дронов в требованиях на наземной станции, в модели на борту. Внизу: модель без ошибок по форме может быть неверной по смыслу; сверить решения с требованиями остаётся работой инженера.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="26" fill="#5a5a54" font-size="20">Claude Opus 4.6 строит архитектурную модель роя дронов по требованиям (CMU SEI, 2026)</text>
+
+    <rect x="2" y="48" width="430" height="282" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="90" fill="#5a5a54" font-size="20">Что показала автоматическая проверка</text>
+    <text x="26" y="206" fill="#242424" font-size="104" font-weight="700">0</text>
+    <text fill="#242424" font-size="23">
+      <tspan x="110" y="168">ошибок</tspan>
+      <tspan x="110" y="198">валидатора</tspan>
+    </text>
+    <text x="26" y="264" fill="#242424" font-size="26" font-weight="700">97,2 из 100</text>
+    <text x="26" y="296" fill="#242424" font-size="21">по метрике проекта</text>
+
+    <rect x="452" y="48" width="646" height="282" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="476" y="90" fill="#a85400" font-size="20" font-weight="700">Что модель изменила без предупреждения</text>
+    <text x="476" y="144" fill="#242424" font-size="23" font-weight="700">Дистанция между дронами</text>
+    <text x="476" y="178" fill="#242424" font-size="21">в требованиях 50 и 20 м, в модели <tspan font-weight="700">30 и 10 м</tspan></text>
+    <text x="476" y="240" fill="#242424" font-size="23" font-weight="700">Разведение дронов</text>
+    <text x="476" y="274" fill="#242424" font-size="21">в требованиях на наземной станции, в модели <tspan font-weight="700">на борту</tspan></text>
+
+    <text x="2" y="380" fill="#242424" font-size="25">Модель без ошибок по форме может быть неверной по смыслу.</text>
+    <text x="2" y="416" fill="#5a5a54" font-size="21">Сверить решения с требованиями остаётся работой инженера.</text>
+  </g>
+</svg>

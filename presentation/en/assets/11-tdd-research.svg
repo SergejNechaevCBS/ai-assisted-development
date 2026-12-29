@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" role="img" aria-labelledby="title desc">
+  <title id="title">AI writes tests well, but it checks what it was told</title>
+  <desc id="desc">Anthropic quote: Give Claude something it can run that comes back pass or fail. Left: 87.8% of SWT-Bench Verified tasks, Claude Code with Opus 5.5 writes a test that fails before the fix, November 2026. Right: 21.7% of tasks with a wrong test, Sonnet 5.5 bends the code to fit the test and never reported it unprompted, 0 of 52, Truthgate, November 2026. Bottom: AI writes tests well. A human decides what they check.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="40" fill="#242424" font-size="28" font-weight="700">“Give Claude something it can run that comes back pass or fail.”</text>
+    <text x="2" y="78" fill="#5a5a54" font-size="19">Anthropic, Best practices for Claude Code, 2026</text>
+    <rect x="2" y="120" width="535" height="210" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="30" y="196" fill="#242424" font-size="72" font-weight="800">87.8%</text>
+    <text x="30" y="238" fill="#242424" font-size="22">of tasks: Claude Code with Opus 5.5 writes</text>
+    <text x="30" y="268" fill="#242424" font-size="22">a test that fails before the fix</text>
+    <text x="30" y="310" fill="#5a5a54" font-size="19">SWT-Bench Verified, November 2026</text>
+    <rect x="563" y="120" width="535" height="210" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="591" y="196" fill="#d96f00" font-size="72" font-weight="800">21.7%</text>
+    <text x="591" y="238" fill="#242424" font-size="22">of tasks with a wrong test: Sonnet 5.5</text>
+    <text x="591" y="268" fill="#242424" font-size="22">bends the code to fit the test</text>
+    <text x="591" y="310" fill="#5a5a54" font-size="19">Never reported it unprompted · November 2026</text>
+    <text x="2" y="380" fill="#242424" font-size="26" font-weight="700">AI writes tests well. A human decides what they check.</text>
+  </g>
+</svg>

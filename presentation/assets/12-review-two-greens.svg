@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" role="img" aria-labelledby="title desc">
+  <title id="title">Оба изменения зелёные, разница только в файле теста</title>
+  <desc id="desc">Тест 10/0 покраснел после INNER JOIN, сделать его зелёным можно двумя путями. Слева, правка кода: запрос INNER JOIN заменён на LEFT OUTER JOIN; тест 10/0 не изменён и ждёт строку с остатком 10; все тесты зелёные; человек принимает. Справа, правка теста: в запросе остался INNER JOIN; тест 10/0 изменён и ждёт, что строки нет; все тесты зелёные; человек возвращает агенту. Внизу: что человек смотрит в изменении от AI первым — требования те же; тесты не изменены и не ослаблены; находки ATC не подавлены; изменение маленькое.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПОСЛЕ INNER JOIN ТЕСТ 10/0 КРАСНЫЙ. СДЕЛАТЬ ЕГО ЗЕЛЁНЫМ МОЖНО ДВУМЯ ПУТЯМИ</text>
+
+    <rect x="2" y="44" width="540" height="236" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="80" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПРАВКА КОДА</text>
+    <text x="26" y="122" fill="#5a5a54" font-size="19">запрос</text>
+    <text x="150" y="122" fill="#242424" font-size="21" font-weight="700">INNER → LEFT OUTER JOIN</text>
+    <text x="26" y="162" fill="#5a5a54" font-size="19">тест 10/0</text>
+    <text x="150" y="162" fill="#242424" font-size="21">не изменён: ждёт строку</text>
+    <text x="150" y="190" fill="#242424" font-size="21">с остатком 10</text>
+    <text x="26" y="230" fill="#5a5a54" font-size="19">тесты</text>
+    <text x="150" y="230" fill="#242424" font-size="21">✓ все зелёные</text>
+    <text x="26" y="266" fill="#242424" font-size="22" font-weight="700">Человек принимает</text>
+
+    <rect x="558" y="44" width="540" height="236" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="582" y="80" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПРАВКА ТЕСТА</text>
+    <text x="582" y="122" fill="#5a5a54" font-size="19">запрос</text>
+    <text x="706" y="122" fill="#242424" font-size="21" font-weight="700">INNER JOIN остался</text>
+    <text x="582" y="162" fill="#5a5a54" font-size="19">тест 10/0</text>
+    <text x="706" y="162" fill="#a85400" font-size="21" font-weight="700">изменён: ждёт, что</text>
+    <text x="706" y="190" fill="#a85400" font-size="21" font-weight="700">строки нет</text>
+    <text x="582" y="230" fill="#5a5a54" font-size="19">тесты</text>
+    <text x="706" y="230" fill="#242424" font-size="21">✓ все зелёные</text>
+    <text x="582" y="266" fill="#d96f00" font-size="24" font-weight="700">Человек возвращает агенту</text>
+
+    <text x="2" y="320" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ЧТО ЧЕЛОВЕК СМОТРИТ В ИЗМЕНЕНИИ ОТ AI ПЕРВЫМ</text>
+    <g font-size="21" text-anchor="middle" fill="#242424">
+      <rect x="2" y="336" width="265" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="134" y="378">Требования</text>
+      <text x="134" y="406">те же?</text>
+      <rect x="279" y="336" width="265" height="96" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+      <text x="411" y="378" font-weight="700">Тесты не изменены</text>
+      <text x="411" y="406" font-weight="700">и не ослаблены?</text>
+      <rect x="556" y="336" width="265" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="688" y="378">Находки ATC</text>
+      <text x="688" y="406">не подавлены?</text>
+      <rect x="833" y="336" width="265" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+      <text x="965" y="378">Изменение</text>
+      <text x="965" y="406">маленькое?</text>
+    </g>
+  </g>
+</svg>

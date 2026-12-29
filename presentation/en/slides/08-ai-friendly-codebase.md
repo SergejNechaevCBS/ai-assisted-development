@@ -67,5 +67,5 @@ By the way, the code for this talk is also stored in abapGit format: I pull it i
 <!--
 The last piece is instruction files. `.github/copilot-instructions.md` or `AGENTS.md` in the repository root are attached to the session automatically. This is the team's memory: which release we're on, whether we write ABAP for Cloud Development or Standard ABAP, which APIs are allowed, how we name classes and tests, and what the agent must never do. The exact set of supported file names depends on the tool ⚠️ verify for the IDE in use.
 
-This presentation was also prepared with such a file: it says that all data is synthetic and that the agent does not work with the SAP system. An instruction file describes what is always true. But how do you keep what's useful for one specific recurring task? That's the next topic.
+This presentation was also prepared with such a file: it says that all data is synthetic and that the agent does not work with the SAP system. An instruction file describes what is always true. But what about things that are in neither the code nor the instructions? That's the next topic.
 -->

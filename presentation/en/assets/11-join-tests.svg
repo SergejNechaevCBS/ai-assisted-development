@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Test 10/0 went red: the JOIN lost items with no deliveries</title>
+  <desc id="desc">The same three tests after the JOIN. 10/0: expect a row with open quantity 10, red, no row. 10/4: expect a row with open quantity 6, green. 10/10: expect no row, green. Why: an INNER JOIN creates a row only when it finds a match; 10/0 has no deliveries, so no match. Fix: LEFT OUTER JOIN. Bottom: without the test the report would get faster and silently lose items.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">THE SAME THREE TESTS AFTER THE JOIN</text>
+    <rect x="2" y="44" width="660" height="72" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="26" y="90" fill="#242424" font-size="26" font-weight="700">10/0</text>
+    <text x="140" y="90" fill="#5a5a54" font-size="21">expect a row, open 10</text>
+    <text x="640" y="90" text-anchor="end" fill="#d96f00" font-size="24" font-weight="800">✗ red</text>
+    <rect x="2" y="130" width="660" height="72" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="176" fill="#242424" font-size="26" font-weight="700">10/4</text>
+    <text x="140" y="176" fill="#5a5a54" font-size="21">expect a row, open 6</text>
+    <text x="640" y="176" text-anchor="end" fill="#5a5a54" font-size="21" font-weight="400">✓ green</text>
+    <rect x="2" y="216" width="660" height="72" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="26" y="262" fill="#242424" font-size="26" font-weight="700">10/10</text>
+    <text x="140" y="262" fill="#5a5a54" font-size="21">expect: no row</text>
+    <text x="640" y="262" text-anchor="end" fill="#5a5a54" font-size="21" font-weight="400">✓ green</text>
+    <rect x="690" y="44" width="408" height="244" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="712" y="84" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">WHY</text>
+    <text x="712" y="124" fill="#242424" font-size="21">An INNER JOIN creates a row</text>
+    <text x="712" y="154" fill="#242424" font-size="21">only when it finds a match.</text>
+    <text x="712" y="184" fill="#242424" font-size="21">10/0 has no deliveries,</text>
+    <text x="712" y="214" fill="#242424" font-size="21">so it gets no row.</text>
+    <text x="712" y="268" fill="#a85400" font-size="21" font-weight="700">Fix: LEFT OUTER JOIN</text>
+    <rect x="2" y="316" width="1096" height="92" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="550" y="372" text-anchor="middle" fill="#242424" font-size="26" font-weight="700">Without the test the report gets faster and silently loses items</text>
+  </g>
+</svg>

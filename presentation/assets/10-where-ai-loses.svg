@@ -1,48 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
-  <title id="title">AI теряет нить, когда поток уходит из файла</title>
-  <desc id="desc">Слева столбцы по данным SWE-Flux, сентябрь 2026: доля верных ответов GPT-5.4 о реальном выполнении кода. Путь внутри функции — 70 процентов, путь через вызовы — 26, откуда пришло значение (поток данных) — 7. Справа пять конструкций legacy-ABAP, которые уводят поток из одного файла. INCLUDE: текст без семантики, смысл появляется только в программе. Макрос: не отлаживается и может лежать в таблице TRMAC. FORM и глобальные данные: состояние меняет другая подпрограмма. Динамический вызов: имя в переменной не найдёт даже where-used. Enhancement: код лежит в другом include, а выполнится ли он, решает switch.</desc>
+  <title id="title">Каждый шаг черновика разработчик проверяет сам</title>
+  <desc id="desc">Слева столбцы по данным SWE-Flux, сентябрь 2026: как часто GPT-5.4 верно описывает выполнение кода. Путь внутри функции — 70 процентов, путь через вызовы — 26, откуда пришло значение — 7. Подпись: чем дальше от строки, тем чаще ошибка. Справа четыре способа проверки, от простого к надёжному. Первый: открыть строку по ссылке, видно, что такой код действительно есть. Второй: where-used и навигация в ADT, видно, кто вызывает и откуда приходят данные. Третий, выделен: отладчик на позиции 10/4, видно, что происходит при выполнении. Четвёртый: тест ABAP Unit, проверку можно повторять при каждом изменении.</desc>
   <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
-    <text x="10" y="22" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">GPT-5.4 ОТВЕЧАЕТ ВЕРНО, %</text>
+    <text x="10" y="22" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">GPT-5.4 ВЕРНО ОПИСЫВАЕТ</text>
+    <text x="10" y="46" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ВЫПОЛНЕНИЕ КОДА, %</text>
 
-    <line x1="20" y1="380" x2="430" y2="380" stroke="#8a8a85" stroke-width="1.5"/>
-    <rect x="40" y="170" width="100" height="210" fill="#cfcfca"/>
-    <rect x="175" y="302" width="100" height="78" fill="#cfcfca"/>
-    <rect x="310" y="359" width="100" height="21" fill="#f07d00"/>
-    <g font-size="30" font-weight="800" text-anchor="middle">
-      <text x="90" y="158" fill="#242424">70</text>
-      <text x="225" y="290" fill="#242424">26</text>
-      <text x="360" y="347" fill="#d96f00">7</text>
+    <line x1="10" y1="350" x2="450" y2="350" stroke="#8a8a85" stroke-width="1.5"/>
+    <rect x="25" y="98" width="115" height="252" fill="#cfcfca"/>
+    <rect x="170" y="256" width="115" height="94" fill="#cfcfca"/>
+    <rect x="315" y="325" width="115" height="25" fill="#f07d00"/>
+    <g font-size="34" font-weight="800" text-anchor="middle">
+      <text x="82" y="86" fill="#242424">70</text>
+      <text x="227" y="244" fill="#242424">26</text>
+      <text x="372" y="313" fill="#d96f00">7</text>
     </g>
-    <g font-size="20" fill="#242424" text-anchor="middle">
-      <text x="90" y="408">Внутри</text>
-      <text x="90" y="432">функции</text>
-      <text x="225" y="408">Через</text>
-      <text x="225" y="432">вызовы</text>
-      <text x="360" y="408" fill="#a85400" font-weight="700">Откуда</text>
-      <text x="360" y="432" fill="#a85400" font-weight="700">значение</text>
+    <g font-size="19" fill="#242424" text-anchor="middle">
+      <text x="82" y="378">Путь внутри</text>
+      <text x="82" y="402">функции</text>
+      <text x="227" y="378">Путь через</text>
+      <text x="227" y="402">вызовы</text>
+      <text x="372" y="378" fill="#a85400" font-weight="700">Откуда пришло</text>
+      <text x="372" y="402" fill="#a85400" font-weight="700">значение</text>
     </g>
+    <text x="10" y="444" fill="#242424" font-size="21">Чем дальше от строки, <tspan font-weight="700">тем чаще ошибка</tspan></text>
 
-    <text x="480" y="22" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕГО НЕ ВИДНО В ОДНОМ ФАЙЛЕ ABAP</text>
+    <text x="500" y="22" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕМ ПРОВЕРИТЬ, ОТ ПРОСТОГО К НАДЁЖНОМУ</text>
     <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
-      <rect x="480" y="36" width="610" height="74" rx="16"/>
-      <rect x="480" y="118" width="610" height="74" rx="16"/>
-      <rect x="480" y="200" width="610" height="74" rx="16"/>
-      <rect x="480" y="364" width="610" height="74" rx="16"/>
+      <rect x="500" y="40" width="590" height="90" rx="16"/>
+      <rect x="500" y="140" width="590" height="90" rx="16"/>
+      <rect x="500" y="340" width="590" height="90" rx="16"/>
     </g>
-    <rect x="480" y="282" width="610" height="74" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
-    <g fill="#242424" font-size="21" font-weight="700">
-      <text x="500" y="66">INCLUDE</text>
-      <text x="500" y="148">Макрос</text>
-      <text x="500" y="230">FORM и глобальные данные</text>
-      <text x="500" y="312">Динамический вызов</text>
-      <text x="500" y="394">Enhancement</text>
+    <rect x="500" y="240" width="590" height="90" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <g fill="#8a8a85" font-size="26" font-weight="800">
+      <text x="520" y="96">1</text>
+      <text x="520" y="196">2</text>
+      <text x="520" y="296" fill="#d96f00">3</text>
+      <text x="520" y="396">4</text>
+    </g>
+    <g fill="#242424" font-size="22" font-weight="700">
+      <text x="556" y="76">Открыть строку по ссылке</text>
+      <text x="556" y="176">Where-used и навигация в ADT</text>
+      <text x="556" y="276">Отладчик на позиции 10/4</text>
+      <text x="556" y="376">Тест ABAP Unit</text>
     </g>
     <g fill="#5a5a54" font-size="19">
-      <text x="500" y="94">Текст без семантики: смысл появляется только в программе</text>
-      <text x="500" y="176">Не отлаживается, может лежать в таблице TRMAC</text>
-      <text x="500" y="258">Состояние меняет другая подпрограмма</text>
-      <text x="500" y="340" fill="#242424">Имя в переменной не найдёт даже where-used</text>
-      <text x="500" y="422">Код в другом include, выполнение решает switch</text>
+      <text x="556" y="106">Такой код действительно есть</text>
+      <text x="556" y="206">Кто вызывает и откуда приходят данные</text>
+      <text x="556" y="306" fill="#242424">Что происходит при выполнении</text>
+      <text x="556" y="406">Проверку можно повторять после каждой правки</text>
     </g>
   </g>
 </svg>

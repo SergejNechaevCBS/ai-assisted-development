@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">ABAP Doc записывает правило, которого нет в имени метода</title>
+  <desc id="desc">Слева объявление метода get_open_items с ABAP Doc: позиции заказа, которые ещё нужно отгрузить; частично отгруженная позиция остаётся, пока остаток к отгрузке больше нуля; теги @parameter order_id и @raising zcx_order_not_found. Справа подписи. Первая: правило, которого нет в имени. Вторая: комментарий привязан к объявлению, ADT показывает его в подсказке. Третья: устарел @raising, и агент перенесёт старое исключение в исправление.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="10" y="10" width="640" height="440" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+
+    <rect x="22" y="104" width="616" height="72" rx="8" fill="#fff1e3"/>
+    <rect x="22" y="188" width="616" height="72" rx="8" fill="#f7f7f5"/>
+
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="19">
+      <g fill="#5a5a54">
+        <text x="36" y="66">"! Позиции заказа, которые ещё нужно</text>
+        <text x="36" y="96">"! отгрузить.</text>
+      </g>
+      <g fill="#a85400" font-weight="700">
+        <text x="36" y="134">"! Частично отгруженная позиция остаётся,</text>
+        <text x="36" y="164">"! пока остаток к отгрузке больше нуля.</text>
+      </g>
+      <g fill="#5a5a54">
+        <text x="36" y="218">"! @parameter order_id | Номер заказа</text>
+        <text x="36" y="248">"! @raising zcx_order_not_found | Заказа нет</text>
+      </g>
+      <g fill="#242424">
+        <text x="36" y="306">METHODS get_open_items</text>
+        <text x="59" y="336">IMPORTING order_id TYPE vbeln_va</text>
+        <text x="59" y="366">RETURNING VALUE(result) TYPE ty_open_items</text>
+        <text x="59" y="396">RAISING zcx_order_not_found.</text>
+      </g>
+    </g>
+
+    <g stroke-width="2" fill="none">
+      <line x1="650" y1="140" x2="692" y2="140" stroke="#f07d00"/>
+      <line x1="650" y1="224" x2="692" y2="224" stroke="#cfcfca"/>
+    </g>
+
+    <rect x="692" y="70" width="398" height="140" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="714" y="128" fill="#d96f00" font-size="26" font-weight="700">Правило, которого</text>
+    <text x="714" y="162" fill="#d96f00" font-size="26" font-weight="700">нет в имени</text>
+
+    <g fill="#242424" font-size="21">
+      <text x="714" y="252">Привязан к объявлению,</text>
+      <text x="714" y="280">ADT показывает его в подсказке</text>
+    </g>
+
+    <rect x="692" y="320" width="398" height="130" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="714" y="356" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">КОГДА ВРЕДИТ</text>
+    <g fill="#242424" font-size="21">
+      <text x="714" y="392">Устарел @raising, и агент</text>
+      <text x="714" y="422">перенесёт старое исключение</text>
+    </g>
+  </g>
+</svg>

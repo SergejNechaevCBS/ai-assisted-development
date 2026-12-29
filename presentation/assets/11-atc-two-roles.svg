@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 446" role="img" aria-labelledby="title desc">
+  <title id="title">ATC для AI: статический анализ в цикле агента и на выпуске</title>
+  <desc id="desc">Две роли ATC для кода от AI. Первая, в цикле агента: правка, активация, ABAP Unit, ATC; находка возвращается агенту, и он правит код до показа человеку. Между ролями человек смотрит изменения. Вторая, на выпуске транспорта: ATC при выпуске, находка блокирует транспорт или выводит сообщение; правило одно для человека и агента; исключение утверждает человек. Внизу: зачем нужны оба, у каждого свой пробел. В тесте ABAP Unit записано правило бизнеса, но пути, которых нет в примерах, остаются без проверки. Проверки ATC охватывают весь код, но правил бизнеса в них нет.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ДВЕ РОЛИ ATC ДЛЯ КОДА ОТ AI</text>
+
+    <rect x="2" y="44" width="470" height="220" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="24" y="86" fill="#242424" font-size="26" font-weight="700"><tspan fill="#d96f00">1</tspan>  В цикле агента</text>
+    <text x="24" y="130" fill="#242424" font-size="22">правка → активация →</text>
+    <text x="24" y="164" fill="#242424" font-size="22">ABAP Unit → <tspan fill="#a85400" font-weight="700">ATC</tspan></text>
+    <text x="24" y="204" fill="#a85400" font-size="21" font-weight="700">↺ находка → снова правка</text>
+    <text x="24" y="242" fill="#5a5a54" font-size="20">агент правит до показа человеку</text>
+
+    <line x1="482" y1="154" x2="612" y2="154" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M606 147 L614 154 L606 161" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <text x="548" y="136" text-anchor="middle" fill="#5a5a54" font-size="19">человек</text>
+    <text x="548" y="184" text-anchor="middle" fill="#5a5a54" font-size="19">смотрит</text>
+    <text x="548" y="208" text-anchor="middle" fill="#5a5a54" font-size="19">изменения</text>
+
+    <rect x="624" y="44" width="474" height="220" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="646" y="86" fill="#242424" font-size="26" font-weight="700"><tspan fill="#d96f00">2</tspan>  На выпуске транспорта</text>
+    <text x="646" y="130" fill="#242424" font-size="22">выпуск транспорта → ATC</text>
+    <text x="646" y="164" fill="#242424" font-size="22">находка: блок или сообщение</text>
+    <text x="646" y="204" fill="#5a5a54" font-size="20">правило одно для человека и агента</text>
+    <text x="646" y="242" fill="#a85400" font-size="21" font-weight="700">исключение утверждает человек</text>
+
+    <text x="2" y="304" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ЗАЧЕМ НУЖНЫ ОБА: У КАЖДОГО СВОЙ ПРОБЕЛ</text>
+    <rect x="2" y="320" width="540" height="120" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="358" fill="#242424" font-size="24" font-weight="700">Тест ABAP Unit</text>
+    <text x="24" y="390" fill="#5a5a54" font-size="21">в тесте записано правило бизнеса</text>
+    <text x="24" y="424" fill="#a85400" font-size="21" font-weight="700">пробел: пути, которых нет в примерах</text>
+    <rect x="558" y="320" width="540" height="120" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="580" y="358" fill="#242424" font-size="24" font-weight="700">ATC</text>
+    <text x="580" y="390" fill="#5a5a54" font-size="21">проверки охватывают весь код</text>
+    <text x="580" y="424" fill="#a85400" font-size="21" font-weight="700">пробел: правила бизнеса</text>
+  </g>
+</svg>

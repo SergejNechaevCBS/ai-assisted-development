@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Что такое Domain-Driven Design</title>
+  <desc id="desc">Domain-Driven Design, Эрик Эванс, книга 2003 года. Программу строят вокруг модели предметной области: её процессов и правил. Модель вместе создают разработчики и бизнес, и живёт она в коде. Две части. Стратегическое проектирование, как делить большую систему: единый язык (ubiquitous language), bounded context, карта контекстов (context map). Тактическое проектирование, как строить модель внутри контекста: entity и value object, aggregate, domain service. Внизу: идеи концептуальные и подходят к любому языку, в том числе к ABAP.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="40" fill="#d96f00" font-size="34" font-weight="700">Domain-Driven Design</text>
+    <text x="398" y="40" fill="#5a5a54" font-size="21">Эрик Эванс, книга 2003 года</text>
+    <text x="2" y="88" fill="#242424" font-size="24">Программу строят вокруг модели предметной области: её процессов и правил.</text>
+    <text x="2" y="122" fill="#242424" font-size="24">Модель вместе создают разработчики и бизнес, и живёт она в коде.</text>
+
+    <rect x="2" y="150" width="536" height="214" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="24" y="188" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">СТРАТЕГИЧЕСКОЕ ПРОЕКТИРОВАНИЕ</text>
+    <text x="24" y="226" fill="#242424" font-size="23" font-weight="700">Как делить большую систему</text>
+    <text fill="#242424" font-size="22">
+      <tspan x="24" y="266">единый язык (ubiquitous language)</tspan>
+      <tspan x="24" y="300">bounded context</tspan>
+      <tspan x="24" y="334">карта контекстов (context map)</tspan>
+    </text>
+
+    <rect x="562" y="150" width="536" height="214" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="584" y="188" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ТАКТИЧЕСКОЕ ПРОЕКТИРОВАНИЕ</text>
+    <text x="584" y="226" fill="#242424" font-size="23" font-weight="700">Как строить модель внутри контекста</text>
+    <text fill="#242424" font-size="22">
+      <tspan x="584" y="266">entity и value object</tspan>
+      <tspan x="584" y="300">aggregate</tspan>
+      <tspan x="584" y="334">domain service</tspan>
+    </text>
+
+    <text x="2" y="412" fill="#242424" font-size="23">Идеи концептуальные и подходят к любому языку, в том числе к ABAP.</text>
+  </g>
+</svg>

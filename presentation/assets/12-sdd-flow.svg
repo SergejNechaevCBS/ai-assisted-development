@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 456" role="img" aria-labelledby="title desc">
+  <title id="title">SDD: кто выполняет шаги</title>
+  <desc id="desc">Четыре шага. Шаги 1–3 обычно идут в одной сессии (Spec Kit, Kiro, OpenSpec), шаг 4 — новая сессия. 1 Спецификация (что, зачем, вне рамок): агент пишет черновик и задаёт вопросы; человек описывает задачу, отвечает и утверждает. 2 План (объекты, место правила): агент предлагает объекты и место правила; человек утверждает. 3 Задачи (шаги с критерием): агент делит план на шаги с критерием; человек утверждает. 4 Код (по одной задаче): агент начинает с файлов и пишет по задачам; человек принимает. Обратная стрелка: сверка со спецификацией — агент-ревьюер только читает, решает человек. Внизу: разные агенты не обязательны; обязательны файл между шагами и проверка человеком.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="410" y="22" text-anchor="middle" fill="#5a5a54" font-size="19" font-weight="700">обычно одна сессия: Spec Kit, Kiro, OpenSpec</text>
+    <path d="M4 44 L4 34 L816 34 L816 44" fill="none" stroke="#5a5a54" stroke-width="1.5"/>
+    <text x="974" y="22" text-anchor="middle" fill="#a85400" font-size="19" font-weight="700">новая сессия</text>
+    <path d="M852 44 L852 34 L1096 34 L1096 44" fill="none" stroke="#f07d00" stroke-width="1.5"/>
+    <rect x="2" y="50" width="248" height="290" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="20" y="86" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">1</tspan>  Спецификация</text>
+    <text x="20" y="114" fill="#5a5a54" font-size="19">что, зачем, вне рамок</text>
+    <line x1="20" y1="130" x2="232" y2="130" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="20" y="160" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">АГЕНТ</text>
+    <text x="20" y="186" fill="#242424" font-size="20">пишет черновик,</text>
+    <text x="20" y="212" fill="#242424" font-size="20">задаёт вопросы</text>
+    <text x="20" y="256" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕЛОВЕК</text>
+    <text x="20" y="282" fill="#242424" font-size="20">описывает задачу,</text>
+    <text x="20" y="308" fill="#242424" font-size="20">отвечает, утверждает</text>
+    <rect x="286" y="50" width="248" height="290" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="304" y="86" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">2</tspan>  План</text>
+    <text x="304" y="114" fill="#5a5a54" font-size="19">объекты, место правила</text>
+    <line x1="304" y1="130" x2="516" y2="130" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="304" y="160" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">АГЕНТ</text>
+    <text x="304" y="186" fill="#242424" font-size="20">предлагает объекты</text>
+    <text x="304" y="212" fill="#242424" font-size="20">и место правила</text>
+    <text x="304" y="256" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕЛОВЕК</text>
+    <text x="304" y="282" fill="#242424" font-size="20">утверждает</text>
+    <rect x="570" y="50" width="248" height="290" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="588" y="86" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">3</tspan>  Задачи</text>
+    <text x="588" y="114" fill="#5a5a54" font-size="19">шаги с критерием</text>
+    <line x1="588" y1="130" x2="800" y2="130" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="588" y="160" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">АГЕНТ</text>
+    <text x="588" y="186" fill="#242424" font-size="20">делит план</text>
+    <text x="588" y="212" fill="#242424" font-size="20">на шаги с критерием</text>
+    <text x="588" y="256" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕЛОВЕК</text>
+    <text x="588" y="282" fill="#242424" font-size="20">утверждает</text>
+    <rect x="850" y="50" width="248" height="290" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="868" y="86" fill="#242424" font-size="23" font-weight="700"><tspan fill="#d96f00">4</tspan>  Код</text>
+    <text x="868" y="114" fill="#5a5a54" font-size="19">по одной задаче</text>
+    <line x1="868" y1="130" x2="1080" y2="130" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="868" y="160" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">АГЕНТ</text>
+    <text x="868" y="186" fill="#242424" font-size="20">начинает с файлов,</text>
+    <text x="868" y="212" fill="#242424" font-size="20">пишет по задачам</text>
+    <text x="868" y="256" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">ЧЕЛОВЕК</text>
+    <text x="868" y="282" fill="#242424" font-size="20">принимает</text>
+    <line x1="256" y1="195" x2="276" y2="195" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M271 189 L277 195 L271 201" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <line x1="540" y1="195" x2="560" y2="195" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M555 189 L561 195 L555 201" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <line x1="822" y1="195" x2="842" y2="195" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M837 189 L843 195 L837 201" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M974 342 L974 370 L126 370 L126 348" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <path d="M118 354 L126 342 L134 354" fill="none" stroke="#f07d00" stroke-width="2.5"/>
+    <text x="550" y="400" text-anchor="middle" fill="#a85400" font-size="20" font-weight="700">сверка со спецификацией: агент-ревьюер только читает, решает человек</text>
+    <text x="2" y="446" fill="#242424" font-size="23">Разные агенты не обязательны. Обязательны файл между шагами и проверка человеком.</text>
+  </g>
+</svg>

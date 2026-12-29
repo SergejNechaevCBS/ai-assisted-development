@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">At release, a finding stops the transport, and a human approves the exemption</title>
+  <desc id="desc">Left: transport release, then ATC, then two configuration options. Block priority 1 and 2 findings: advice from an SAP blog on clean core. A message for findings of any priority: SAP Help recommendation. Choice: for a rule with no exceptions, we block. Right: the exemption. A request with a reason and an approver; the agent can send it via MCP. A human approves it, the approver, not the agent. Bottom: checks that matter for AI-written code: clean core and released APIs, performance, security (CVA).</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">TRANSPORT RELEASE</text>
+    <rect x="2" y="44" width="250" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="127" y="83" text-anchor="middle" fill="#242424" font-size="22">transport release</text>
+    <line x1="256" y1="75" x2="318" y2="75" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M312 68 L320 75 L312 82" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="324" y="44" width="140" height="62" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="394" y="84" text-anchor="middle" fill="#242424" font-size="24" font-weight="700">ATC</text>
+    <path d="M394 110 L394 124 L158 124 L158 140" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M151 134 L158 142 L165 134" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M394 124 L486 124 L486 140" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M479 134 L486 142 L493 134" fill="none" stroke="#5a5a54" stroke-width="2"/>
+
+    <rect x="2" y="146" width="312" height="150" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="22" y="184" fill="#242424" font-size="23" font-weight="700">Block</text>
+    <text x="22" y="216" fill="#242424" font-size="20">priority 1 and 2 findings</text>
+    <text x="22" y="254" fill="#5a5a54" font-size="19">advice from an SAP blog</text>
+    <text x="22" y="278" fill="#5a5a54" font-size="19">on clean core</text>
+
+    <rect x="330" y="146" width="312" height="150" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="350" y="184" fill="#242424" font-size="23" font-weight="700">Message</text>
+    <text x="350" y="216" fill="#242424" font-size="20">findings of any priority</text>
+    <text x="350" y="254" fill="#5a5a54" font-size="19">SAP Help recommendation</text>
+
+    <text x="2" y="330" fill="#a85400" font-size="21" font-weight="700">For a rule with no exceptions, we block</text>
+
+    <text x="690" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">EXEMPTION</text>
+    <rect x="690" y="44" width="408" height="100" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="710" y="84" fill="#242424" font-size="21">request with reason and approver</text>
+    <text x="710" y="120" fill="#5a5a54" font-size="19">the agent can send it via MCP</text>
+    <line x1="894" y1="148" x2="894" y2="186" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M887 180 L894 188 L901 180" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="690" y="192" width="408" height="104" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="710" y="236" fill="#d96f00" font-size="26" font-weight="700">A human approves</text>
+    <text x="710" y="272" fill="#242424" font-size="20">the approver, not the agent</text>
+
+    <rect x="2" y="348" width="1096" height="80" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="378" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">CHECKS THAT MATTER FOR AI-WRITTEN CODE</text>
+    <text x="24" y="412" fill="#242424" font-size="22">clean core and released APIs   ·   performance   ·   security, CVA</text>
+  </g>
+</svg>

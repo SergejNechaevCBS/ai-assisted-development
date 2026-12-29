@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Только код или код и документация: что AI может ответить в каждом случае</title>
+  <desc id="desc">Сравнение двух вариантов по трём вопросам. Что происходит? Только код: да, AI прочтёт сам, со ссылками на строки. Код и документация: да, так же. Как должно быть? Только код: нет, в коде этого нет, вопрос уходит бизнесу. Код и документация: да, если решение записано, AI опирается на него. Чем опасно? Только код: AI достроит правило по смыслу. Код и документация: устаревший документ, AI перенесёт его в правку. Внизу вывод: документация выигрывает там, где в коде нет ответа, и пока она верна.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="250" y="24" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ТОЛЬКО КОД</text>
+    <text x="680" y="24" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">КОД И ДОКУМЕНТАЦИЯ</text>
+
+    <g fill="#242424" font-size="22" font-weight="700">
+      <text x="10" y="98">Что происходит?</text>
+      <text x="10" y="208">Как должно быть?</text>
+      <text x="10" y="318">Чем опасно</text>
+    </g>
+
+    <g fill="#fff" stroke="#e2e2de" stroke-width="1.5">
+      <rect x="250" y="40" width="410" height="100" rx="16"/>
+      <rect x="680" y="40" width="410" height="100" rx="16"/>
+      <rect x="250" y="150" width="410" height="100" rx="16"/>
+      <rect x="250" y="260" width="410" height="100" rx="16"/>
+      <rect x="680" y="260" width="410" height="100" rx="16"/>
+    </g>
+    <rect x="680" y="150" width="410" height="100" rx="16" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+
+    <g font-size="30" font-weight="800">
+      <text x="270" y="102" fill="#242424">✓</text>
+      <text x="700" y="102" fill="#242424">✓</text>
+      <text x="270" y="212" fill="#a85400">✗</text>
+      <text x="700" y="212" fill="#d96f00">✓</text>
+    </g>
+    <g font-size="21" fill="#242424">
+      <text x="312" y="84">AI прочтёт сам,</text>
+      <text x="312" y="112" fill="#5a5a54">со ссылками на строки</text>
+      <text x="742" y="98">Так же</text>
+      <text x="312" y="194">В коде этого нет,</text>
+      <text x="312" y="222" fill="#5a5a54">вопрос уходит бизнесу</text>
+      <text x="742" y="194" font-weight="700">Если решение записано,</text>
+      <text x="742" y="222">AI опирается на него</text>
+      <text x="270" y="304">AI достроит правило</text>
+      <text x="270" y="332" fill="#5a5a54">по смыслу</text>
+      <text x="700" y="304">Устаревший документ:</text>
+      <text x="700" y="332" fill="#5a5a54">AI перенесёт его в правку</text>
+    </g>
+
+    <text x="10" y="424" fill="#242424" font-size="24">Документация выигрывает там, <tspan font-weight="700">где в коде нет ответа</tspan>, и <tspan font-weight="700" fill="#d96f00">пока она верна</tspan></text>
+  </g>
+</svg>

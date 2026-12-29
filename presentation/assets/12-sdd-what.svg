@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Что такое Spec-Driven Development</title>
+  <desc id="desc">Spec-Driven Development, подход оформлен в 2025 году в Kiro и Spec Kit. Сначала записывают требования, ограничения, критерии приёмки и крайние случаи. Код и тесты агент пишет по этой записи, и результат сверяют с ней. Слева, промпт в чате: задача остаётся в переписке, недосказанное агент додумывает сам, проверять результат не с чем. Справа, спецификация в файле: задача лежит в git рядом с кодом, недосказанное записано как вопрос, результат сверяют со спецификацией. Внизу цитата: Code itself is actually a lossy projection from the specification. Sean Grove, OpenAI, 2025.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="2" y="40" fill="#d96f00" font-size="34" font-weight="700">Spec-Driven Development</text>
+    <text x="440" y="40" fill="#5a5a54" font-size="21">Kiro и Spec Kit, 2025 год</text>
+    <text x="2" y="88" fill="#242424" font-size="24">Сначала записывают требования, ограничения, критерии приёмки и крайние случаи.</text>
+    <text x="2" y="122" fill="#242424" font-size="24">Код и тесты агент пишет по этой записи, и результат сверяют с ней.</text>
+
+    <rect x="2" y="150" width="536" height="186" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="188" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ПРОМПТ В ЧАТЕ</text>
+    <text fill="#242424" font-size="22">
+      <tspan x="24" y="232">задача остаётся в переписке</tspan>
+      <tspan x="24" y="268">недосказанное агент додумывает сам</tspan>
+      <tspan x="24" y="304">проверять результат не с чем</tspan>
+    </text>
+
+    <rect x="562" y="150" width="536" height="186" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="584" y="188" fill="#a85400" font-size="19" font-weight="700" letter-spacing="0.04em">СПЕЦИФИКАЦИЯ В ФАЙЛЕ</text>
+    <text fill="#242424" font-size="22">
+      <tspan x="584" y="232">задача лежит в git рядом с кодом</tspan>
+      <tspan x="584" y="268">недосказанное записано как вопрос</tspan>
+      <tspan x="584" y="304">результат сверяют со спецификацией</tspan>
+    </text>
+
+    <text x="2" y="386" fill="#242424" font-size="23" font-style="italic">“Code itself is actually a lossy projection from the specification.”</text>
+    <text x="2" y="418" fill="#5a5a54" font-size="19">Sean Grove, OpenAI, 2025</text>
+  </g>
+</svg>

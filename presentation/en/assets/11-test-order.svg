@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">A test written from existing code locks in the bug</title>
+  <desc id="desc">Two lanes. Top: AI writes a test from existing code. The existing code skips 10/4, the AI test expects no row, the test is green on the first run, the bug is locked in by the test. Bottom: AI writes a test from a human's examples. Three examples 10/0, 10/4, 10/10, the AI test expects an open quantity of 6, the test is red because the 10/4 row is missing, after the fix all three are green. Bottom: from buggy code, 8 times more tests lock the bug in, 3.84% vs 0.46%, ISSTA 2026, 11 models from 2025.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <rect x="2" y="10" width="1096" height="176" rx="18" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="24" y="46" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AI WRITES THE TEST FROM EXISTING CODE</text>
+    <rect x="24" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="42" y="106" fill="#242424" font-size="24" font-weight="700">Existing code</text>
+    <text x="42" y="138" fill="#5a5a54" font-size="20">skips 10/4</text>
+    <line x1="272" y1="114" x2="286" y2="114" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M284 108 L290 114 L284 120" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="294" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="312" y="106" fill="#242424" font-size="24" font-weight="700">AI test</text>
+    <text x="312" y="138" fill="#5a5a54" font-size="20">expects: no row</text>
+    <line x1="542" y1="114" x2="556" y2="114" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M554 108 L560 114 L554 120" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="564" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="582" y="106" fill="#242424" font-size="24" font-weight="700">Green</text>
+    <text x="582" y="138" fill="#5a5a54" font-size="20">on the first run</text>
+    <line x1="812" y1="114" x2="826" y2="114" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M824 108 L830 114 L824 120" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="834" y="66" width="242" height="96" rx="16" fill="#fff" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="852" y="106" fill="#d96f00" font-size="24" font-weight="700">The bug</text>
+    <text x="852" y="138" fill="#a85400" font-size="20">is locked in</text>
+    <rect x="2" y="212" width="1096" height="176" rx="18" fill="#fff1e3" stroke="#f4c18b" stroke-width="1.5"/>
+    <text x="24" y="248" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">AI WRITES THE TEST FROM A HUMAN'S EXAMPLES</text>
+    <rect x="24" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="42" y="308" fill="#242424" font-size="24" font-weight="700">Three examples</text>
+    <text x="42" y="340" fill="#5a5a54" font-size="20">10/0 · 10/4 · 10/10</text>
+    <line x1="272" y1="316" x2="286" y2="316" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M284 310 L290 316 L284 322" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="294" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="312" y="308" fill="#242424" font-size="24" font-weight="700">AI test</text>
+    <text x="312" y="340" fill="#5a5a54" font-size="20">expects: 6 open</text>
+    <line x1="542" y1="316" x2="556" y2="316" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M554 310 L560 316 L554 322" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="564" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="582" y="308" fill="#242424" font-size="24" font-weight="700">Red</text>
+    <text x="582" y="340" fill="#5a5a54" font-size="20">no 10/4 row</text>
+    <line x1="812" y1="316" x2="826" y2="316" stroke="#5a5a54" stroke-width="2"/>
+    <path d="M824 310 L830 316 L824 322" fill="none" stroke="#5a5a54" stroke-width="2"/>
+    <rect x="834" y="268" width="242" height="96" rx="16" fill="#fff" stroke="#e2e2de" stroke-width="1.5"/>
+    <text x="852" y="308" fill="#242424" font-size="24" font-weight="700">The fix</text>
+    <text x="852" y="340" fill="#5a5a54" font-size="20">all three green</text>
+    <text x="2" y="424" fill="#242424" font-size="22" font-weight="700">From buggy code, 8× more tests lock the bug in: 3.84% vs 0.46%</text>
+    <text x="2" y="452" fill="#5a5a54" font-size="19">ISSTA 2026 · 11 models from 2025 (Gemini 2.5, Claude 4 Sonnet, GPT-4.1 and others) · Java</text>
+  </g>
+</svg>

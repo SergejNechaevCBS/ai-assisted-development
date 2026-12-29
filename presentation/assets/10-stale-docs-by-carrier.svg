@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" role="img" aria-labelledby="title desc">
+  <title id="title">Устаревшее вредит там, где агент его читает</title>
+  <desc id="desc">Эксперимент Sheikh, декабрь 2026, Claude Haiku, Sonnet и Opus 5.5, 1 608 прогонов: одну и ту же устаревшую фразу о коде клали в разные места и смотрели, пошёл ли агент за ней. Инструкции агента, например AGENTS.md, агент читает в каждом запросе: фраза сбила агента примерно в 40 процентах прогонов. Комментарий у кода, в ABAP это ABAP Doc, агент читает вместе с кодом: меньше 13 процентов. Отдельный документ, README или папка docs, агент открывает редко: 0 процентов. Внизу: поэтому в инструкциях агента только то, чего нет в коде.</desc>
+  <g font-family="Aptos, 'Segoe UI', system-ui, sans-serif">
+    <text x="10" y="22" fill="#5a5a54" font-size="19" font-weight="700" letter-spacing="0.04em">ГДЕ ЛЕЖАЛА УСТАРЕВШАЯ ФРАЗА И КАК ЧАСТО ОНА СБИЛА АГЕНТА</text>
+
+    <g fill="#242424" font-size="22" font-weight="700">
+      <text x="10" y="84">Инструкции агента</text>
+      <text x="10" y="194">Комментарий у кода</text>
+      <text x="10" y="304">Отдельный документ</text>
+    </g>
+    <g fill="#5a5a54" font-size="19">
+      <text x="10" y="112">AGENTS.md: читает в каждом запросе</text>
+      <text x="10" y="222">ABAP Doc: читает вместе с кодом</text>
+      <text x="10" y="332">README, docs/: открывает редко</text>
+    </g>
+
+    <line x1="420" y1="50" x2="420" y2="350" stroke="#8a8a85" stroke-width="1.5"/>
+    <rect x="420" y="72" width="520" height="48" fill="#f07d00"/>
+    <rect x="420" y="182" width="169" height="48" fill="#cfcfca"/>
+    <rect x="420" y="292" width="3" height="48" fill="#cfcfca"/>
+    <g font-size="34" font-weight="800">
+      <text x="956" y="108" fill="#d96f00">≈40%</text>
+      <text x="605" y="218" fill="#242424">&lt;13%</text>
+      <text x="440" y="328" fill="#242424">0%</text>
+    </g>
+
+    <text x="10" y="384" fill="#5a5a54" font-size="19">Sheikh, 2026 · Claude Haiku, Sonnet, Opus 5.5 · 1 608 прогонов</text>
+    <text x="10" y="436" fill="#242424" font-size="24">Поэтому в инструкциях агента <tspan font-weight="700" fill="#d96f00">только то, чего нет в коде</tspan></text>
+  </g>
+</svg>
